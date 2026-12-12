@@ -6,32 +6,60 @@
   <title>रा.उ.मा.वि. लछड़सर - होम</title>
   <link rel="stylesheet" href="css/styles.css">
   <style>
+    /* हीरो सेक्शन (मुख्य बैनर) */
     .hero { 
-      text-align: center; padding: 60px 20px; 
+      text-align: center; padding: 70px 20px; 
       background: linear-gradient(135deg, #0b1120, #1e293b); 
-      color: white; border-radius: var(--radius); margin-bottom: 30px;
-      box-shadow: var(--shadow);
+      color: white; border-radius: var(--radius); margin-bottom: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      position: relative; overflow: hidden;
     }
-    .hero h1 { font-size: 2.2rem; margin-bottom: 15px; font-weight: 700; }
-    .hero p { color: #94a3b8; font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+    
+    /* बैकग्राउंड में हल्का ग्लो */
+    .hero::before {
+      content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%;
+      background: radial-gradient(circle, rgba(79, 70, 229, 0.2) 0%, transparent 60%);
+      animation: rotate 20s linear infinite; z-index: 0;
+    }
+    @keyframes rotate { 100% { transform: rotate(360deg); } }
+
+    .hero-content { position: relative; z-index: 1; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 15px; font-weight: 800; letter-spacing: -0.5px; }
+    .hero p { color: #cbd5e1; font-size: 1.15rem; max-width: 600px; margin: 0 auto 30px auto; line-height: 1.6; }
+    
+    /* फीचर कार्ड्स */
+    .feature-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 30px 20px; text-align: center;
+      transition: all 0.3s ease; position: relative; overflow: hidden;
+      box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .feature-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); border-color: var(--accent); }
+    .feature-icon { font-size: 3rem; margin-bottom: 15px; }
+    .feature-card h3 { font-size: 1.3rem; margin-bottom: 10px; color: var(--text); }
+    .feature-card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; line-height: 1.5; }
   </style>
 </head>
 <body>
   <div class="app-container" style="justify-content: center;">
     <div class="main-content" id="mainContent" style="margin-left: 0; max-width: 1200px; width: 100%;">
 
+      <!-- हीरो सेक्शन -->
       <div class="hero">
-        <h1>🎓 राजकीय उच्च माध्यमिक विद्यालय, लछड़सर</h1>
-        <p>कक्षा 12 का ऑनलाइन अध्ययन, टेस्ट और प्रैक्टिस पोर्टल।</p>
-        
-        <!-- यहाँ रोल के हिसाब से बटन बदलेगा -->
-        <div class="nav-action-container" style="margin-top: 30px;" id="navActionBtn">
-          <!-- JS इसे भरेगा -->
+        <div class="hero-content">
+          <h1>🎓 राजकीय उच्च माध्यमिक विद्यालय</h1>
+          <h2 style="font-size: 1.5rem; font-weight: 500; color: #818cf8; margin-bottom: 15px;">लछड़सर (कक्षा 12)</h2>
+          <p>आपका डिजिटल लर्निंग प्लेटफॉर्म। यहाँ से आप अपने कोर्स के नोट्स, पिछले वर्षों के पेपर और ऑनलाइन टेस्ट का अभ्यास कर सकते हैं।</p>
+          
+          <!-- यहाँ रोल के हिसाब से बटन बदलेगा -->
+          <div class="nav-action-container" id="navActionBtn">
+            <!-- JS इसे भरेगा -->
+          </div>
         </div>
       </div>
 
-      <!-- यह ग्रिड भी रोल के हिसाब से बदलेगा -->
-      <div class="grid-2" id="featuresGrid">
+      <!-- फीचर्स ग्रिड (रोल के हिसाब से बदलेगा) -->
+      <div class="grid-3" id="featuresGrid">
         <!-- JS इसे भरेगा -->
       </div>
 
@@ -46,68 +74,86 @@
 
       // 1. एडमिन (Master Admin) के लिए
       if (role === 'admin') {
-        btnContainer.innerHTML = `<a href="admin/index.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 14px 30px;">👑 एडमिन पैनल में जाएँ 🚀</a>`;
+        btnContainer.innerHTML = `<a href="admin/index.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 35px; border-radius: 30px; box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);">👑 मेरा एडमिन पैनल 🚀</a>`;
+        
         featuresGrid.innerHTML = `
-          <div class="card" style="text-align:center;">
-            <h3>👨‍🏫 टीचर मैनेज</h3>
-            <p style="color:var(--muted); margin-bottom: 15px;">नए टीचर्स जोड़ें और उन्हें विषय दें।</p>
-            <a href="admin/teachers.html" class="btn btn-outline btn-block">टीचर देखें</a>
+          <div class="feature-card">
+            <div>
+              <div class="feature-icon">👨‍🏫</div>
+              <h3>टीचर मैनेजमेंट</h3>
+              <p>नए शिक्षकों को जोड़ें और उन्हें उनके विषय आवंटित करें।</p>
+            </div>
+            <a href="admin/teachers.html" class="btn btn-outline btn-block">टीचर्स देखें</a>
           </div>
-          <div class="card" style="text-align:center;">
-            <h3>📊 सभी रिपोर्ट्स</h3>
-            <p style="color:var(--muted); margin-bottom: 15px;">छात्रों के सभी टेस्ट रिजल्ट देखें।</p>
+          <div class="feature-card">
+            <div>
+              <div class="feature-icon">📊</div>
+              <h3>सभी रिपोर्ट्स</h3>
+              <p>सभी छात्रों के टेस्ट के रिजल्ट और प्रदर्शन को देखें।</p>
+            </div>
             <a href="admin/reports.html" class="btn btn-outline btn-block">रिपोर्ट देखें</a>
           </div>
-          <div class="card" style="text-align:center;">
-            <h3>📢 फीडबैक</h3>
-            <p style="color:var(--muted); margin-bottom: 15px;">छात्रों के सुझाव और अनुरोध पढ़ें।</p>
+          <div class="feature-card">
+            <div>
+              <div class="feature-icon">📢</div>
+              <h3>छात्रों के अनुरोध</h3>
+              <p>छात्रों के सुझाव, सवाल और एडमिन रिक्वेस्ट देखें।</p>
+            </div>
             <a href="admin/feedback.html" class="btn btn-outline btn-block">फीडबैक देखें</a>
           </div>
         `;
       } 
       // 2. टीचर के लिए
       else if (role === 'teacher') {
-        btnContainer.innerHTML = `<a href="teacher/index.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 14px 30px;">👨‍🏫 टीचर पैनल में जाएँ 🚀</a>`;
+        btnContainer.innerHTML = `<a href="teacher/index.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 35px; border-radius: 30px; box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);">👨‍🏫 मेरा टीचर पैनल 🚀</a>`;
+        
         featuresGrid.innerHTML = `
-          <div class="card" style="text-align:center;">
-            <h3>📊 मेरे विषय की रिपोर्ट</h3>
-            <p style="color:var(--muted); margin-bottom: 15px;">अपने विषय के छात्रों के रिजल्ट देखें।</p>
+          <div class="feature-card">
+            <div>
+              <div class="feature-icon">📊</div>
+              <h3>छात्रों की रिपोर्ट</h3>
+              <p>अपने विषय के छात्रों के टेस्ट के परिणाम देखें।</p>
+            </div>
             <a href="teacher/reports.html" class="btn btn-outline btn-block">रिपोर्ट देखें</a>
           </div>
-          <div class="card" style="text-align:center;">
-            <h3>📚 प्रश्न बैंक</h3>
-            <p style="color:var(--muted); margin-bottom: 15px;">अपने विषय के अध्यायों के प्रश्न देखें।</p>
+          <div class="feature-card">
+            <div>
+              <div class="feature-icon">📚</div>
+              <h3>प्रश्न बैंक</h3>
+              <p>अपने विषय के सभी अध्यायों के प्रश्नों को देखें और जाँचें।</p>
+            </div>
             <a href="teacher/questions.html" class="btn btn-outline btn-block">प्रश्न देखें</a>
           </div>
         `;
       } 
       // 3. स्टूडेंट या गेस्ट के लिए
       else {
-        btnContainer.innerHTML = `<a href="login.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 14px 30px;">लॉगिन करें / शुरू करें 🚀</a>`;
+        btnContainer.innerHTML = `<a href="login.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 15px 35px; border-radius: 30px; box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);">लॉगिन करें / शुरू करें 🚀</a>`;
+        
         featuresGrid.innerHTML = `
-          <div class="card" style="text-align:center;">
-            <div style="font-size: 3rem; margin-bottom: 10px;">📝</div>
-            <h3>टेस्ट और प्रैक्टिस</h3>
-            <p style="color:var(--muted); margin-bottom: 20px;">विषय और अध्याय चुनकर अपनी तैयारी परखें।</p>
+          <div class="feature-card">
+            <div>
+              <div class="feature-icon">📝</div>
+              <h3>ऑनलाइन टेस्ट</h3>
+              <p>विषय और अध्याय चुनकर अपनी तैयारी को परखें।</p>
+            </div>
             <a href="student/test.html" class="btn btn-outline btn-block">टेस्ट शुरू करें</a>
           </div>
-          <div class="card" style="text-align:center;">
-            <div style="font-size: 3rem; margin-bottom: 10px;">📊</div>
-            <h3>मेरा डैशबोर्ड</h3>
-            <p style="color:var(--muted); margin-bottom: 20px;">अपने पिछले परिणाम और प्रगति देखें।</p>
-            <a href="student/dashboard.html" class="btn btn-outline btn-block">डैशबोर्ड देखें</a>
+          <div class="feature-card">
+            <div>
+              <div class="feature-icon">📖</div>
+              <h3>नोट्स और PYQs</h3>
+              <p>सभी विषयों के नोट्स और पिछले वर्षों के प्रश्न पत्र डाउनलोड करें।</p>
+            </div>
+            <a href="student/dashboard.html" class="btn btn-outline btn-block">स्टडी मटेरियल देखें</a>
           </div>
-          <div class="card" style="text-align:center;">
-            <div style="font-size: 3rem; margin-bottom: 10px;">📌</div>
-            <h3>सूचना पट्ट</h3>
-            <p style="color:var(--muted); margin-bottom: 20px;">स्कूल की नई घोषणाएं और अपडेट्स।</p>
+          <div class="feature-card">
+            <div>
+              <div class="feature-icon">📌</div>
+              <h3>सूचना पट्ट</h3>
+              <p>स्कूल की नई घोषणाएं, टेस्ट शेड्यूल और अपडेट्स।</p>
+            </div>
             <a href="student/notices.html" class="btn btn-outline btn-block">सूचनाएं देखें</a>
-          </div>
-          <div class="card" style="text-align:center;">
-            <div style="font-size: 3rem; margin-bottom: 10px;">📢</div>
-            <h3>सुझाव / रिपोर्ट</h3>
-            <p style="color:var(--muted); margin-bottom: 20px;">प्रश्न जोड़ें या एडमिन से संपर्क करें।</p>
-            <a href="student/report.html" class="btn btn-outline btn-block">अनुरोध भेजें</a>
           </div>
         `;
       }
