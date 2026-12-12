@@ -49,8 +49,6 @@
       cursor: pointer; transition: 0.2s; background: var(--surface);
     }
     .option-label:hover { border-color: var(--accent); }
-    
-    /* जब रेडियो बटन सेलेक्ट होगा (checked) */
     .option-label:has(input[type="radio"]:checked) {
       border-color: var(--accent);
       background: rgba(79, 70, 229, 0.1);
@@ -66,6 +64,24 @@
     .q-btn { width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); cursor: pointer; font-weight: bold; transition: 0.2s;}
     .q-btn.answered { background: var(--success); color: white; border-color: var(--success); }
     .q-btn:hover { transform: scale(1.05); }
+
+    /* 🔥 नया स्मार्ट मॉडल (Popup) */
+    .custom-modal {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.6); backdrop-filter: blur(4px);
+      display: none; align-items: center; justify-content: center; z-index: 9999;
+    }
+    .custom-modal.show { display: flex; }
+    .modal-content {
+      background: var(--surface); border-radius: var(--radius); padding: 25px; 
+      max-width: 400px; width: 90%; text-align: center; box-shadow: var(--shadow);
+      animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    @keyframes popIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .modal-icon { font-size: 3rem; margin-bottom: 10px; }
+    .modal-actions { display: flex; gap: 10px; margin-top: 20px; }
+    .modal-actions button { flex: 1; padding: 12px; border-radius: 8px; border: none; font-weight: 600; cursor: pointer; font-size: 1rem;}
+    .btn-cancel { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+    .btn-confirm { background: var(--danger); color: white; }
   </style>
 </head>
 <body>
@@ -78,16 +94,12 @@
           📝 नई परीक्षा सेट करें
         </h2>
 
-        <!-- STEP 1: SUBJECT -->
         <div class="card setup-step active" id="step1">
           <div class="step-header"><h3>1. विषय चुनें</h3></div>
-          <div class="grid-2" id="subjectList">
-            <!-- JS से भरेगा -->
-          </div>
+          <div class="grid-2" id="subjectList"></div>
           <button class="btn btn-primary" style="margin-top:25px;" onclick="nextStep(2)" disabled id="btnStep1">आगे बढ़ें ▶</button>
         </div>
 
-        <!-- STEP 2: CHAPTERS -->
         <div class="card setup-step" id="step2">
           <div class="step-header">
             <h3>2. अध्याय चुनें</h3> 
@@ -97,13 +109,10 @@
             <button class="btn btn-outline" style="padding:6px 12px; font-size:0.9rem;" onclick="selectAllChapters(true)">सभी चुनें</button>
             <button class="btn btn-outline" style="padding:6px 12px; font-size:0.9rem;" onclick="selectAllChapters(false)">सभी हटाएं</button>
           </div>
-          <div class="chapter-grid" id="chapterList">
-            <!-- JS से भरेगा -->
-          </div>
+          <div class="chapter-grid" id="chapterList"></div>
           <button class="btn btn-primary" style="margin-top:25px;" onclick="nextStep(3)">आगे बढ़ें ▶</button>
         </div>
 
-        <!-- STEP 3: SETTINGS -->
         <div class="card setup-step" id="step3">
           <div class="step-header">
             <h3>3. परीक्षा सेटिंग्स</h3> 
@@ -139,7 +148,6 @@
         </div>
       </div>
 
-      <!-- EXAM SECTION -->
       <div id="examSection">
         <div class="exam-bar">
           <div>
@@ -155,9 +163,7 @@
 
         <div style="display:flex; gap:20px; margin-top:20px; flex-wrap:wrap;">
           <div style="flex:1; min-width:300px;">
-            <div class="question-card" id="questionBox">
-              <!-- JS से भरेगा -->
-            </div>
+            <div class="question-card" id="questionBox"></div>
             <div style="display:flex; justify-content:space-between; margin-top:20px;">
               <button class="btn btn-outline" onclick="prevQuestion()" id="prevBtn">◀ पिछला</button>
               <button class="btn btn-primary" onclick="nextQuestion()" id="nextBtn">अगला ▶</button>
@@ -177,6 +183,19 @@
         </div>
       </div>
 
+    </div>
+  </div>
+
+  <!-- 🔥 नया स्मार्ट पॉपअप (Modal) -->
+  <div class="custom-modal" id="submitModal">
+    <div class="modal-content">
+      <div class="modal-icon">⚠️</div>
+      <h3 style="margin-bottom:10px;">क्या आप परीक्षा जमा करना चाहते हैं?</h3>
+      <p style="color:var(--muted); font-size:0.9rem;">जमा करने के बाद आप अपने उत्तर नहीं बदल पाएंगे।</p>
+      <div class="modal-actions">
+        <button class="btn-cancel" onclick="closeSubmitModal()">रद्द करें</button>
+        <button class="btn-confirm" onclick="confirmSubmit()">हाँ, जमा करें</button>
+      </div>
     </div>
   </div>
 

@@ -12,15 +12,11 @@ let examConfig = {};
 let chaptersData = {};
 
 document.addEventListener("DOMContentLoaded", async () => {
-  // Sidebar को एक्टिवेट करें
   document.querySelector('.sidebar nav a[href*="test.html"]')?.classList.add('active');
-
-  // chapters.json लोड करें
   try {
     const res = await fetch('../data/chapters.json');
     chaptersData = await res.json();
     renderSubjects();
-    
     const studentName = localStorage.getItem('gsssl_student_name') || 'अज्ञात छात्र';
     document.getElementById('exStudentName').innerText = studentName;
   } catch (err) {
@@ -28,7 +24,6 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
 });
 
-// --- STEP 1: SUBJECTS ---
 function renderSubjects() {
   const container = document.getElementById('subjectList');
   container.innerHTML = '';
@@ -36,11 +31,8 @@ function renderSubjects() {
     const sub = chaptersData[key];
     const div = document.createElement('div');
     div.className = 'subject-card';
-    
     if (selectedSubject === key) div.classList.add('selected');
-
     div.innerHTML = `<h3 style="margin-bottom:5px; color:var(--accent);">${sub.hi}</h3><p style="font-size:0.9rem; color:var(--muted);">${sub.en}</p>`;
-    
     div.onclick = () => {
       document.querySelectorAll('.subject-card').forEach(c => c.classList.remove('selected'));
       div.classList.add('selected');
@@ -51,11 +43,9 @@ function renderSubjects() {
   }
 }
 
-// --- STEP NAVIGATION ---
 function nextStep(step) {
   document.querySelectorAll('.setup-step').forEach(el => el.classList.remove('active'));
   document.getElementById(`step${step}`).classList.add('active');
-  
   if (step === 2) {
     renderChapters();
   } else if (step === 3) {
@@ -71,12 +61,10 @@ function nextStep(step) {
   currentStep = step;
 }
 
-// --- STEP 2: CHAPTERS ---
 function renderChapters() {
   const container = document.getElementById('chapterList');
   container.innerHTML = '';
   if (!selectedSubject) return;
-
   const chapters = chaptersData[selectedSubject].chapters;
   chapters.forEach(ch => {
     const label = document.createElement('label');
@@ -90,9 +78,7 @@ function selectAllChapters(select) {
   document.querySelectorAll('.chapter-card input').forEach(cb => cb.checked = select);
 }
 
-// --- STEP 3: START EXAM ---
 async function startExam() {
-  // 🔥 1. प्रोफाइल चेक (नया जोड़ा गया है)
   if (localStorage.getItem('gsssl_profile_complete') !== 'true') {
     alert("कृपया परीक्षा शुरू करने से पहले अपनी प्रोफाइल (नाम और फोन नंबर) पूरी करें!");
     window.location.href = 'profile.html';
@@ -110,7 +96,6 @@ async function startExam() {
 
   examConfig = { subject: selectedSubject, chapters: selectedChapters, level, mode, timeLimit };
 
-  // 2. प्रश्न लोड करें
   let qs = await window.loadQuestions(selectedSubject, selectedChapters, level);
   
   if (!qs || qs.length === 0) {
@@ -120,13 +105,10 @@ async function startExam() {
     return;
   }
 
-  // 3. रिपीट रोकने का लॉजिक (Local Storage से पिछले टेस्ट के ID लाएं)
   const pastIds = JSON.parse(localStorage.getItem('gsssl_past_questions') || '[]');
-  
   let newQs = qs.filter(q => !pastIds.includes(q.id));
   let oldQs = qs.filter(q => pastIds.includes(q.id));
 
-  // 4. रैंडमाइजेशन फंक्शन (Fisher-Yates Shuffle)
   function shuffle(array) {
     for (let i = array.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -137,14 +119,10 @@ async function startExam() {
 
   newQs = shuffle(newQs);
   oldQs = shuffle(oldQs);
-
-  // नए और पुराने प्रश्नों को मिलाकर काउंट के हिसाब से काटें (नए प्रश्नों को प्राथमिकता)
   let finalQs = [...newQs, ...oldQs].slice(0, qCount);
   
-  // 5. इस टेस्ट के प्रश्नों के ID को localStorage में सेव करें
   const currentIds = finalQs.map(q => q.id);
   let updatedPastIds = [...new Set([...pastIds, ...currentIds])];
-  
   if (updatedPastIds.length > 500) updatedPastIds = updatedPastIds.slice(-500);
   localStorage.setItem('gsssl_past_questions', JSON.stringify(updatedPastIds));
 
@@ -152,7 +130,6 @@ async function startExam() {
   currentQIndex = 0;
   studentAnswers = {};
   
-  // UI बदलें
   document.getElementById('setupSection').style.display = 'none';
   document.getElementById('examSection').style.display = 'block';
   document.getElementById('exSubjectName').innerText = chaptersData[selectedSubject].hi;
@@ -164,7 +141,6 @@ async function startExam() {
   startTimer();
 }
 
-// --- TIMER ---
 function startTimer() {
   updateTimerDisplay();
   timerInterval = setInterval(() => {
@@ -172,8 +148,16 @@ function startTimer() {
     updateTimerDisplay();
     if (timeLeft <= 0) {
       clearInterval(timerInterval);
-      alert("समय समाप्त! परीक्षा स्वतः जमा हो रही है।");
-      submitExam(true);
+      // 🔥 यहाँ भी हम कस्टम मॉडल का इस्तेमाल करेंगे
+      document.getElementById('submitModal').classList.add('show');
+      document.querySelector('.modal-icon').innerText = "⏰";
+      document.querySelector('.modal-content h3').innerText = "समय समाप्त हो गया!";
+      document.querySelector('.modal-content p').innerText = "आपकी परीक्षा स्वतः जमा की जा रही है।";
+      document.querySelector('.modal-actions .btn-cancel').style.display = 'none';
+      document.querySelector('.modal-actions .btn-confirm').innerText = "परिणाम देखें";
+      
+      // 3 सेकंड बाद खुद जमा कर दें (ताकि छात्र को पता चले)
+      setTimeout(() => { confirmSubmit(true); }, 3000);
     }
   }, 1000);
 }
@@ -186,22 +170,21 @@ function updateTimerDisplay() {
   if (timeLeft < 60) el.style.color = '#ef4444'; 
 }
 
-// --- QUESTION RENDER ---
 function renderQuestion(index) {
   if (index < 0 || index >= allQuestions.length) return;
   currentQIndex = index;
   const q = allQuestions[index];
   const box = document.getElementById('questionBox');
   
-  let html = `<div class="q-text">Q${index+1}. ${q.question}</div>`;
+  let html = `<div class="q-text" style="font-size:1.1rem; font-weight:600; margin-bottom:15px;">प्रश्न ${index+1}. ${q.question}</div>`;
   
   if (q.type === 'mcq') {
-    html += `<div class="options-list" style="display:flex; flex-direction:column; gap:10px;">`;
+    html += `<div class="options-list">`;
     q.options.forEach((opt, i) => {
       const letter = String.fromCharCode(65 + i);
       const isChecked = studentAnswers[index] === letter ? 'checked' : '';
       html += `
-        <label class="option-label" style="display:flex; align-items:center; gap:10px; padding:12px; border:1px solid var(--border); border-radius:8px; cursor:pointer;">
+        <label class="option-label">
           <input type="radio" name="q${index}" value="${letter}" ${isChecked} onchange="saveAnswer(${index}, '${letter}')">
           <span><strong>${letter})</strong> ${opt}</span>
         </label>
@@ -213,7 +196,6 @@ function renderQuestion(index) {
     html += `<input type="text" placeholder="अपना उत्तर यहाँ लिखें..." value="${val}" oninput="saveAnswer(${index}, this.value)" style="padding:15px; font-size:1.1rem; width:100%; border:1px solid var(--border); border-radius:8px;">`;
   }
 
-  // Practice Mode Logic
   if (examConfig.mode === 'PRACTICE' && studentAnswers[index] !== undefined) {
     const isCorrect = (q.type === 'mcq') ? (studentAnswers[index] === q.answer) : (studentAnswers[index].toLowerCase().trim() === q.answer.toLowerCase().trim());
     html += `<div style="margin-top:15px; padding:10px; border-radius:8px; background:${isCorrect ? '#dcfce7' : '#fee2e2'}; color:${isCorrect ? '#166534' : '#991b1b'}; font-weight:600;">
@@ -222,7 +204,6 @@ function renderQuestion(index) {
   }
 
   box.innerHTML = html;
-
   document.getElementById('prevBtn').disabled = (index === 0);
   document.getElementById('nextBtn').innerText = (index === allQuestions.length - 1) ? 'अंतिम' : 'अगला ▶';
 }
@@ -236,7 +217,7 @@ function saveAnswer(qIndex, value) {
 function prevQuestion() { renderQuestion(currentQIndex - 1); }
 function nextQuestion() { 
   if (currentQIndex < allQuestions.length - 1) renderQuestion(currentQIndex + 1);
-  else submitExam(false);
+  else submitExam(false); // यहाँ भी सबमिट मॉडल खुलेगा
 }
 
 function renderPallet() {
@@ -251,8 +232,32 @@ function renderPallet() {
   });
 }
 
+// 🔥 नया लॉजिक: ब्राउज़र का popup हटाकर कस्टम मॉडल दिखाना
 function submitExam(isAuto = false) {
-  if (!isAuto && !confirm("क्या आप वाकई परीक्षा जमा करना चाहते हैं?")) return;
+  if (isAuto) {
+    confirmSubmit(true);
+    return;
+  }
+  
+  // रीसेट मॉडल UI (अगर समय समाप्त वाले स्टेट से आ रहे हैं)
+  document.querySelector('.modal-icon').innerText = "⚠️";
+  document.querySelector('.modal-content h3').innerText = "क्या आप परीक्षा जमा करना चाहते हैं?";
+  document.querySelector('.modal-content p').innerText = "जमा करने के बाद आप अपने उत्तर नहीं बदल पाएंगे।";
+  document.querySelector('.modal-actions .btn-cancel').style.display = 'block';
+  document.querySelector('.modal-actions .btn-confirm').innerText = "हाँ, जमा करें";
+  
+  // मॉडल खोलें
+  document.getElementById('submitModal').classList.add('show');
+}
+
+// मॉडल बंद करने का फंक्शन
+function closeSubmitModal() {
+  document.getElementById('submitModal').classList.remove('show');
+}
+
+// असली सबमिट लॉजिक
+function confirmSubmit(isAuto = false) {
+  closeSubmitModal();
   clearInterval(timerInterval);
 
   let score = 0;
@@ -270,7 +275,6 @@ function submitExam(isAuto = false) {
     timeTaken: (examConfig.timeLimit * 60) - timeLeft, reviewData: review, mode: examConfig.mode
   };
 
-  // रिजल्ट को सेशन में सेव करें और रिजल्ट पेज पर भेजें
   sessionStorage.setItem('gsssl_current_result', JSON.stringify(finalResult));
   window.location.href = 'result.html';
 }
