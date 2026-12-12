@@ -1,0 +1,290 @@
+ID: ENG_CH5_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of the chapter 'Indigo'?
+A: Louis Fischer
+B: Selma Lagerlöf
+C: William Douglas
+D: Anees Jung
+ANS: Louis Fischer
+EXP: 'Indigo' is an excerpt from Louis Fischer's famous biography 'The Life of Mahatma Gandhi'.
+---
+ID: ENG_CH5_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who was the poor sharecropper from Champaran who persuaded Mahatma Gandhi to visit his district?
+A: Rajkumar Shukla
+B: Rajendra Prasad
+C: J.B. Kripalani
+D: Brij Kishor Babu
+ANS: Rajkumar Shukla
+EXP: Rajkumar Shukla, a resolute and illiterate sharecropper from Champaran, followed Gandhi everywhere until Gandhi agreed to visit Champaran.
+---
+ID: ENG_CH5_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: In which state is the Champaran district located?
+A: Bihar
+B: Uttar Pradesh
+C: Gujarat
+D: West Bengal
+ANS: Bihar
+EXP: Champaran is located in the foothills of the towering Himalayas in Bihar, near the kingdom of Nepal.
+---
+ID: ENG_CH5_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What percentage of their land were Champaran sharecroppers forced to plant with indigo under the ancient arrangement?
+A: 15 per cent
+B: 25 per cent
+C: 50 per cent
+D: 10 per cent
+ANS: 15 per cent
+EXP: Under the tinkathia system, Indian tenants were compelled by British landlords to plant three-twentieths or 15 per cent of their holdings with indigo and surrender the entire harvest as rent.
+---
+ID: ENG_CH5_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Where did Rajkumar Shukla first meet Mahatma Gandhi in December 1916?
+A: At the annual convention of the Indian National Congress in Lucknow
+B: At Sabarmati Ashram in Ahmedabad
+C: At the railway station in Patna
+D: At the courthouse in Motihari
+ANS: At the annual convention of the Indian National Congress in Lucknow
+EXP: Shukla approached Gandhi at the December 1916 annual convention of the Indian National Congress party in Lucknow to complain about the injustice of the landlord system in Bihar.
+---
+ID: ENG_CH5_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What percentage of refund did Mahatma Gandhi finally agree to accept from the British planters for the sharecroppers?
+A: 25 per cent
+B: 50 per cent
+C: 75 per cent
+D: 100 per cent
+ANS: 25 per cent
+EXP: When the planters offered to refund 25 per cent, Gandhi took them at their word, breaking the deadlock because the amount mattered less than the landlords' surrender of prestige.
+---
+ID: ENG_CH5_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Which country had developed synthetic indigo, making natural indigo cultivation unprofitable for British landlords?
+A: Germany
+B: France
+C: Japan
+D: Russia
+ANS: Germany
+EXP: The landlords learned that Germany had developed synthetic indigo, so they obtained agreements from sharecroppers to pay compensation for being released from the 15 per cent arrangement.
+---
+ID: ENG_CH5_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: At Rajendra Prasad's house in Patna, the servants mistook Gandhi for another ________ because he was dressed simply and accompanied by Rajkumar Shukla.
+ANS: peasant
+EXP: The servants knew Shukla as a poor yeoman who pestered their master, so they took Gandhi to be another peasant and did not allow him to draw water from the well.
+---
+ID: ENG_CH5_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Gandhi first stopped at ________, which was en route to Champaran, to obtain more complete information about conditions than Shukla could impart.
+ANS: Muzzafarpur
+EXP: In Muzzafarpur, Professor J.B. Kripalani received Gandhi at the railway station at midnight with a large body of students.
+---
+ID: ENG_CH5_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The capital of Champaran where thousands of peasants demonstrated around the courthouse was ________.
+ANS: Motihari
+EXP: When Gandhi received a summons to appear in court in Motihari, peasants gathered in thousands, marking the beginning of their liberation from fear of the British.
+---
+ID: ENG_CH5_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Mahatma Gandhi chide the lawyers of Muzzafarpur?
+A: For collecting big fees from the poor sharecroppers
+B: For refusing to wear khadi clothes
+C: For arriving late to the railway station
+D: For supporting the British planters in court
+ANS: For collecting big fees from the poor sharecroppers
+EXP: Gandhi scolded the lawyers for charging high fees from crushed and fear-stricken peasants and concluded that taking such cases to law courts did little good.
+---
+ID: ENG_CH5_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why was it considered an extraordinary thing in those days for Professor Malkani to harbour Gandhi in Muzzafarpur?
+A: Because Malkani was a government school teacher, and in smaller localities Indians were afraid to show sympathy for advocates of home-rule
+B: Because Professor Malkani lived in a tiny hut with no extra room
+C: Because Malkani was a close relative of the British Commissioner
+D: Because Gandhi had forbidden government servants from meeting him
+ANS: Because Malkani was a government school teacher, and in smaller localities Indians were afraid to show sympathy for advocates of home-rule
+EXP: Sheltering a nationalist leader like Gandhi risked a government teacher's job and safety under British rule.
+---
+ID: ENG_CH5_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Gandhi respond when he was served an official police notice ordering him to quit Champaran immediately?
+A: He signed a receipt for the notice and wrote on it that he would disobey the order
+B: He immediately boarded the next train back to Ahmedabad
+C: He hid in Rajendra Prasad's house for two weeks
+D: He paid a heavy fine to the Superintendent of Police
+ANS: He signed a receipt for the notice and wrote on it that he would disobey the order
+EXP: In consequence of his written refusal to leave, Gandhi received a summons to appear in court the very next day, initiating civil disobedience in India.
+---
+ID: ENG_CH5_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What 'conflict of duties' did Mahatma Gandhi tell the court he was involved in at Motihari?
+A: On the one hand, not to set a bad example as a lawbreaker; on the other hand, to render humanitarian and national service
+B: Choosing between practicing law in South Africa or India
+C: Deciding whether to support the British army or German forces
+D: Balancing his family responsibilities with Ashram duties
+ANS: On the one hand, not to set a bad example as a lawbreaker; on the other hand, to render humanitarian and national service
+EXP: Gandhi pleaded guilty and stated that he disregarded the order to leave not for want of respect for lawful authority, but in obedience to the higher law of our being—the voice of conscience.
+---
+ID: ENG_CH5_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What made the prominent Bihar lawyers finally decide to follow Gandhi into jail if he was arrested?
+A: They realized it would be shameful desertion if Gandhi, a total stranger, was ready to go to prison for the peasants while they went home
+B: Gandhi promised to pay double their usual court fees
+C: The British magistrate threatened to cancel their law licenses
+D: Rajkumar Shukla threatened to boycott their offices
+ANS: They realized it would be shameful desertion if Gandhi, a total stranger, was ready to go to prison for the peasants while they went home
+EXP: When the lawyers told Gandhi they were ready to follow him into jail, Gandhi happily exclaimed, 'The battle of Champaran is won.'
+---
+ID: ENG_CH5_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Mahatma Gandhi improve the cultural and social backwardness in Champaran villages?
+A: He appealed for teachers, opened primary schools in six villages, arranged doctors for basic healthcare, and taught cleanliness and community sanitation
+B: He built large modern factories and shopping malls
+C: He distributed free gold coins to every family
+D: He sent all the villagers to study in London
+ANS: He appealed for teachers, opened primary schools in six villages, arranged doctors for basic healthcare, and taught cleanliness and community sanitation
+EXP: Mahadev Desai, Narhari Parikh, their wives, Kasturbai Gandhi, and Devadas joined the effort to educate children and improve hygiene in Champaran.
+---
+ID: ENG_CH5_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Which three medicines were available to the volunteer doctor in Champaran for treating common ailments?
+A: Castor oil, quinine, and sulphur ointment
+B: Penicillin, aspirin, and insulin
+C: Turmeric, honey, and ginger
+D: Paracetamol, cough syrup, and iodine
+ANS: Castor oil, quinine, and sulphur ointment
+EXP: Anyone with a coated tongue was given a dose of castor oil; anybody with malaria fever received quinine plus castor oil; anybody with skin eruptions received ointment plus castor oil.
+---
+ID: ENG_CH5_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The British Lieutenant-Governor of the province ordered the case against Gandhi to be dropped, marking the first triumph of ________ in modern India.
+ANS: civil disobedience
+EXP: Gandhi's peaceful, principled defiance forced the British authorities to drop the case against him.
+---
+ID: ENG_CH5_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Gandhi explained that the real relief for the Champaran peasants was to be free from ________.
+ANS: fear
+EXP: According to Gandhi, where peasants are so crushed and fear-stricken, law courts are useless; freedom from fear is the true remedy.
+---
+ID: ENG_CH5_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Gandhi opposed his lawyer friends' idea of keeping the English pacifist ________ in Champaran to help them, saying it showed the weakness of their heart.
+ANS: Charles Freer Andrews
+EXP: Gandhi taught them a lesson in self-reliance by refusing to lean on an Englishman as a prop in a just cause.
+---
+ID: ENG_CH5_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did Mahatma Gandhi consider the 25 per cent refund by British planters a major victory rather than a compromise?
+A: Because the landlords had been obliged to surrender part of the money and, with it, part of their prestige, teaching peasants that they had rights and defenders
+B: Because 25 per cent was more money than the peasants had originally paid
+C: Because Gandhi wanted to invest the 25 per cent in British banks
+D: Because the British government agreed to leave India immediately
+ANS: Because the landlords had been obliged to surrender part of the money and, with it, part of their prestige, teaching peasants that they had rights and defenders
+EXP: Previously, planters behaved as lords above the law; the settlement gave peasants courage and led within a few years to the planters abandoning their estates.
+---
+ID: ENG_CH5_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How was Mahatma Gandhi's politics intertwined with the practical, day-to-day problems of millions?
+A: His loyalty was not to abstractions, but to living human beings; he combined political struggle with social upliftment, hygiene, education, and self-reliance
+B: He focused strictly on speeches in big cities and ignored rural poverty
+C: He believed political independence had to wait until every village had a university
+D: He relied solely on foreign diplomats to negotiate reforms
+ANS: His loyalty was not to abstractions, but to living human beings; he combined political struggle with social upliftment, hygiene, education, and self-reliance
+EXP: Champaran was not an act of defiance alone—it grew out of an attempt to alleviate the distress of large numbers of poor peasants and mould a new free Indian.
+---
+ID: ENG_CH5_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What happened at the courthouse in Motihari that proved the British authorities were powerless without Gandhi's cooperation?
+A: The officials could not regulate the massive spontaneous crowd of peasants and had to seek Gandhi's help to keep order
+B: The magistrate resigned from his post on the spot
+C: The British army surrendered their weapons to the farmers
+D: The courthouse building collapsed during the trial
+ANS: The officials could not regulate the massive spontaneous crowd of peasants and had to seek Gandhi's help to keep order
+EXP: Gandhi was polite and friendly, helping them regulate the crowd, which gave concrete proof that British might—hitherto dreaded and unquestioned—could be challenged by Indians.
+---
+ID: ENG_CH5_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did Gandhi call Champaran an episode that became a turning-point in his life?
+A: Because what began as an ordinary attempt to help poor peasants turned into a declaration that the British could not order him about in his own country
+B: Because he decided to settle permanently in Bihar after Champaran
+C: Because he was elected President of the Indian National Congress there
+D: Because he abandoned non-violence after seeing the planters' cruelty
+ANS: Because what began as an ordinary attempt to help poor peasants turned into a declaration that the British could not order him about in his own country
+EXP: As Gandhi explained to Louis Fischer in 1942 at Sevagram, Champaran marked the decisive start of urging the departure of the British through non-violent mass action.
+---
+ID: ENG_CH5_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What happened when Kasturbai Gandhi spoke to a woman in Champaran about the filthy state of her clothes?
+A: The woman took Kasturbai into her hut and showed her there was no box or cupboard for clothes and that the sari she was wearing was the only one she had
+B: The woman became angry and asked Kasturbai to leave the village
+C: The woman promised to buy ten new saris the next day
+D: The woman blamed the British landlords for stealing her clothes
+ANS: The woman took Kasturbai into her hut and showed her there was no box or cupboard for clothes and that the sari she was wearing was the only one she had
+EXP: This poignant incident highlights the extreme poverty of Champaran's rural households beneath the surface of social backwardness.
+---
+ID: ENG_CH5_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which of the following qualities best characterizes Rajkumar Shukla in 'Indigo'?
+A: Resolute, persistent, and determined
+B: Wealthy, arrogant, and impatient
+C: Timid, indecisive, and careless
+D: Educated, eloquent, and politically powerful
+ANS: Resolute, persistent, and determined
+EXP: Though illiterate and emaciated, Shukla accompanied Gandhi to Cawnpore, Ahmedabad, and Calcutta, sitting beside him for weeks until Gandhi fixed a date.
+---
+ID: ENG_CH5_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In June, Gandhi was summoned to ________, the Lieutenant-Governor, and before going he met leading associates to lay detailed plans for civil disobedience if he should not return.
+ANS: Sir Edward Gait
+EXP: Gandhi had four protracted interviews with Sir Edward Gait, resulting in the appointment of an official commission of inquiry into the indigo sharecroppers' situation.
+---
+ID: ENG_CH5_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Gandhi never contented himself with large political or economic solutions; while in Champaran, he kept a long-distance watch on the ________ by mail and sent regular instructions.
+ANS: ashram
+EXP: Even while leading the historic Champaran movement, Gandhi wrote regular financial instructions to the ashram, even asking when it was time to fill in the old latrine trenches and dig new ones.
+---
+ID: ENG_CH5_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: When Gandhi visited the secretary of the British landlords' association in Tirhut, the secretary refused to give information to an ________.
+ANS: outsider
+EXP: Gandhi replied that he was no outsider in his own country, and later when the British official commissioner of Tirhut division bullied him to leave, Gandhi proceeded to Motihari instead.
+---
+ID: ENG_CH5_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The official inquiry commission assembled a crushing mountain of ________ against the big planters, forcing them to agree in principle to make refunds to the peasants.
+ANS: evidence
+EXP: Gandhi was the sole representative of the peasants on the commission alongside landlords and government officials.
+---

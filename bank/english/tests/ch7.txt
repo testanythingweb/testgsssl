@@ -1,0 +1,290 @@
+ID: ENG_CH7_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who wrote Part I of the chapter 'The Interview'?
+A: Christopher Silvester
+B: Umberto Eco
+C: Mukund Padmanabhan
+D: Asokamitran
+ANS: Christopher Silvester
+EXP: Part I of 'The Interview' is an excerpt from the 'Introduction to The Penguin Book of Interviews', edited by Christopher Silvester.
+---
+ID: ENG_CH7_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is being interviewed by Mukund Padmanabhan in Part II of 'The Interview'?
+A: Umberto Eco
+B: Rudyard Kipling
+C: V.S. Naipaul
+D: Lewis Carroll
+ANS: Umberto Eco
+EXP: Part II is an extract from an interview of Italian novelist and professor Umberto Eco conducted by Mukund Padmanabhan from 'The Hindu'.
+---
+ID: ENG_CH7_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: About how many years ago was the interview invented as a journalistic form?
+A: A little over 130 years ago
+B: About 50 years ago
+C: Nearly 500 years ago
+D: Around 20 years ago
+ANS: A little over 130 years ago
+EXP: Since its invention a little over 130 years ago, the interview has become a commonplace of journalism.
+---
+ID: ENG_CH7_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Which famous novel brought Umberto Eco massive international fame and sold more than 10 million copies?
+A: The Name of the Rose
+B: The Da Vinci Code
+C: Foucault's Pendulum
+D: Alice in Wonderland
+ANS: The Name of the Rose
+EXP: Published in 1980, Umberto Eco's novel 'The Name of the Rose' sold over 10 million copies despite being a serious detective yarn delving into metaphysics, theology, and medieval history.
+---
+ID: ENG_CH7_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What is the primary academic subject in which Umberto Eco was a renowned professor at the University of Bologna?
+A: Semiotics (the study of signs)
+B: Quantum Physics
+C: Modern Economics
+D: Marine Biology
+ANS: Semiotics (the study of signs)
+EXP: Umberto Eco was a scholar of semiotics—the study of signs—and literary interpretation before turning to writing fiction around age 50.
+---
+ID: ENG_CH7_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What does Umberto Eco call the empty spaces in our lives—like waiting for an elevator—which he uses to write?
+A: Interstices
+B: Paragraphs
+C: Mirages
+D: Intervals
+ANS: Interstices
+EXP: Eco explains that if you eliminate the empty spaces from the universe, it becomes as big as his fist; similarly, working in 'interstices' (brief spare moments) lets him produce huge volumes of work.
+---
+ID: ENG_CH7_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who referred to interviews as 'an ordeal'?
+A: H.G. Wells
+B: Saul Bellow
+C: Rudyard Kipling
+D: Denis Brian
+ANS: H.G. Wells
+EXP: In an 1894 interview, H.G. Wells referred to 'the interviewing ordeal', though he was a fairly frequent interviewee and later interviewed Joseph Stalin in 1934.
+---
+ID: ENG_CH7_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Some people believe that in primitive cultures, if one takes a photographic portrait of somebody, one is stealing that person's ________.
+ANS: soul
+EXP: Silvester mentions this belief to explain why many celebrities despise interviews as an unwarranted intrusion into their lives that diminishes them.
+---
+ID: ENG_CH7_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Nobel laureate Saul Bellow once described interviews as being like ________ on his windpipe.
+ANS: thumbprints
+EXP: Despite consenting to be interviewed on several occasions, Saul Bellow vividly expressed his discomfort by comparing interviews to thumbprints on his windpipe.
+---
+ID: ENG_CH7_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Umberto Eco considers himself an ________ who writes novels on Sundays, rather than primarily a novelist.
+ANS: academic scholar
+EXP: Eco explicitly states that he participates in academic conferences rather than Pen Clubs and writers' meetings, identifying himself with the academic community.
+---
+ID: ENG_CH7_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Lewis Carroll, the creator of 'Alice in Wonderland', have a 'just horror of the interviewer'?
+A: He never consented to be interviewed because he feared being lionized (treated like a celebrity)
+B: He had lost his voice in childhood
+C: He disliked all newspapers and books
+D: He lived in complete isolation on a remote island
+ANS: He never consented to be interviewed because he feared being lionized (treated like a celebrity)
+EXP: Lewis Carroll repelled would-be interviewers, autograph seekers, and persistent petitioners alike, later amusingly recounting his success in silencing them.
+---
+ID: ENG_CH7_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What extreme view did Rudyard Kipling and his wife Caroline hold regarding interviews?
+A: They considered interviewing immoral, a crime, an assault, and cowardly, meriting punishment
+B: They believed every citizen should be interviewed daily
+C: They charged exorbitant fees for every interview
+D: They only allowed interviews conducted in poetry
+ANS: They considered interviewing immoral, a crime, an assault, and cowardly, meriting punishment
+EXP: Caroline Kipling wrote in her diary that her husband refused two reporters in Boston, declaring no respectable man would ask for or give an interview—yet Kipling himself had earlier interviewed Mark Twain.
+---
+ID: ENG_CH7_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How does Denis Brian highlight the power and importance of the interviewer in modern times?
+A: Almost everything of moment reaches us through one man asking questions of another, giving the interviewer unprecedented power and influence
+B: Interviewers control all government budgets worldwide
+C: Interviewers are the only people allowed to write history books
+D: Interviewers decide which novels win literary awards
+ANS: Almost everything of moment reaches us through one man asking questions of another, giving the interviewer unprecedented power and influence
+EXP: Despite its drawbacks, Denis Brian observes that the interview is our most vivid contemporary impression of notable people.
+---
+ID: ENG_CH7_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: According to Umberto Eco, what single philosophical interest runs through all his academic books, children's books, and novels?
+A: Peace and non-violence
+B: Space exploration and astronomy
+C: Ancient Roman warfare
+D: Financial banking systems
+ANS: Peace and non-violence
+EXP: Eco explains that behind the apparent diversity of his works lies a single ethical and philosophical concern—peace and non-violence—woven even into his books for children.
+---
+ID: ENG_CH7_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Umberto Eco's professor praise his doctoral dissertation, and how did it shape Eco's future writing style?
+A: The professor noted that Eco told the story of his research including trials and errors, inspiring Eco to write scholarly books in a narrative style
+B: The professor rejected the thesis for being too short
+C: The professor told Eco never to write fiction
+D: The professor advised Eco to copy classical Latin authors
+ANS: The professor noted that Eco told the story of his research including trials and errors, inspiring Eco to write scholarly books in a narrative style
+EXP: Unlike typical scholars who state hypotheses, correct misconceptions, and present conclusions dryly, Eco wrote his thesis as a story, which later made his essays read like creative narratives.
+---
+ID: ENG_CH7_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Umberto Eco start writing novels at the age of around fifty?
+A: By accident—one day having nothing to do, he started writing a novel which satisfied his taste for narration
+B: Because his university forced him to retire early
+C: Because a film director paid him in advance for a script
+D: Because he wanted to compete with his close friend Roland Barthes
+ANS: By accident—one day having nothing to do, he started writing a novel which satisfied his taste for narration
+EXP: Eco contrasts himself with his friend Roland Barthes, who was frustrated at being an essayist rather than a novelist; Eco never felt such frustration and turned to novels purely by chance.
+---
+ID: ENG_CH7_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why does Umberto Eco refuse to be annoyed when journalists and the public know him primarily as a novelist rather than an academic?
+A: Because he realizes that through novels he can reach a much larger audience than through scholarly works on semiotics
+B: Because he dislikes teaching at the university
+C: Because he earned no respect from his academic colleagues
+D: Because he forgot all his research on semiotics
+ANS: Because he realizes that through novels he can reach a much larger audience than through scholarly works on semiotics
+EXP: Eco notes pragmatically that he cannot expect to have one million readers with stuff on semiotics, so reaching millions through novels is natural and welcome.
+---
+ID: ENG_CH7_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: V.S. Naipaul feels that some people are ________ by interviews and lose a part of themselves.
+ANS: wounded
+EXP: Like primitive cultures fearing the theft of a soul through a photograph, V.S. Naipaul viewed interviews as personally damaging.
+---
+ID: ENG_CH7_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: While waiting for Mukund Padmanabhan's elevator to come up from the first to the third floor, Umberto Eco had already written an ________.
+ANS: article
+EXP: Eco uses this real-time example to illustrate how productively he utilizes brief empty spaces ('interstices').
+---
+ID: ENG_CH7_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Umberto Eco had already acquired a formidable reputation as a scholar for his ideas on semiotics, literary interpretation, and ________ aesthetics before turning to fiction.
+ANS: medieval
+EXP: Eco had written over 40 scholarly works of non-fiction alongside his five novels.
+---
+ID: ENG_CH7_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why does Umberto Eco call the huge success of 'The Name of the Rose' a mystery?
+A: Because books are not easily categorized and nobody can predict why a difficult medieval detective novel became a massive bestseller at that exact historical moment
+B: Because the publisher lost all sales records of the book
+C: Because the book was published anonymously without his name
+D: Because it was banned in all European countries
+ANS: Because books are not easily categorized and nobody can predict why a difficult medieval detective novel became a massive bestseller at that exact historical moment
+EXP: Eco points out that neither he nor his publishers can explain why it sold 10–15 million copies—had it been written ten years earlier or ten years later, it might not have achieved the same success.
+---
+ID: ENG_CH7_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How does Umberto Eco counter the view of journalists and publishers that people only like 'trash' and dislike difficult reading experiences?
+A: He argues that the massive sales of 'The Name of the Rose' prove millions of readers enjoy serious, challenging books rather than always wanting easy entertainment
+B: He agrees completely and vows to write only simple comic books
+C: He claims that readers buy serious books only to decorate their shelves
+D: He states that television has completely replaced reading
+ANS: He argues that the massive sales of 'The Name of the Rose' prove millions of readers enjoy serious, challenging books rather than always wanting easy entertainment
+EXP: Eco compares serious reading to watching television all day—people sometimes want demanding intellectual experiences, which explains why 2–3 million copies sold in the U.S. alone.
+---
+ID: ENG_CH7_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What contradiction does Christopher Silvester point out in the attitudes of writers like Rudyard Kipling and H.G. Wells toward interviews?
+A: Although they publicly condemned or dreaded interviews as crimes or ordeals, they themselves willingly interviewed others or frequently gave interviews
+B: They secretly owned major daily newspapers in London
+C: They paid journalists to write negative reviews of their own books
+D: They refused to speak in English during interviews
+ANS: Although they publicly condemned or dreaded interviews as crimes or ordeals, they themselves willingly interviewed others or frequently gave interviews
+EXP: Kipling called interviewing an assault yet interviewed Mark Twain, and H.G. Wells called it an ordeal yet interviewed Joseph Stalin.
+---
+ID: ENG_CH7_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What did the American publisher tell Umberto Eco when she first agreed to publish 'The Name of the Rose' in the United States?
+A: She loved the book but did not expect to sell more than 3,000 copies in a country where nobody had seen a cathedral or studied Latin
+B: She guaranteed it would sell twenty million copies in the first week
+C: She asked him to rewrite the story in modern New York
+D: She refused to pay any advance royalty
+ANS: She loved the book but did not expect to sell more than 3,000 copies in a country where nobody had seen a cathedral or studied Latin
+EXP: Despite her modest initial print run of 3,000 copies, the novel ended up selling two or three million copies in the U.S. alone.
+---
+ID: ENG_CH7_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How does Part II of 'The Interview' illustrate the positive side of interviewing described in Part I?
+A: Mukund Padmanabhan asks thoughtful, respectful questions that allow Umberto Eco to reveal his intellect, humility, and creative process naturally
+B: Mukund traps Umberto Eco into admitting academic plagiarism
+C: Umberto Eco refuses to answer any personal questions and walks out
+D: The interview focuses exclusively on gossip about Italian celebrities
+ANS: Mukund Padmanabhan asks thoughtful, respectful questions that allow Umberto Eco to reveal his intellect, humility, and creative process naturally
+EXP: Instead of being an intrusive 'thumbprint on the windpipe', Mukund's interview serves as a 'supremely serviceable medium of communication' as praised in Part I.
+---
+ID: ENG_CH7_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Who was the late friend of Umberto Eco who remained an essayist all his life and died before ever writing a novel?
+A: Roland Barthes
+B: Saul Bellow
+C: Denis Brian
+D: Mark Twain
+ANS: Roland Barthes
+EXP: Roland Barthes always felt frustrated that he was an essayist and not a novelist, wanting to do creative writing one day or another, whereas Eco stumbled into novel writing effortlessly.
+---
+ID: ENG_CH7_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In Part I, Christopher Silvester notes that depending on one's viewpoint, the interview is seen either as a source of truth or, in its practice, an ________.
+ANS: art
+EXP: In its highest form, the interview is celebrated as a source of truth and an art, even while celebrities condemn it as an intrusion.
+---
+ID: ENG_CH7_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Umberto Eco's doctoral dissertation was published as a book when he was ________ years old, marking the beginning of his narrative style in scholarly writing.
+ANS: 22
+EXP: At age 22, Eco understood that scholarly books should be written the way he had done—by telling the story of research.
+---
+ID: ENG_CH7_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: David Lodge once remarked in a letter to Umberto Eco that he could not understand how one man could do all the things ________ does.
+ANS: Eco
+EXP: David Lodge's amazement prompted Mukund Padmanabhan to ask Eco about the secret behind his extraordinary productivity.
+---
+ID: ENG_CH7_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: According to Eco, 'The Name of the Rose' is a ________ yarn at one level, yet it also delves into metaphysics, theology, and medieval history.
+ANS: detective
+EXP: Its multi-layered blend of a gripping detective plot with deep philosophical themes contributed to its unique appeal.
+---

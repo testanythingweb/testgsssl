@@ -1,0 +1,290 @@
+ID: ENG_CH10_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the poet of the poem 'Keeping Quiet'?
+A: Pablo Neruda
+B: Kamala Das
+C: John Keats
+D: Robert Frost
+ANS: Pablo Neruda
+EXP: 'Keeping Quiet' is written by the Nobel Prize-winning Chilean poet Pablo Neruda (pen name of Neftali Ricardo Reyes Basoalto).
+---
+ID: ENG_CH10_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Up to what number does the poet ask everyone to count before keeping still?
+A: Twelve
+B: Ten
+C: Twenty
+D: One hundred
+ANS: Twelve
+EXP: The poem begins with 'Now we will count to twelve and we will all keep still', symbolizing the twelve hours on a clock or the twelve months of a year.
+---
+ID: ENG_CH10_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What does the poet ask people not to do for just one second on the face of the Earth?
+A: Speak in any language and move our arms so much
+B: Look at the sky or breathe
+C: Drink water or eat food
+D: Sleep or rest in their homes
+ANS: Speak in any language and move our arms so much
+EXP: Neruda urges humanity to pause speaking in divisive languages and halt restless physical or violent arm movements for a brief moment.
+---
+ID: ENG_CH10_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What would fishermen in the cold sea stop doing during this moment of stillness?
+A: Harming whales
+B: Sailing their boats
+C: Repairing their nets
+D: Catching small crabs
+ANS: Harming whales
+EXP: During the quiet pause, fishermen in the cold sea would stop harming whales, symbolizing an end to human exploitation of marine life.
+---
+ID: ENG_CH10_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What would the man gathering salt do if everyone kept quiet for a moment?
+A: Look at his hurt hands
+B: Collect twice as much salt
+C: Throw the salt back into the sea
+D: Sell his salt at a higher price
+ANS: Look at his hurt hands
+EXP: The salt-gatherer, caught in relentless labour, would finally pause to notice the physical wounds inflicted on his own hands.
+---
+ID: ENG_CH10_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What does the poet clarify he does NOT want his call for stillness to be confused with?
+A: Total inactivity (death)
+B: Meditation and peace
+C: Brotherhood and unity
+D: Self-reflection
+ANS: Total inactivity (death)
+EXP: Neruda explicitly clarifies, 'What I want should not be confused with total inactivity. Life is what it is about; I want no truck with death.'
+---
+ID: ENG_CH10_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Which element of nature does the poet use to teach us that there can be life under apparent stillness?
+A: The Earth
+B: The Sun
+C: The Ocean
+D: The Wind
+ANS: The Earth
+EXP: The Earth teaches us how everything seems dead in winter and later proves to be alive in spring.
+---
+ID: ENG_CH10_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Pablo Neruda won the Nobel Prize for Literature in the year ________.
+ANS: 1971
+EXP: As mentioned in the textbook introduction, Pablo Neruda was awarded the Nobel Prize for Literature in 1971.
+---
+ID: ENG_CH10_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The poet describes the sudden, shared silence without rush or engines as an ________ moment.
+ANS: exotic
+EXP: Without the noise of engines and frantic haste, humanity would experience a rare, unfamiliar, and unifying ('exotic') moment together.
+---
+ID: ENG_CH10_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Those who prepare green wars, wars with gas, and wars with fire would put on ________ clothes and walk about with their brothers in the shade.
+ANS: clean
+EXP: Putting on 'clean clothes' symbolizes shedding bloodstained hatred and adopting a fresh, peaceful outlook toward fellow human beings.
+---
+ID: ENG_CH10_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What is the dual pun intended by the poet in the phrase 'not move our arms so much'?
+A: Both physical limbs (frantic gestures/work) and weapons of war (arms and ammunition)
+B: Both ocean waves and tree branches
+C: Both clock hands and compass needles
+D: Both railway tracks and factory machines
+ANS: Both physical limbs (frantic gestures/work) and weapons of war (arms and ammunition)
+EXP: Neruda cleverly uses 'arms' in two senses: ceasing restless bodily motion and laying down deadly military weapons.
+---
+ID: ENG_CH10_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What is the 'huge silence' capable of interrupting according to Pablo Neruda?
+A: The sadness of never understanding ourselves and of threatening ourselves with death
+B: The celebration of harvest festivals
+C: The singing of birds at dawn
+D: The peaceful sleep of children
+ANS: The sadness of never understanding ourselves and of threatening ourselves with death
+EXP: In our single-minded obsession with keeping lives moving frantically, humans fail to introspect and end up creating self-destructive wars and ecological ruin.
+---
+ID: ENG_CH10_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What are the three types of wars mentioned by Pablo Neruda in 'Keeping Quiet'?
+A: Green wars, wars with gas, and wars with fire
+B: Civil wars, trade wars, and cold wars
+C: Naval wars, air wars, and space wars
+D: Border wars, religious wars, and ideological wars
+ANS: Green wars, wars with gas, and wars with fire
+EXP: 'Green wars' refers to environmental destruction and deforestation, while 'wars with gas' and 'wars with fire' refer to chemical and nuclear/explosive warfare.
+---
+ID: ENG_CH10_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What does the phrase 'victory with no survivors' imply about modern warfare?
+A: Modern wars using gas and fire are so devastating that even the winning side suffers total destruction, leaving no one alive to celebrate
+B: Soldiers celebrate victory without any casualties
+C: Wars can be won peacefully through quiet meditation
+D: Only generals survive while common soldiers retreat
+ANS: Modern wars using gas and fire are so devastating that even the winning side suffers total destruction, leaving no one alive to celebrate
+EXP: Neruda exposes the utter futility of modern warfare where 'victory' brings universal annihilation.
+---
+ID: ENG_CH10_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why does the poet ask us not to speak in any language for a brief moment?
+A: Because differences in language often create barriers, misunderstandings, and divisions among nations and people
+B: Because speaking aloud damages human vocal cords
+C: Because animals are frightened by human voices
+D: Because languages have no words to express peace
+ANS: Because differences in language often create barriers, misunderstandings, and divisions among nations and people
+EXP: Silence acts as a universal language that unites all of humanity beyond linguistic and national boundaries.
+---
+ID: ENG_CH10_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What does the poet mean by 'I want no truck with death'?
+A: He wants no association or dealing whatsoever with death or lifeless stagnation
+B: He refuses to drive trucks on battlefields
+C: He believes death is superior to noisy life
+D: He wants dead bodies to be buried silently
+ANS: He wants no association or dealing whatsoever with death or lifeless stagnation
+EXP: The idiom 'have no truck with' means to refuse to associate with; Neruda champions vibrant, mindful living rather than passive death.
+---
+ID: ENG_CH10_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How do the fisherman and the salt-gatherer represent humanity's relationship with nature and itself?
+A: The fisherman represents man harming nature for greed, while the salt-gatherer represents man hurting himself in blind pursuit of livelihood
+B: Both represent wealthy industrialists enjoying leisure
+C: Both represent soldiers fighting on foreign borders
+D: Both represent poets composing verses by the sea
+ANS: The fisherman represents man harming nature for greed, while the salt-gatherer represents man hurting himself in blind pursuit of livelihood
+EXP: Quiet introspection heals both wounds: stopping ecological cruelty toward nature and caring for our own bruised humanity.
+---
+ID: ENG_CH10_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: If we were not so ________ about keeping our lives moving, we could pause for once and introspect deeply.
+ANS: single-minded
+EXP: Modern humanity's obsessive, mechanical rush ('single-minded about keeping our lives moving') prevents self-awareness.
+---
+ID: ENG_CH10_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Warmongers who give up fighting would walk about with their brothers in the ________, doing nothing.
+ANS: shade
+EXP: Walking together in the shade symbolizes peaceful coexistence, mutual protection, and harmonious brotherhood.
+---
+ID: ENG_CH10_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: At the conclusion of the poem, the poet says, 'Now I'll count up to twelve and you keep ________ and I will go.'
+ANS: quiet
+EXP: Having delivered his message of peace and introspection, the poet quietly steps back so readers can experience the transformative silence themselves.
+---
+ID: ENG_CH10_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How does the Earth serve as a teacher of 'productive stillness' in 'Keeping Quiet'?
+A: During winter, the Earth appears dormant and lifeless beneath snow, yet silently nurtures seeds that burst into new life in spring
+B: The Earth stops rotating on its axis once every twelve years
+C: The Earth destroys all human cities through earthquakes when people make noise
+D: The Earth never changes across any season of the year
+ANS: During winter, the Earth appears dormant and lifeless beneath snow, yet silently nurtures seeds that burst into new life in spring
+EXP: This proves that outward stillness is not death—it is a period of quiet regeneration and renewal.
+---
+ID: ENG_CH10_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did Pablo Neruda specifically choose the number 'twelve' in 'Now we will count to twelve'?
+A: Twelve represents the twelve hours of a clock face and the twelve months of the calendar, signifying complete cycles of time
+B: Because there were twelve countries fighting in World War II
+C: Because the poem contains exactly twelve stanzas
+D: Because twelve is the lucky number in Chilean folklore
+ANS: Twelve represents the twelve hours of a clock face and the twelve months of the calendar, signifying complete cycles of time
+EXP: Counting to twelve encompasses a full cycle of time, inviting everyone across the globe to pause within the measurement of their daily lives.
+---
+ID: ENG_CH10_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which poetic device is used in 'sudden strangeness' and 'hurt hands'?
+A: Alliteration
+B: Simile
+C: Hyperbole
+D: Oxymoron
+ANS: Alliteration
+EXP: The repetition of initial consonant sounds ('s' in sudden strangeness and 'h' in hurt hands) creates musicality and emphasis.
+---
+ID: ENG_CH10_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the central message of Pablo Neruda's 'Keeping Quiet'?
+A: Quiet introspection and mutual understanding can halt human violence, environmental destruction, and self-alienation, fostering universal brotherhood
+B: All industrial factories and vehicles should be permanently banned worldwide
+C: Human beings should never speak to one another again
+D: Solitude in deep forests is better than living in society
+ANS: Quiet introspection and mutual understanding can halt human violence, environmental destruction, and self-alienation, fostering universal brotherhood
+EXP: Neruda advocates a brief, collective pause for self-examination so humanity can act with wisdom rather than destructive haste.
+---
+ID: ENG_CH10_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which poetic device is exemplified by the expression 'clean clothes' when referring to warmongers abandoning war?
+A: Metaphor / Symbolism (representing peace, innocence, and a fresh moral start)
+B: Onomatopoeia
+C: Personification
+D: Transferred Epithet
+ANS: Metaphor / Symbolism (representing peace, innocence, and a fresh moral start)
+EXP: 'Clean clothes' symbolizes shedding bloodstained hatred and embracing peaceful brotherhood.
+---
+ID: ENG_CH10_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What does 'threatening ourselves with death' refer to in the context of the poem?
+A: Humanity's relentless arms race, wars, and environmental destruction that jeopardize our own survival
+B: People driving too fast on city highways
+C: Doctors refusing to treat sick patients
+D: Poets writing sad poems about old age
+ANS: Humanity's relentless arms race, wars, and environmental destruction that jeopardize our own survival
+EXP: Through unthinking technological and military aggression, humanity constantly places its own existence in peril.
+---
+ID: ENG_CH10_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In the line 'when everything seems dead and later proves to be alive', the contrast between 'dead' and 'alive' illustrates the poetic device ________.
+ANS: Antithesis
+EXP: Antithesis places opposite ideas ('dead' and 'alive') side by side to highlight the truth of renewal beneath apparent stillness.
+---
+ID: ENG_CH10_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Neruda's poetry is famous for being easily understood yet deeply evocative, originally written in the ________ language.
+ANS: Spanish
+EXP: Pablo Neruda wrote in Spanish, and 'Keeping Quiet' is a widely celebrated English translation of his work.
+---
+ID: ENG_CH10_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In the lines 'let's not speak in any language, let's stop for one second', the repetition of 'let's' at the beginning of consecutive lines is called ________.
+ANS: Anaphora
+EXP: Anaphora—the deliberate repetition of a word or phrase at the start of successive clauses—creates an urgent, collective appeal.
+---
+ID: ENG_CH10_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: According to the poem, 'without rush, without ________', humanity would all be together in a sudden strangeness.
+ANS: engines
+EXP: 'Engines' serves as a metonymy for noisy machinery, industrialization, and modern frantic commotion.
+---

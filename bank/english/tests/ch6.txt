@@ -1,0 +1,290 @@
+ID: ENG_CH6_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of 'Poets and Pancakes'?
+A: Asokamitran
+B: Louis Fischer
+C: Selma Lagerlöf
+D: Christopher Silvester
+ANS: Asokamitran
+EXP: 'Poets and Pancakes' is an excerpt from Asokamitran's book 'My Years with Boss', recounting his experiences at Gemini Studios in Madras.
+---
+ID: ENG_CH6_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What was 'Pancake' at Gemini Studios?
+A: The brand name of the make-up material bought in truckloads by Gemini Studios
+B: A sweet breakfast dish served in the studio canteen
+C: A type of camera lens used for shooting
+D: The nickname of the studio founder
+ANS: The brand name of the make-up material bought in truckloads by Gemini Studios
+EXP: Pancake was the brand name of the make-up material that Gemini Studios bought in truckloads and used liberally on actors.
+---
+ID: ENG_CH6_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Where was Gemini Studios located?
+A: Madras (now Chennai)
+B: Bombay (now Mumbai)
+C: Calcutta (now Kolkata)
+D: Bangalore (now Bengaluru)
+ANS: Madras (now Chennai)
+EXP: Gemini Studios was a famous film studio located in Madras, founded by S.S. Vasan.
+---
+ID: ENG_CH6_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What was Asokamitran's official job at Gemini Studios?
+A: Cutting out newspaper clippings on a wide variety of subjects and storing them in files
+B: Directing lead actors in romantic scenes
+C: Applying Pancake make-up to extras
+D: Writing musical scores for Tamil films
+ANS: Cutting out newspaper clippings on a wide variety of subjects and storing them in files
+EXP: Asokamitran worked in a cubicle with French windows, tearing up newspapers day in and day out to maintain subject files.
+---
+ID: ENG_CH6_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who was the 'Boss' of Gemini Studios?
+A: S.S. Vasan
+B: Kothamangalam Subbu
+C: Stephen Spender
+D: Frank Buchman
+ANS: S.S. Vasan
+EXP: S.S. Vasan was the founder and Boss of Gemini Studios as well as the editor of the popular Tamil weekly 'Ananda Vikatan'.
+---
+ID: ENG_CH6_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who was the No. 2 at Gemini Studios, admired for his versatility and loyalty to the Boss?
+A: Kothamangalam Subbu
+B: The office boy
+C: The legal adviser
+D: Robert Clive
+ANS: Kothamangalam Subbu
+EXP: Kothamangalam Subbu was universally considered No. 2 at Gemini Studios due to his creative resourcefulness and complete devotion to S.S. Vasan.
+---
+ID: ENG_CH6_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who was the English poet who visited Gemini Studios, leaving the staff baffled by his accent and speech?
+A: Stephen Spender
+B: W.H. Auden
+C: T.S. Eliot
+D: Robert Frost
+ANS: Stephen Spender
+EXP: Stephen Spender, an English poet and editor of 'The Encounter', visited Gemini Studios, though his speech remained a mystery to the Tamil-speaking audience.
+---
+ID: ENG_CH6_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The make-up department of Gemini Studios was located upstairs in a building believed to have been ________'s stables.
+ANS: Robert Clive
+EXP: Several buildings in Madras were linked to Robert Clive's brief stay and marriage there, including the building housing the make-up room.
+---
+ID: ENG_CH6_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The 'office boy' in the make-up department was actually a man in his early ________ who applied paint to crowd players on days of crowd-shooting.
+ANS: forties
+EXP: Despite being called the 'office boy', he was a frustrated man in his early forties who had entered the studios hoping to become a star actor, screenwriter, director, or lyrics writer.
+---
+ID: ENG_CH6_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The name of the British periodical Asokamitran found on the pavement outside the Madras Mount Road Post Office was ________.
+ANS: The Encounter
+EXP: Seeing Stephen Spender's name as the editor of 'The Encounter' finally solved the mystery of who the mysterious English visitor at Gemini Studios had been.
+---
+ID: ENG_CH6_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why does Asokamitran humorously call the make-up department of Gemini Studios a fine example of 'national integration'?
+A: Because it was headed successively by a Bengali, a Maharashtrian, a Dharwar Kannadiga, an Andhra, a Madras Indian Christian, an Anglo-Burmese, and local Tamils
+B: Because films were made in all twenty-two Indian languages simultaneously
+C: Because actors from every state lived inside the make-up room
+D: Because the government awarded it a national integration medal
+ANS: Because it was headed successively by a Bengali, a Maharashtrian, a Dharwar Kannadiga, an Andhra, a Madras Indian Christian, an Anglo-Burmese, and local Tamils
+EXP: Long before All India Radio and Doordarshan broadcast programmes on national integration, the make-up department brought together people from diverse regions and religions.
+---
+ID: ENG_CH6_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did the make-up room look like a hair-cutting salon with fiery misery?
+A: Because it had half a dozen large mirrors surrounded by incandescent lights that emitted intense heat
+B: Because actors had their heads shaved before every shoot
+C: Because there were no fans or windows in the entire building
+D: Because the make-up was heated over open charcoal stoves
+ANS: Because it had half a dozen large mirrors surrounded by incandescent lights that emitted intense heat
+EXP: Those subjected to make-up suffered fiery misery under the blazing incandescent lights at all angles around the large mirrors.
+---
+ID: ENG_CH6_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did almost everyone at Gemini Studios think Asokamitran had no real work to do?
+A: Because they saw him sitting at his desk tearing up newspapers all day
+B: Because he slept in his cubicle every afternoon
+C: Because he never attended any film shootings
+D: Because he spent all his time reading English novels
+ANS: Because they saw him sitting at his desk tearing up newspapers all day
+EXP: Seeing him constantly cutting newspaper clippings, everyone—including the Boss—thought his job was effortless, so the office boy often barged in to lecture him.
+---
+ID: ENG_CH6_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Whom did the office boy blame for all his frustrations, ignominy, and neglect at Gemini Studios?
+A: Kothamangalam Subbu
+B: Asokamitran
+C: Stephen Spender
+D: The chief make-up man
+ANS: Kothamangalam Subbu
+EXP: Convinced that his own literary and artistic talent was going waste, the office boy directed all his anger and jealousy toward Subbu.
+---
+ID: ENG_CH6_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did the legal adviser unwittingly bring an end to a promising young actress's career?
+A: He secretly recorded her angry outburst on the sets and played it back to her, leaving her stunned and traumatized
+B: He filed a false lawsuit against her in the Madras High Court
+C: He convinced the Boss to cancel all her film contracts
+D: He published her private letters in a local newspaper
+ANS: He secretly recorded her angry outburst on the sets and played it back to her, leaving her stunned and traumatized
+EXP: When an extremely talented yet temperamental actress blew up against the producer, the lawyer switched on the recording equipment and played back her tirade, causing her to abandon acting forever.
+---
+ID: ENG_CH6_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What group visited Madras in 1952 and was hosted warmly by Gemini Studios?
+A: Frank Buchman's Moral Re-Armament (MRA) army
+B: A Russian ballet troupe from Moscow
+C: A delegation of British Parliament members
+D: An American jazz orchestra
+ANS: Frank Buchman's Moral Re-Armament (MRA) army
+EXP: The MRA, an international counter-movement to international Communism consisting of about two hundred people of twenty nationalities, staged two plays in Madras.
+---
+ID: ENG_CH6_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What lasting influence did the Moral Re-Armament (MRA) plays have on Tamil drama?
+A: For years afterward, almost all Tamil plays imitated their sunrise and sunset scenes with a bare stage, white background curtain, and flute tune
+B: Tamil playwrights stopped writing mythological plays completely
+C: All Tamil actors began performing exclusively in English
+D: Gemini Studios converted into a full-time theatre company
+ANS: For years afterward, almost all Tamil plays imitated their sunrise and sunset scenes with a bare stage, white background curtain, and flute tune
+EXP: The MRA's two plays, 'Jotham Valley' and 'The Forgotten Factor', had simple plots and homilies, yet their stage sets and costumes impressed the Madras drama community deeply.
+---
+ID: ENG_CH6_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: In the make-up department, the chief make-up man made the chief actors and actresses ugly, his senior assistant the 'second' hero and heroine, and the office boy the ________.
+ANS: crowd
+EXP: Asokamitran wryly observes a strict hierarchy in the make-up department, where the office boy slapped paint onto crowd players using a giant vessel.
+---
+ID: ENG_CH6_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Asokamitran prayed for ________ shooting all the time because nothing short of it could save him from the office boy's endless lectures.
+ANS: crowd
+EXP: Only on days of crowd-shooting was the office boy busy mixing paint in a giant vessel and applying it to extras.
+---
+ID: ENG_CH6_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: While every other member of the Story Department wore a khadi dhoti with a slightly oversized white khadi shirt, the legal adviser wore ________ and a tie.
+ANS: pants
+EXP: Looking like a man of cold logic in a crowd of dreamers, the lawyer stood out as a neutral, lone figure among Gandhians and khadi-wearers.
+---
+ID: ENG_CH6_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why was Kothamangalam Subbu considered tailor-made for films by Asokamitran?
+A: He was cheerful even after flops, could instantly invent fourteen alternative ways to shoot a scene, wrote poetry, and was an amazing actor
+B: He owned the largest film distribution network in South India
+C: He had trained in Hollywood under famous American directors
+D: He handled all the studio's legal contracts and finances
+ANS: He was cheerful even after flops, could instantly invent fourteen alternative ways to shoot a scene, wrote poetry, and was an amazing actor
+EXP: Subbu's effortless creativity, warmth, hospitality (feeding dozens at his home), and knack for turning every difficulty into a cinematic solution made him indispensable.
+---
+ID: ENG_CH6_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What was the general political attitude at Gemini Studios toward Communism during the 1950s?
+A: They wore khadi and worshipped Gandhiji, yet harboured a vague, irrational aversion to Communism, viewing a Communist as a godless, violent man
+B: They were dedicated members of the Communist Party of India
+C: They held weekly seminars praising Karl Marx and Soviet cinema
+D: They were completely unaware of the word 'Communism'
+ANS: They wore khadi and worshipped Gandhiji, yet harboured a vague, irrational aversion to Communism, viewing a Communist as a godless, violent man
+EXP: Asokamitran gently mocks how the studio staff opposed Communism without any real ideological understanding, which also explains why S.S. Vasan welcomed the anti-Communist MRA.
+---
+ID: ENG_CH6_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did Stephen Spender's visit to Gemini Studios turn out to be an 'unexplained mystery' for years?
+A: Nobody knew why an English poet was addressing a crowd of simple Tamil filmmakers, and his British accent made his speech incomprehensible
+B: Stephen Spender refused to speak a single word on stage
+C: The microphones failed completely throughout his two-hour lecture
+D: He spoke exclusively in French and German
+ANS: Nobody knew why an English poet was addressing a crowd of simple Tamil filmmakers, and his British accent made his speech incomprehensible
+EXP: The audience was dazed and silent because they had no idea what an English poet had to do with a studio making Tamil films for simple people, and Spender himself looked equally baffled.
+---
+ID: ENG_CH6_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How did Asokamitran finally discover the connection between Stephen Spender and S.S. Vasan years after leaving Gemini Studios?
+A: He bought a low-priced paperback copy of 'The God That Failed' and found an essay by Stephen Spender describing his disillusionment with Communism
+B: He met Stephen Spender at a literary festival in London
+C: S.S. Vasan wrote a personal letter explaining the entire visit
+D: He watched a documentary film about Gemini Studios
+ANS: He bought a low-priced paperback copy of 'The God That Failed' and found an essay by Stephen Spender describing his disillusionment with Communism
+EXP: Reading 'The God That Failed' (six essays by eminent writers on their journey into and disillusionment with Communism) made Asokamitran realize why Vasan had hosted Spender.
+---
+ID: ENG_CH6_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the tone and style of Asokamitran's writing in 'Poets and Pancakes'?
+A: Gentle humour, subtle irony, and keen observational wit
+B: Bitter anger and harsh personal attacks
+C: Melodramatic tragedy and grief
+D: Dry statistical and academic analysis
+ANS: Gentle humour, subtle irony, and keen observational wit
+EXP: Asokamitran uses understated humour and affectionate irony to portray the eccentricities of film studios, poets, lawyers, and ideological confusion.
+---
+ID: ENG_CH6_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which Tamil novel did Kothamangalam Subbu write in the early twentieth-century style, recreating the mood of Devadasis?
+A: Thillana Mohanambal
+B: Ponniyin Selvan
+C: Sivagamiyin Sabatham
+D: Parthiban Kanavu
+ANS: Thillana Mohanambal
+EXP: Subbu composed several folk poems and wrote a sprawling novel 'Thillana Mohanambal' with dozens of very deftly etched characters.
+---
+ID: ENG_CH6_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The chief make-up man applied a hideous ________-coloured pancake onto every pore of an actor's face to make them look presentable in the movie.
+ANS: crimson
+EXP: Asokamitran humorously remarks that any decent-looking person had to be turned into a hideous crimson-hued monster using truckloads of pancake and locally made potions.
+---
+ID: ENG_CH6_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The legal adviser was officially known as the legal adviser, though everybody referred to him as the ________.
+ANS: opposite
+EXP: Because he accidentally ruined an actress's career instead of helping her, people ironically called him 'the opposite' of a legal adviser.
+---
+ID: ENG_CH6_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The low-priced paperback book 'The God That Failed' was released to commemorate the fiftieth anniversary of the ________ Revolution.
+ANS: Russian
+EXP: Sold on the footpath in front of the Madras Mount Road Post Office for fifty paise each, the book contained essays by Andre Gide, Richard Wright, Ignazio Silone, Arthur Koestler, Louis Fischer, and Stephen Spender.
+---
+ID: ENG_CH6_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Asokamitran notes that Subbu's readiness to say nice things about everything was sometimes mistaken by his critics for ________.
+ANS: sycophancy
+EXP: Because Subbu was always loyal and encouraging to the Boss, jealous colleagues like the office boy misjudged his genuine warmth as mere flattery.
+---

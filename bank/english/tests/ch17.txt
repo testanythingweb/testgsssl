@@ -1,0 +1,290 @@
+ID: ENG_CH17_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of the story 'The Enemy'?
+A: Pearl S. Buck
+B: Tishani Doshi
+C: Susan Hill
+D: Zitkala-Sa
+ANS: Pearl S. Buck
+EXP: 'The Enemy' is written by Nobel Prize-winning American author Pearl S. Buck, set in Japan during World War II.
+---
+ID: ENG_CH17_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the central Japanese surgeon in 'The Enemy'?
+A: Dr. Sadao Hoki
+B: Dr. Takao
+C: General Takima
+D: Professor Harley
+ANS: Dr. Sadao Hoki
+EXP: Dr. Sadao Hoki is a skilled Japanese surgeon and scientist whose house sits on a low square stone spot above a narrow beach on the Japanese coast.
+---
+ID: ENG_CH17_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Where did Dr. Sadao go at the age of twenty-two to study surgery and medicine?
+A: America
+B: Germany
+C: England
+D: France
+ANS: America
+EXP: At twenty-two, Sadao went to America to learn all that could be learned of surgery and medicine, returning at thirty as a famous surgeon and scientist.
+---
+ID: ENG_CH17_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What was the name of Dr. Sadao's wife, whom he met in America?
+A: Hana
+B: Yumi
+C: Louisa
+D: Bama
+ANS: Hana
+EXP: Sadao met Hana in America at Professor Harley's house, though he waited to fall in love with her until he was sure she was pure Japanese so his father would approve.
+---
+ID: ENG_CH17_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who was the wounded man washed ashore from the ocean outside Dr. Sadao's house?
+A: An American prisoner of war (Tom)
+B: A British spy from Hong Kong
+C: A shipwrecked Russian fisherman
+D: A wounded Japanese soldier
+ANS: An American prisoner of war (Tom)
+EXP: The battered, unconscious white man wearing a wet rag of a sailor's cap with faint lettering 'U.S. Navy' was an escaped American prisoner of war named Tom.
+---
+ID: ENG_CH17_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Why was Dr. Sadao NOT sent abroad with the Japanese troops during the war?
+A: Because he was perfecting a discovery to render wounds entirely clean, and the old General might need an operation at any time
+B: Because he refused to support the Japanese army
+C: Because he had a severe heart ailment
+D: Because he was too old to travel
+ANS: Because he was perfecting a discovery to render wounds entirely clean, and the old General might need an operation at any time
+EXP: Both his medical research and the ruthless old General's reliance on Sadao's surgical skill kept him in Japan.
+---
+ID: ENG_CH17_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How did Dr. Sadao finally help the American prisoner of war escape safely?
+A: He put him on his own stout boat with food, bottled water, extra clothing, a quilt, and a flashlight, instructing him to row to a nearby uninhabited island and wait for a Korean fishing boat
+B: He handed him over to the local police station at midnight
+C: He disguised him as a Japanese nurse and put him on a train to Tokyo
+D: He kept him hidden in his basement until the war ended
+ANS: He put him on his own stout boat with food, bottled water, extra clothing, a quilt, and a flashlight, instructing him to row to a nearby uninhabited island and wait for a Korean fishing boat
+EXP: When the General's private assassins failed to arrive for three nights, Dr. Sadao arranged a safe, humane escape for Tom.
+---
+ID: ENG_CH17_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The chief concern of Dr. Sadao's father throughout Sadao's childhood had been Sadao's ________.
+ANS: education
+EXP: Sadao's traditional, serious father never joked or played with him, taking infinite pains to ensure Sadao received the finest education in America.
+---
+ID: ENG_CH17_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The nursemaid ________ fiercely refused to wash the wounded white prisoner, forcing Hana to wash him herself.
+ANS: Yumi
+EXP: Yumi stubbornly declared she had never washed a white man and would not wash so dirty a one now.
+---
+ID: ENG_CH17_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: During the emergency surgery, Hana had to administer the ________ (cotton soaked in anaesthetic) to the patient whenever he groaned.
+ANS: anaesthetic
+EXP: Though Hana had never seen an operation and initially retched in the garden, she bravely assisted Sadao by holding the cotton near the prisoner's nostrils.
+---
+ID: ENG_CH17_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What moral dilemma did Dr. Sadao and Hana face when they discovered the wounded American soldier on the beach?
+A: Whether to turn him over to the Japanese police as a loyal patriot or save his dying life as a doctor bound by medical ethics and humanity
+B: Whether to demand a ransom from the American government
+C: Whether to move permanently to America during the war
+D: Whether to throw him back into the sea immediately
+ANS: Whether to turn him over to the Japanese police as a loyal patriot or save his dying life as a doctor bound by medical ethics and humanity
+EXP: Sheltering an enemy prisoner meant risking arrest and execution as traitors, yet leaving a wounded man to bleed to death violated Dr. Sadao's deepest human and professional duty.
+---
+ID: ENG_CH17_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Dr. Sadao's household servants react to the presence of the wounded American soldier in the house?
+A: They were frightened, superstitious, and resentful, and all of them—the old gardener, the cook, and Yumi—eventually left the house on the seventh day
+B: They happily cooked special American meals for the soldier
+C: They immediately reported Dr. Sadao to the General
+D: They helped Dr. Sadao perform the bullet-extraction surgery
+ANS: They were frightened, superstitious, and resentful, and all of them—the old gardener, the cook, and Yumi—eventually left the house on the seventh day
+EXP: The old gardener feared the sea and the gun would take revenge if Sadao healed what they had struck, and the servants felt Sadao had forgotten his loyalty to Japan.
+---
+ID: ENG_CH17_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Dr. Sadao address the unconscious prisoner as 'my friend' during the operation?
+A: Because in the operating theatre he forgot all national enmity and automatically used the habitual tender phrase he always used for his patients
+B: Because he recognized Tom as his former college roommate in America
+C: Because he wanted to mock the wounded enemy
+D: Because Hana ordered him to be polite
+ANS: Because in the operating theatre he forgot all national enmity and automatically used the habitual tender phrase he always used for his patients
+EXP: 'I have been trained not to let a man die if I can help it'—once he began operating, his instinct as a healer completely overrode wartime prejudice.
+---
+ID: ENG_CH17_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What arrangement did the old General propose when Dr. Sadao confessed to harbouring the American prisoner?
+A: The General promised to send his own private assassins to quietly kill the prisoner and remove the body so Sadao wouldn't be implicated
+B: The General ordered Dr. Sadao to be executed the next morning
+C: The General immediately sent an army battalion to surround Sadao's house
+D: The General decided to adopt the American soldier
+ANS: The General promised to send his own private assassins to quietly kill the prisoner and remove the body so Sadao wouldn't be implicated
+EXP: Selfishly needing Sadao alive and free in case he required surgery himself, the General suggested silent assassination—even offering to leave the outer partition open.
+---
+ID: ENG_CH17_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did the General fail to send his private assassins to Dr. Sadao's house as promised?
+A: Because the General was so absorbed in his own illness and pain that he completely forgot his promise
+B: Because the assassins refused to enter Dr. Sadao's garden
+C: Because the war ended suddenly that night
+D: Because Hana locked all the doors and windows
+ANS: Because the General was so absorbed in his own illness and pain that he completely forgot his promise
+EXP: Later, when Sadao informed him the prisoner had escaped, the General confessed, 'I was suffering a good deal. The truth is, I thought of nothing but myself. In short, I forgot my promise to you.'
+---
+ID: ENG_CH17_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What did Dr. Sadao do when he saw an official messenger in uniform arrive at his gate on the seventh day?
+A: Hana panicked thinking they were going to be arrested, only to learn the messenger had come to summon Sadao because the General was in severe pain
+B: Dr. Sadao hid inside the closet with the American prisoner
+C: Dr. Sadao immediately confessed everything to the messenger
+D: The messenger arrested Dr. Sadao and Hana on charges of treason
+ANS: Hana panicked thinking they were going to be arrested, only to learn the messenger had come to summon Sadao because the General was in severe pain
+EXP: Hana was so terrified when she saw the messenger that she could barely speak, expecting the servants had betrayed them.
+---
+ID: ENG_CH17_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What signals did Dr. Sadao instruct the American prisoner to use with the flashlight from the island?
+A: Two flashes just as the sun drops under the horizon if his food ran out before he caught a Korean boat—never signalling in darkness
+B: Continuous flashing throughout the entire night
+C: Three flashes at noon every day
+D: Lighting a giant bonfire on top of the island
+ANS: Two flashes just as the sun drops under the horizon if his food ran out before he caught a Korean boat—never signalling in darkness
+EXP: Signalling at dusk prevented anyone else from spotting the light, and after a few days no signal appeared, confirming Tom had safely boarded a Korean boat.
+---
+ID: ENG_CH17_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Dr. Sadao packed the bleeding wound on the soldier's right lower back with sea ________ from the beach to stanch the bleeding.
+ANS: moss
+EXP: Before carrying the unconscious man home, Sadao instinctively used sea moss to stop the fearful bleeding.
+---
+ID: ENG_CH17_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: On the prisoner's neck, Hana noticed deep red ________ left by torture before his escape.
+ANS: scars
+EXP: Seeing those fresh torture scars made Hana wonder if rumours of General Takima's cruelty—who beat his wife and tortured prisoners—were true.
+---
+ID: ENG_CH17_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: When the servants left on the seventh day, they cried, yet Hana paid them off and thanked them gracefully without showing any ________.
+ANS: weakness (pride/dismay)
+EXP: Despite her inner dread, Hana maintained her dignity as mistress of the household.
+---
+ID: ENG_CH17_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What profound reflection occupies Dr. Sadao's mind at the very end of 'The Enemy' as he looks out toward the sea?
+A: He recalls all the prejudiced, unkind white Americans he had met in America—including his dull landlady—and wonders why he still could not kill this young American enemy
+B: He regrets not handing Tom over to the police for a cash reward
+C: He decides to leave Japan forever and open a hospital in New York
+D: He realizes that the General had secretly executed Tom on the island
+ANS: He recalls all the prejudiced, unkind white Americans he had met in America—including his dull landlady—and wonders why he still could not kill this young American enemy
+EXP: The final line—'Strange. I wonder why I could not kill him?'—highlights the triumph of universal human compassion over racial prejudice and narrow nationalism.
+---
+ID: ENG_CH17_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did Dr. Sadao feel he had the General 'in the palm of his hand' after the General admitted forgetting to send the assassins?
+A: Because the General's carelessness could be seen as lack of patriotism or dereliction of duty, so the General needed Sadao's silence just as much as Sadao needed the General's protection
+B: Because Dr. Sadao had stolen the General's military secrets
+C: Because the General owed Dr. Sadao a huge sum of money
+D: Because Dr. Sadao had poisoned the General's medicine
+ANS: Because the General's carelessness could be seen as lack of patriotism or dereliction of duty, so the General needed Sadao's silence just as much as Sadao needed the General's protection
+EXP: The General hurriedly assured Sadao that he would be rewarded for keeping the matter quiet, ensuring complete mutual safety.
+---
+ID: ENG_CH17_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How did Dr. Sadao's memories of his landlady in America illustrate the racial prejudice he experienced abroad?
+A: Though she was repulsive and prejudiced against Japanese, she had nursed him through a terrible bout of influenza when he had nowhere else to go
+B: She had refused to rent him a room and called the police
+C: She had stolen all his medical textbooks
+D: She had forced him to work as her unpaid servant
+ANS: Though she was repulsive and prejudiced against Japanese, she had nursed him through a terrible bout of influenza when he had nowhere else to go
+EXP: Even in his bitter recollections of American prejudice, Pearl S. Buck subtly shows that human kindness can transcend cultural hostility.
+---
+ID: ENG_CH17_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the significance of the title 'The Enemy'?
+A: It questions who the real 'enemy' is—showing that war creates artificial labels of enmity between human beings who share the same fundamental humanity
+B: It refers exclusively to the ruthless Japanese General
+C: It describes the stormy ocean waves attacking the Japanese coast
+D: It refers to the rebellious servants who abandoned Dr. Sadao
+ANS: It questions who the real 'enemy' is—showing that war creates artificial labels of enmity between human beings who share the same fundamental humanity
+EXP: Through Dr. Sadao's actions, the story proves that compassion, ethical integrity, and reverence for life dissolve political boundaries.
+---
+ID: ENG_CH17_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did Dr. Sadao's father never accept anything foreign inside his house?
+A: Because he was a staunch, traditional Japanese patriot who insisted everything in his home—even the mattress—must be strictly Japanese
+B: Because foreign goods were banned by law in Tokyo
+C: Because he was too poor to afford imported furniture
+D: Because he had never heard of Western countries
+ANS: Because he was a staunch, traditional Japanese patriot who insisted everything in his home—even the mattress—must be strictly Japanese
+EXP: Sadao's upbringing in such a deeply traditional household makes his decision to shelter an American enemy soldier all the more courageous.
+---
+ID: ENG_CH17_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How did Dr. Sadao ensure that the American soldier's presence remained secret from the public while he recovered?
+A: He placed him in his late father's untouched Japanese-style bedroom and pretended to take complete control of his pulse and recovery
+B: He disguised him as a wounded Japanese soldier in the local hospital
+C: He locked him inside an underground cellar without windows
+D: He told all his neighbours that Tom was a relative from Kyoto
+ANS: He placed him in his late father's untouched Japanese-style bedroom and pretended to take complete control of his pulse and recovery
+EXP: Ironically, the room where his intensely patriotic father had refused to sit on a chair became the sanctuary where an American enemy's life was saved.
+---
+ID: ENG_CH17_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Dr. Sadao's house was surrounded by ________ trees bent by the sea wind, standing on a spot on the Japanese coast.
+ANS: pine
+EXP: As a boy, Sadao had often climbed those pine trees, barefooted as the boys of the South Seas do.
+---
+ID: ENG_CH17_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The General remarked that Dr. Sadao combined ________ skill with American surgical training, making him indispensable.
+ANS: German
+EXP: The General claimed the Germans were ruthless and could kill without feeling, whereas Americans were sentimental—and Sadao possessed the best of both worlds.
+---
+ID: ENG_CH17_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: When Tom asked Dr. Sadao, 'I guess if all the Japs were like you there wouldn't have been a ________,' it underscored the universal longing for peace.
+ANS: war
+EXP: Tom's grateful words highlight how individual acts of empathy counter the madness of war.
+---
+ID: ENG_CH17_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Dr. Sadao instructed Tom to wrap a black ________ around his blond head before boarding the boat so his bright hair wouldn't betray him in the dark.
+ANS: cloth
+EXP: Sadao thought of every practical detail to ensure Tom's safe survival.
+---

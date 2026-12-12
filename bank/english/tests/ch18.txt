@@ -1,0 +1,290 @@
+ID: ENG_CH18_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of the play 'On the Face of It'?
+A: Susan Hill
+B: Pearl S. Buck
+C: Zitkala-Sa
+D: Bama
+ANS: Susan Hill
+EXP: 'On the Face of It' is a poignant one-act play written by British author Susan Hill.
+---
+ID: ENG_CH18_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who are the two main characters in the play 'On the Face of It'?
+A: Derry (Derek) and Mr. Lamb
+B: Charley and Sam
+C: Dr. Sadao and Hana
+D: Sophie and Jansie
+ANS: Derry (Derek) and Mr. Lamb
+EXP: The play revolves around a transformative conversation between fourteen-year-old Derry and an elderly man named Mr. Lamb in Mr. Lamb's garden.
+---
+ID: ENG_CH18_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How did Derry get one side of his face permanently scarred?
+A: Acid spilled down that side of his face and burned it all away
+B: He was injured in a car accident
+C: He suffered severe burns in a house fire
+D: He was attacked by a wild animal in the forest
+ANS: Acid spilled down that side of his face and burned it all away
+EXP: Derry explains that acid ate his face up, leaving it scarred and making him deeply self-conscious and withdrawn.
+---
+ID: ENG_CH18_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What physical disability does Mr. Lamb have?
+A: One of his legs was blown off in the war, and he walks with a tin leg
+B: He is completely blind in both eyes
+C: He lost his right arm in a factory machine
+D: He is deaf and unable to speak
+ANS: One of his legs was blown off in the war, and he walks with a tin leg
+EXP: Mr. Lamb lost his real leg in a war explosion and wears an artificial tin leg, which causes neighbourhood kids to call him 'Lamey-Lamb', though it doesn't bother him.
+---
+ID: ENG_CH18_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How did fourteen-year-old Derry enter Mr. Lamb's garden at the beginning of the play?
+A: By climbing over the garden wall, thinking the place was empty
+B: By ringing the front doorbell loudly
+C: By walking through the wide-open front gate with his mother
+D: By following a group of neighbourhood boys
+ANS: By climbing over the garden wall, thinking the place was empty
+EXP: Although the garden gate is always open, Derry climbed over the wall because he wanted an isolated, empty place away from people.
+---
+ID: ENG_CH18_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What fruit was Mr. Lamb planning to pick using a ladder to make jelly?
+A: Crab apples
+B: Wild strawberries
+C: Green pears
+D: Ripe plums
+ANS: Crab apples
+EXP: Mr. Lamb told Derry he was going to get a ladder and a stick to pull down the ripe golden crab apples to make jelly.
+---
+ID: ENG_CH18_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What happens to Mr. Lamb at the end of the play when Derry returns to help him?
+A: The ladder slips while he is picking crab apples, and Mr. Lamb falls to the ground and dies
+B: Mr. Lamb moves away to another town permanently
+C: Mr. Lamb is arrested by the local police
+D: Mr. Lamb throws Derry out of his garden
+ANS: The ladder slips while he is picking crab apples, and Mr. Lamb falls to the ground and dies
+EXP: Just as Derry overcomes his fear and rushes back to help him, Mr. Lamb falls with the ladder and lies motionless on the grass.
+---
+ID: ENG_CH18_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Mr. Lamb keeps his garden ________ always open so anyone who wishes to come in is welcome.
+ANS: gate
+EXP: The open gate symbolizes Mr. Lamb's open heart, inclusive spirit, and refusal to shut himself off from the world.
+---
+ID: ENG_CH18_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Mr. Lamb's house has no ________ at the windows because he does not like shutting things out or shutting things in.
+ANS: curtains
+EXP: Mr. Lamb loves light, darkness, and hearing the wind through open windows, reflecting his transparent and fearless attitude toward life.
+---
+ID: ENG_CH18_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Neighbourhood children mockingly call Mr. Lamb '________-Lamb', yet he does not mind and still gives them apples, pears, and toffees.
+ANS: Lamey
+EXP: Unlike Derry, who is devastated by cruel remarks, Mr. Lamb refuses to let children's thoughtless nicknames hurt him.
+---
+ID: ENG_CH18_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why does Derry avoid people and prefer isolated places like Mr. Lamb's seemingly empty garden?
+A: Because people stare at his burned face in horror, pity him, or whisper cruel remarks about how terrible he looks
+B: Because he hates nature, trees, and gardens
+C: Because he is a fugitive hiding from the police
+D: Because he wants to steal crab apples secretly
+ANS: Because people stare at his burned face in horror, pity him, or whisper cruel remarks about how terrible he looks
+EXP: Derry tells Mr. Lamb that people aren't afraid of him—he is afraid of people and their insensitive reactions to his face.
+---
+ID: ENG_CH18_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What cruel remark did Derry overhear two women make about him at a bus stop?
+A: That his face was a terrible thing that only a mother could love
+B: That he should be sent away to a boarding school
+C: That he was pretending to be injured for sympathy
+D: That he looked like a famous movie actor
+ANS: That his face was a terrible thing that only a mother could love
+EXP: Overhearing that heartless comment deeply traumatized Derry, making him feel even his own mother kissed him only on the unburned side of his face out of duty.
+---
+ID: ENG_CH18_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How does Mr. Lamb explain the difference between 'flowers' and 'weeds' growing in his garden?
+A: Both are living green growing plants—calling one a flower and another a weed is merely a human label, just like labelling people by appearances
+B: Weeds are poisonous and must be burned immediately
+C: Flowers are more expensive than weeds in the market
+D: Weeds grow only in winter while flowers grow in summer
+ANS: Both are living green growing plants—calling one a flower and another a weed is merely a human label, just like labelling people by appearances
+EXP: Mr. Lamb uses the weed garden metaphor to teach Derry that external labels do not determine a living being's true worth.
+---
+ID: ENG_CH18_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How does Mr. Lamb interpret the fairy tale 'Beauty and the Beast' differently from Derry?
+A: While Derry thinks he will stay a 'monstrous beast' forever because no one will kiss him, Mr. Lamb points out that what matters is not how you look outside, but what you are inside
+B: Mr. Lamb says the Beast remained ugly forever because he was rude
+C: Mr. Lamb says fairy tales are completely useless for teenagers
+D: Mr. Lamb advises Derry to undergo plastic surgery immediately
+ANS: While Derry thinks he will stay a 'monstrous beast' forever because no one will kiss him, Mr. Lamb points out that what matters is not how you look outside, but what you are inside
+EXP: Mr. Lamb gently shifts Derry's focus from superficial physical appearance to inner character and self-acceptance.
+---
+ID: ENG_CH18_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What story does Mr. Lamb tell Derry about a man who locked himself in a room out of fear?
+A: A man afraid of everything outside locked himself in his room, only for a picture to fall off the wall onto his head and kill him
+B: A man locked himself in a room for ten years and wrote a bestseller
+C: A man locked himself in a room and discovered a hidden tunnel
+D: A man locked himself in a room until his neighbours broke the door down
+ANS: A man afraid of everything outside locked himself in his room, only for a picture to fall off the wall onto his head and kill him
+EXP: This humorous parable illustrates the futility of isolating oneself out of fear—withdrawing from life does not protect anyone from fate.
+---
+ID: ENG_CH18_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How does Mr. Lamb view the buzzing of bees in his garden?
+A: While some people say bees 'buzz', Mr. Lamb listens closely and hears them 'sing'—showing how attitude shapes perception
+B: He complains that the bees are too noisy and dangerous
+C: He wants to destroy all the beehives with smoke
+D: He cannot hear the bees at all because of his age
+ANS: While some people say bees 'buzz', Mr. Lamb listens closely and hears them 'sing'—showing how attitude shapes perception
+EXP: This example reinforces Mr. Lamb's philosophy that joy or misery depends on how we choose to perceive the world.
+---
+ID: ENG_CH18_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Derry's mother try to stop him from returning to Mr. Lamb's garden?
+A: Because she had heard negative gossip about Mr. Lamb living alone in a big house and wanted to keep Derry overprotected at home
+B: Because Mr. Lamb had stolen money from their family
+C: Because a heavy thunderstorm had flooded the road
+D: Because Derry had an important school exam that afternoon
+ANS: Because she had heard negative gossip about Mr. Lamb living alone in a big house and wanted to keep Derry overprotected at home
+EXP: Derry's mother's overprotective anxiety inadvertently reinforced his isolation, which is why Derry finally stood up to her and declared he would go back.
+---
+ID: ENG_CH18_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Mr. Lamb reminds Derry that he has two arms, two legs, eyes, ears, a tongue, and a ________—so he can get on better than all the rest if he chooses.
+ANS: brain
+EXP: By highlighting everything Derry still possesses rather than what he lost, Mr. Lamb awakens Derry's confidence.
+---
+ID: ENG_CH18_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Mr. Lamb makes toffees for children using ________ from his beehives.
+ANS: honey
+EXP: Everything in Mr. Lamb's garden—crab apples, pears, bees, and weeds—is embraced with purposeful warmth.
+---
+ID: ENG_CH18_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Derry tells his mother boldly that if he does not go back to Mr. Lamb's garden now, he will never go ________ in this world again.
+ANS: anywhere
+EXP: This decisive moment marks Derry's liberation from bitterness, self-pity, and fear.
+---
+ID: ENG_CH18_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the deeper meaning of the play's title 'On the Face of It'?
+A: It refers literally to Derry's scarred face and idiomatically to superficial first impressions—teaching that we must look beneath outward appearances to understand true worth
+B: It refers solely to medical facial surgery techniques
+C: It describes the reflections of clouds on a pond's surface
+D: It means judging every stranger strictly by their clothes
+ANS: It refers literally to Derry's scarred face and idiomatically to superficial first impressions—teaching that we must look beneath outward appearances to understand true worth
+EXP: The idiom 'on the face of it' means 'apparently' or 'at first glance'; Susan Hill cleverly links it to Derry's facial scar and Mr. Lamb's tin leg.
+---
+ID: ENG_CH18_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What underlying vulnerability of Mr. Lamb is revealed when Derry asks if anyone ever comes back after promising to visit him?
+A: Beneath his cheerful, stoic exterior, Mr. Lamb also experiences loneliness because hundreds of visitors promise to return to his garden but never actually come back
+B: Mr. Lamb secretly hates all visitors and locks them out
+C: Mr. Lamb has dozens of relatives living inside his house
+D: Mr. Lamb prefers talking only to birds and never to humans
+ANS: Beneath his cheerful, stoic exterior, Mr. Lamb also experiences loneliness because hundreds of visitors promise to return to his garden but never actually come back
+EXP: When Mr. Lamb mutters to himself, 'Ah, you know. We all know. I'll come back. They never do, though. Not them. Never do come back,' we see his quiet ache for genuine companionship.
+---
+ID: ENG_CH18_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why is the ending of 'On the Face of It' both tragic and triumphant at the same time?
+A: It is tragic because Mr. Lamb dies alone after falling off the ladder, yet triumphant because Derry actually keeps his promise, returns, and is permanently transformed into a courageous young man
+B: It is tragic because Derry leaves forever, and triumphant because Mr. Lamb wins a lottery
+C: It is tragic because the garden burns down, and triumphant because Derry's face heals overnight
+D: It is tragic because Derry's mother arrests Mr. Lamb, and triumphant because the police release him
+ANS: It is tragic because Mr. Lamb dies alone after falling off the ladder, yet triumphant because Derry actually keeps his promise, returns, and is permanently transformed into a courageous young man
+EXP: Though Mr. Lamb passes away physically, his spirit and philosophy live on through Derry's newfound courage to face the world.
+---
+ID: ENG_CH18_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How do society's pity and overprotection harm people with physical impairments according to the play?
+A: Well-meaning pity and sheltering (like Derry's mother's overprotectiveness or people saying 'poor boy') alienate disabled individuals and rob them of dignity and independence
+B: Pity always cures physical disabilities quickly
+C: Overprotection makes teenagers fearless public speakers
+D: Society completely ignores physical appearance in every situation
+ANS: Well-meaning pity and sheltering (like Derry's mother's overprotectiveness or people saying 'poor boy') alienate disabled individuals and rob them of dignity and independence
+EXP: Derry hates being grouped with 'blind people and idiot boys' as an object of sympathy; Mr. Lamb treats him as an equal capable of thinking and choosing.
+---
+ID: ENG_CH18_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What does Mr. Lamb mean when he tells Derry, 'Everything's the same, but everything is different. Itself.'?
+A: Outwardly, human beings and living things share the same fundamental essence, yet each individual is unique and distinct in spirit and perspective
+B: Nothing in the universe ever changes or grows
+C: All gardens in England have identical apple trees
+D: Derry and Mr. Lamb are biologically related
+ANS: Outwardly, human beings and living things share the same fundamental essence, yet each individual is unique and distinct in spirit and perspective
+EXP: This philosophical insight helps Derry see that his scar neither makes him inferior nor erases his unique potential.
+---
+ID: ENG_CH18_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How does Derry's attitude toward his own burned face evolve between Scene One and Scene Three?
+A: He shifts from bitter self-hatred and hiding from society to boldly declaring, 'I don't care what I look like' and choosing to engage with life
+B: He decides to wear a heavy mask for the rest of his life
+C: He becomes angrier at Mr. Lamb and refuses to ever speak again
+D: He blames Mr. Lamb for spilling acid on his face
+ANS: He shifts from bitter self-hatred and hiding from society to boldly declaring, 'I don't care what I look like' and choosing to engage with life
+EXP: By Scene Two, Derry tells his mother that his face is just his face, and he wants to sit in Mr. Lamb's garden, listen to things, and think.
+---
+ID: ENG_CH18_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Derry bitterly recalls people saying he would be better off in a hospital with others like himself—'the ________ people and the idiot boys'—which he fiercely rejects.
+ANS: blind
+EXP: Derry rejects society's urge to segregate people with physical differences away from normal life.
+---
+ID: ENG_CH18_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Mr. Lamb spends his evenings sitting in front of the fire reading ________, showing his rich inner life despite physical solitude.
+ANS: books
+EXP: Mr. Lamb's love of reading, nature, and listening keeps his mind vibrant and free from self-pity.
+---
+ID: ENG_CH18_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In Scene Three, Derry kneels beside the fallen Mr. Lamb and weeps, crying out, 'I came back. ________-Lamb. I did... come back.'
+ANS: Lamey
+EXP: Using the affectionate nickname proves Derry has moved completely beyond bitterness to genuine love and loyalty.
+---
+ID: ENG_CH18_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Mr. Lamb warns Derry that hatred and bitterness inside a person do far more harm than any bottle of ________ could ever do to the outside.
+ANS: acid
+EXP: 'Acid only burned my face... It only ate my face up. It didn't eat me up'—Derry realizes inner bitterness is the real danger.
+---

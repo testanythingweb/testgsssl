@@ -1,0 +1,290 @@
+ID: ENG_CH14_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of the story 'The Third Level'?
+A: Jack Finney
+B: Kalki
+C: Tishani Doshi
+D: Pearl S. Buck
+ANS: Jack Finney
+EXP: 'The Third Level' is a science-fiction/psychological fantasy story written by Jack Finney.
+---
+ID: ENG_CH14_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the thirty-one-year-old narrator and protagonist of 'The Third Level'?
+A: Charley
+B: Sam Weiner
+C: Louisa
+D: Galesburg
+ANS: Charley
+EXP: Charley is a 31-year-old ordinary New Yorker who claims to have discovered the third level at Grand Central Station.
+---
+ID: ENG_CH14_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How many levels actually exist at Grand Central Station according to the presidents of the New York Central and other railroads?
+A: Two
+B: Three
+C: Four
+D: Five
+ANS: Two
+EXP: The railroad presidents would swear on a stack of timetables that there are only two levels at Grand Central Station.
+---
+ID: ENG_CH14_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What is the name of Charley's psychiatrist friend who explains Charley's experience as a 'waking-dream wish fulfillment'?
+A: Sam Weiner
+B: Jack Finney
+C: Dr. Sadao
+D: Mr. Lamb
+ANS: Sam Weiner
+EXP: Sam Weiner, Charley's psychiatrist friend, tells him that the modern world is full of insecurity, fear, war, and worry, and Charley just wants to escape.
+---
+ID: ENG_CH14_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: To which peaceful Illinois town from the year 1894 did Charley want to buy two train tickets from the third level?
+A: Galesburg
+B: Chicago
+C: Springfield
+D: Boston
+ANS: Galesburg
+EXP: Charley longed to travel back to 1894 Galesburg, Illinois—a wonderful town with big old frame houses, huge lawns, and tremendous trees before the two World Wars.
+---
+ID: ENG_CH14_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What was the name of the newspaper Charley saw at the third level, confirming he had stepped into the year 1894?
+A: The World
+B: The New York Times
+C: The Daily Telegraph
+D: The Washington Post
+ANS: The World
+EXP: Charley glanced at the stack of papers at the newsboy's feet and saw 'The World', which hadn't been published for years, with the lead story about President Cleveland dated June 11, 1894.
+---
+ID: ENG_CH14_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What hobby did Charley pursue, which his psychiatrist friend called a 'temporary refuge from reality'?
+A: Stamp collecting
+B: Coin minting
+C: Bird watching
+D: Wood carving
+ANS: Stamp collecting
+EXP: Charley's grandfather had started the stamp collection in peaceful times, yet Sam called Charley's stamp collecting a temporary escape from modern reality.
+---
+ID: ENG_CH14_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The name of Charley's wife, who was initially worried when Sam said Charley was unhappy, is ________.
+ANS: Louisa
+EXP: Louisa became upset at the suggestion that Charley was unhappy, though she later joined Charley in searching for the third level after finding Sam's letter.
+---
+ID: ENG_CH14_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: When Charley tried to pay for two tickets to Galesburg at the third level, the clerk rejected his money because it was ________ currency rather than old-style 1894 bills.
+ANS: modern
+EXP: The clerk stared at Charley's modern bills and threatened to turn him in if he tried to 'skin' him, forcing Charley to rush away.
+---
+ID: ENG_CH14_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: At the end of the story, Charley discovers that his psychiatrist friend ________ had actually found the third level and moved to 1894 Galesburg.
+ANS: Sam (Sam Weiner)
+EXP: Charley found a first-day cover mailed to his grandfather's Galesburg address on July 18, 1894, containing a note signed by Sam.
+---
+ID: ENG_CH14_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Charley happen to reach the third level of Grand Central Station one summer night?
+A: Working late at the office, he hurried into Grand Central to catch a subway home, got lost in unfamiliar corridors and arched doorways, and emerged on the third level
+B: He bought a secret VIP pass from a railway guard
+C: He followed his wife Louisa down a hidden staircase
+D: He fell asleep on a train and woke up in 1894
+ANS: Working late at the office, he hurried into Grand Central to catch a subway home, got lost in unfamiliar corridors and arched doorways, and emerged on the third level
+EXP: Charley felt Grand Central was growing like a tree, pushing out new corridors and staircases like roots, which led him down an angled tunnel into the third level.
+---
+ID: ENG_CH14_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What visual clues convinced Charley that he had entered the year 1894 on the third level?
+A: Smaller rooms, fewer ticket windows, open-flame gaslights, brass spittoons, people in 1890s attire with mutton sleeves and derby hats, and a Currier & Ives locomotive
+B: Digital display boards, electric escalators, and astronauts in spacesuits
+C: Soldiers marching with World War II tanks and rifles
+D: Television screens broadcasting news about space travel
+ANS: Smaller rooms, fewer ticket windows, open-flame gaslights, brass spittoons, people in 1890s attire with mutton sleeves and derby hats, and a Currier & Ives locomotive
+EXP: Every architectural and clothing detail—including a man pulling a gold pocket watch from his vest and a locomotive with a funnel-shaped stack—belonged to the 1890s.
+---
+ID: ENG_CH14_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What did Charley do the very next day during his lunch hour after escaping from the third level?
+A: He withdrew three hundred dollars from the bank and bought old-style currency at a premium
+B: He resigned from his job and moved to Chicago
+C: He reported the ticket clerk to the New York police
+D: He burned all his grandfather's stamp albums
+ANS: He withdrew three hundred dollars from the bank and bought old-style currency at a premium
+EXP: Charley paid a premium (receiving less than two hundred dollars in old-style bills for three hundred modern dollars), though he never found the corridor to the third level again.
+---
+ID: ENG_CH14_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What is a 'first-day cover' as explained by Charley in the story?
+A: An envelope stamped with a newly issued stamp on the very first day of sale, mailed to oneself with a blank paper inside so the postmark proves the date
+B: The front page of a newly launched daily newspaper
+C: A leather jacket worn on the first day of winter
+D: The first ticket sold on a newly built railway line
+ANS: An envelope stamped with a newly issued stamp on the very first day of sale, mailed to oneself with a blank paper inside so the postmark proves the date
+EXP: Stamp collectors mail empty envelopes to themselves on the day a new stamp is issued; such envelopes are never opened—until Charley found one containing Sam's letter.
+---
+ID: ENG_CH14_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Charley confirm that Sam Weiner had exchanged money for old-style currency?
+A: At the stamp and coin store, Charley found out that Sam had bought eight hundred dollars' worth of old-style currency
+B: Sam called Charley on the telephone from Illinois
+C: Louisa saw Sam counting gold coins at Grand Central Station
+D: The bank manager sent Charley Sam's bank statement
+ANS: At the stamp and coin store, Charley found out that Sam had bought eight hundred dollars' worth of old-style currency
+EXP: Eight hundred dollars in 1894 was enough to set Sam up in a nice little hay, feed, and grain business in Galesburg, since he couldn't practice psychiatry in 1894.
+---
+ID: ENG_CH14_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why couldn't Sam Weiner continue his profession as a psychiatrist in 1894 Galesburg?
+A: Because in the peaceful, carefree world of 1894, people did not suffer from modern anxieties or need psychiatrists
+B: Because psychiatry had been declared illegal in Illinois
+C: Because Sam forgot all his medical training
+D: Because there were no hospitals in Galesburg
+ANS: Because in the peaceful, carefree world of 1894, people did not suffer from modern anxieties or need psychiatrists
+EXP: In 1894—twenty years before World War I and forty years before World War II—life was tranquil, so Sam planned to start a hay, feed, and grain business.
+---
+ID: ENG_CH14_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What message did Sam write in his letter dated July 18, 1894, to Charley?
+A: That Charley was right about the third level, he had found it, Galesburg was wonderful with music and lemonade, and Charley and Louisa should keep looking until they find it
+B: That Charley should immediately visit a mental hospital
+C: That the third level had been permanently demolished
+D: That Galesburg was boring and he wanted to return to New York
+ANS: That Charley was right about the third level, he had found it, Galesburg was wonderful with music and lemonade, and Charley and Louisa should keep looking until they find it
+EXP: Sam's letter reverses their earlier roles: the skeptical psychiatrist ends up escaping to the exact peaceful past he had diagnosed as Charley's delusion.
+---
+ID: ENG_CH14_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: According to Charley, the modern world is full of insecurity, fear, war, and ________, making everyone want to escape.
+ANS: worry
+EXP: Sam pointed out that everyone in the modern world wants to escape, which is why nobody walks down into Grand Central Station on purpose except to catch a train.
+---
+ID: ENG_CH14_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The stamp on the first-day cover found by Charley was a dull brown six-cent stamp bearing the picture of President ________.
+ANS: Garfield
+EXP: Naturally, when the envelope came to Granddad in the mail in 1894, it went right into his collection and stayed there until Charley took it out.
+---
+ID: ENG_CH14_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Charley remarked that he had been in and out of Grand Central hundreds of times, yet was always bumping into new doorways, stairs, and ________.
+ANS: corridors
+EXP: Once Charley got into a tunnel about a mile long and came out in the lobby of the Roosevelt Hotel, and another time in an office building on Forty-sixth Street.
+---
+ID: ENG_CH14_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How does Jack Finney blend science fiction with psychology in 'The Third Level'?
+A: By leaving it ambiguous whether the third level is a real time-travel portal or a shared psychological escape born from modern anxiety
+B: By explaining the exact mathematical equations of building a time machine
+C: By proving scientifically that Grand Central Station has ten underground floors
+D: By focusing solely on the biography of President Cleveland
+ANS: By leaving it ambiguous whether the third level is a real time-travel portal or a shared psychological escape born from modern anxiety
+EXP: The narrative maintains a delicate balance between fantasy and psychological realism: Sam's letter seems to prove the third level exists, yet could also be Charley's own wishful projection.
+---
+ID: ENG_CH14_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the central irony surrounding Sam Weiner in 'The Third Level'?
+A: The rational psychiatrist who dismissed Charley's third level as a 'waking-dream wish fulfillment' secretly desired the exact same escape and reached 1894 Galesburg himself
+B: Sam Weiner was actually Charley's grandfather in disguise
+C: Sam Weiner invented the modern subway system in New York
+D: Sam Weiner hated small towns and preferred noisy cities
+ANS: The rational psychiatrist who dismissed Charley's third level as a 'waking-dream wish fulfillment' secretly desired the exact same escape and reached 1894 Galesburg himself
+EXP: Charley had always suspected Sam was a city boy who loved hearing about Galesburg; Sam's eventual migration there confirms that even experts yearn for peace.
+---
+ID: ENG_CH14_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did Charley's grandfather NOT need any 'refuge from reality' according to Charley?
+A: Because things were pretty nice and peaceful in his days, yet he started Charley's stamp collection—proving stamp collecting isn't merely escapism
+B: Because his grandfather lived on a remote island with no newspapers
+C: Because his grandfather was a famous war general
+D: Because his grandfather disliked travelling by train
+ANS: Because things were pretty nice and peaceful in his days, yet he started Charley's stamp collection—proving stamp collecting isn't merely escapism
+EXP: Charley cleverly counters Sam's psychological diagnosis by pointing out that even President Roosevelt collected stamps.
+---
+ID: ENG_CH14_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What does Grand Central Station symbolize in 'The Third Level'?
+A: The complex, labyrinthine maze of modern urban life through which troubled minds seek pathways to peace and nostalgia
+B: The military power of the American government
+C: The rapid destruction of historic architecture
+D: The economic failure of railroad companies
+ANS: The complex, labyrinthine maze of modern urban life through which troubled minds seek pathways to peace and nostalgia
+EXP: Charley compares Grand Central to a growing tree whose roots and tunnels symbolize the subconscious mind branching out toward comfort.
+---
+ID: ENG_CH14_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why does Charley romanticize the year 1894 in Galesburg, Illinois?
+A: Because 1894 predates the devastation of the two World Wars, representing a golden era of neighbourly warmth, fireflies, palm-leaf fans, and unhurried time
+B: Because gold mines had just been discovered in Galesburg in 1894
+C: Because airplanes and computers had already been invented there
+D: Because Charley was born in Galesburg in 1894
+ANS: Because 1894 predates the devastation of the two World Wars, representing a golden era of neighbourly warmth, fireflies, palm-leaf fans, and unhurried time
+EXP: Written in the post-World War II nuclear anxiety of the 1950s, the story reflects nostalgia for an innocent, pre-war past.
+---
+ID: ENG_CH14_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What caused Louisa to stop discouraging Charley's search for the third level and start looking for it with him every weekend?
+A: Finding Sam's signed letter inside the 1894 first-day cover in Charley's stamp collection
+B: Seeing a photograph of the third level in 'The New York Times'
+C: Getting fired from her job in New York
+D: Meeting the ticket clerk at Grand Central Station
+ANS: Finding Sam's signed letter inside the 1894 first-day cover in Charley's stamp collection
+EXP: Once tangible proof of Sam's presence in 1894 appeared, both Charley and Louisa spent every weekend searching for the third level.
+---
+ID: ENG_CH14_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Charley described Grand Central Station as growing like a ________, pushing out new corridors and staircases like roots.
+ANS: tree
+EXP: This organic simile conveys how the station felt alive, mysterious, and endlessly expanding to Charley.
+---
+ID: ENG_CH14_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: At the third level, Charley saw a man wearing a derby hat, a black four-button suit with tiny ________, and a big, black, handlebar mustache.
+ANS: lapels
+EXP: Charley realized he had never seen so many beards, sideburns, and fancy mustaches in his life, confirming the 1890s setting.
+---
+ID: ENG_CH14_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In Sam's letter from 1894 Galesburg, he mentions people singing '________' on the front porch while Sam is invited over for lemonade.
+ANS: Seeing Nelly Home
+EXP: This nostalgic detail captures the idyllic small-town harmony of late-nineteenth-century America.
+---
+ID: ENG_CH14_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Charley's experience on the third level is diagnosed by Sam as a 'waking-dream wish ________', meaning an unconscious fantasy projected as reality.
+ANS: fulfillment
+EXP: This psychological term sits at the heart of the story's tension between reality and imagination.
+---

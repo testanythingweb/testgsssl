@@ -1,0 +1,290 @@
+ID: ENG_CH13_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the poet of the poem 'Aunt Jennifer's Tigers'?
+A: Adrienne Rich
+B: Kamala Das
+C: Robert Frost
+D: John Keats
+ANS: Adrienne Rich
+EXP: 'Aunt Jennifer's Tigers' is written by the prominent American feminist poet and essayist Adrienne Rich.
+---
+ID: ENG_CH13_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What is Aunt Jennifer doing in the poem?
+A: Embroidering tigers on a tapestry panel with wool and an ivory needle
+B: Painting landscapes on a canvas
+C: Playing a grand piano in her drawing room
+D: Reading a book of ancient Greek myths
+ANS: Embroidering tigers on a tapestry panel with wool and an ivory needle
+EXP: Aunt Jennifer expresses her suppressed desire for freedom and strength by embroidering bright, fearless tigers across a green screen.
+---
+ID: ENG_CH13_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: To what precious yellow gemstone are Aunt Jennifer's tigers compared?
+A: Topaz
+B: Emerald
+C: Ruby
+D: Sapphire
+ANS: Topaz
+EXP: The tigers are described as 'Bright topaz denizens of a world of green', highlighting their vivid golden-yellow brilliance against the green forest background.
+---
+ID: ENG_CH13_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How do Aunt Jennifer's tigers behave toward the men standing beneath the tree?
+A: They do not fear the men beneath the tree
+B: They hide behind thick bushes in terror
+C: They roar angrily and attack the men
+D: They run away into deep caves
+ANS: They do not fear the men beneath the tree
+EXP: Unlike Aunt Jennifer, who lives in constant fear of male dominance, her embroidered tigers are completely fearless of the men beneath the tree.
+---
+ID: ENG_CH13_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Why are Aunt Jennifer's fingers fluttering through her wool?
+A: Because she is nervous, physically weak, and traumatized by the emotional burden of her oppressive marriage
+B: Because the winter room is freezing cold
+C: Because she is rushing to finish the embroidery before dinner
+D: Because the ivory needle is too heavy for anyone to lift
+ANS: Because she is nervous, physically weak, and traumatized by the emotional burden of her oppressive marriage
+EXP: Her trembling fingers find even the light ivory needle hard to pull due to years of fear and domestic subjugation.
+---
+ID: ENG_CH13_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What sits heavily upon Aunt Jennifer's hand, weighing her down?
+A: The massive weight of Uncle's wedding band
+B: A thick iron chain
+C: A heavy gold bracelet
+D: A bundle of wet wool
+ANS: The massive weight of Uncle's wedding band
+EXP: The wedding ring symbolizes the oppressive duties, patriarchal authority, and lifelong burden of her unhappy marriage.
+---
+ID: ENG_CH13_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What will happen to the tigers embroidered by Aunt Jennifer after her death?
+A: They will go on prancing, proud and unafraid, forever on the panel
+B: They will fade away and disappear from the cloth
+C: Uncle will burn the tapestry panel immediately
+D: They will turn into terrified creatures
+ANS: They will go on prancing, proud and unafraid, forever on the panel
+EXP: While Aunt Jennifer will remain ringed with ordeals even in death, her art—the tigers—will survive immortally as a symbol of fearless freedom.
+---
+ID: ENG_CH13_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Aunt Jennifer's tigers ________ across a screen, moving with lively, energetic, and confident leaps.
+ANS: prance
+EXP: The verb 'prance' conveys proud, spirited, and unconstrained movement.
+---
+ID: ENG_CH13_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The tigers pace in sleek ________ certainty, displaying noble courage and grace.
+ANS: chivalric
+EXP: 'Chivalric' highlights the honourable, fearless, and majestic nature of the tigers in contrast to Aunt Jennifer's timid existence.
+---
+ID: ENG_CH13_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Aunt Jennifer finds even the ________ needle hard to pull while embroidering.
+ANS: ivory
+EXP: An ivory needle is extremely light, so her difficulty in pulling it underscores her severe psychological and physical exhaustion.
+---
+ID: ENG_CH13_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What stark contrast does Adrienne Rich establish between Aunt Jennifer and her embroidered tigers?
+A: Aunt Jennifer is timid, weak, and trapped in an oppressive marriage, whereas her tigers are bold, proud, fearless, and completely free
+B: Aunt Jennifer is cruel and violent, whereas her tigers are gentle and cowardly
+C: Aunt Jennifer lives in a dense jungle, whereas her tigers live in a royal palace
+D: Aunt Jennifer loves travelling abroad, whereas her tigers stay locked in cages
+ANS: Aunt Jennifer is timid, weak, and trapped in an oppressive marriage, whereas her tigers are bold, proud, fearless, and completely free
+EXP: Through art, Aunt Jennifer projects onto the tigers all the qualities—courage, confidence, and autonomy—that she was denied in real life.
+---
+ID: ENG_CH13_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What does the phrase 'ringed with ordeals she was mastered by' mean in the final stanza?
+A: Even after death, Aunt Jennifer's hands will remain encircled by the wedding ring and dominated by the painful trials of her marriage
+B: She wore dozens of diamond rings on every finger
+C: She defeated all her enemies in a boxing ring
+D: She happily celebrated her golden wedding anniversary
+ANS: Even after death, Aunt Jennifer's hands will remain encircled by the wedding ring and dominated by the painful trials of her marriage
+EXP: The pun on 'ringed' refers both to the physical wedding band on her finger and to being trapped inside a circle of lifelong hardships.
+---
+ID: ENG_CH13_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why does the poet call the wedding ring 'Uncle's wedding band' instead of 'Aunt Jennifer's wedding band'?
+A: To emphasize that the marriage and its rules belong to Uncle, signifying patriarchal ownership and male dominance over Aunt Jennifer
+B: Because Uncle borrowed the ring from Aunt Jennifer
+C: Because Uncle was a famous jeweller who designed rings
+D: Because Aunt Jennifer lost her own ring in the garden
+ANS: To emphasize that the marriage and its rules belong to Uncle, signifying patriarchal ownership and male dominance over Aunt Jennifer
+EXP: Calling it 'Uncle's wedding band' highlights how the institution of marriage stripped Aunt Jennifer of her individual identity and freedom.
+---
+ID: ENG_CH13_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What does the word 'denizens' mean in 'Bright topaz denizens of a world of green'?
+A: Inhabitants or native residents of a particular place
+B: Temporary visitors from another planet
+C: Dangerous hunters carrying rifles
+D: Decorative statues made of stone
+ANS: Inhabitants or native residents of a particular place
+EXP: The tigers are rightful, fearless inhabitants of their lush green forest world, unlike Aunt Jennifer who feels like a prisoner in her own home.
+---
+ID: ENG_CH13_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How does art function for Aunt Jennifer in the poem?
+A: It serves as a silent medium of self-expression and creative escape where she can fulfill her suppressed longing for freedom
+B: It earns her a large fortune so she can leave Uncle
+C: It is a boring household chore forced upon her by Uncle
+D: It helps her forget how to speak to her neighbours
+ANS: It serves as a silent medium of self-expression and creative escape where she can fulfill her suppressed longing for freedom
+EXP: Denied voice and agency in her domestic life, Aunt Jennifer channels her inner spirit into enduring needlework.
+---
+ID: ENG_CH13_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What is the rhyme scheme of each stanza in 'Aunt Jennifer's Tigers'?
+A: AABB
+B: ABAB
+C: ABBA
+D: Free verse with no rhyme
+ANS: AABB
+EXP: The poem consists of three four-line stanzas (quatrains), each following a neat AABB rhyming couplet pattern (screen/green, tree/certainty, etc.).
+---
+ID: ENG_CH13_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What does 'terrified hands' signify in the opening line of the third stanza ('When Aunt is dead, her terrified hands will lie')?
+A: Aunt Jennifer's entire oppressed life and fearful existence, symbolized through her trembling hands
+B: That Aunt Jennifer died from a snakebite on her hand
+C: That her hands were painted with scary designs
+D: That she was frightened of touching wild tigers
+ANS: Aunt Jennifer's entire oppressed life and fearful existence, symbolized through her trembling hands
+EXP: Through synecdoche and transferred epithet, 'terrified hands' represents Aunt Jennifer herself, whose fear persists even into the grave.
+---
+ID: ENG_CH13_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The poetic device used in 'fingers fluttering' and 'prancing, proud' is ________.
+ANS: Alliteration
+EXP: Repetition of initial consonant sounds ('f' and 'p') enhances the contrast between Aunt's trembling weakness and the tigers' bold pride.
+---
+ID: ENG_CH13_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: In the line 'The massive weight of Uncle's wedding band', the word 'massive' is an example of ________ (exaggeration) to stress the emotional heaviness of her marriage.
+ANS: Hyperbole
+EXP: A wedding ring is physically tiny, so calling its weight 'massive' exaggerates the immense psychological oppression it represents.
+---
+ID: ENG_CH13_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: In the final stanza, referring to her simply as 'Aunt' instead of 'Aunt Jennifer' suggests that marriage robbed her of her ________ identity.
+ANS: individual (personal)
+EXP: Dropping her personal name 'Jennifer' in the final stanza subtly reinforces how patriarchal marriage subsumed her selfhood.
+---
+ID: ENG_CH13_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What central feminist theme does Adrienne Rich explore in 'Aunt Jennifer's Tigers'?
+A: The constraints of patriarchal marriage on women's freedom and identity, contrasted with the enduring power of female artistic expression
+B: The need for strict wildlife conservation laws in North America
+C: The superiority of embroidery over oil painting as a fine art
+D: The joy and financial security that traditional marriage always brings to women
+ANS: The constraints of patriarchal marriage on women's freedom and identity, contrasted with the enduring power of female artistic expression
+EXP: Adrienne Rich critiques how societal and marital structures subjugate women, while showing that creative art outlives mortal oppression.
+---
+ID: ENG_CH13_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Identify the two poetic devices present in the word 'ringed' in 'Still ringed with ordeals she was mastered by'.
+A: Pun and Metaphor
+B: Simile and Onomatopoeia
+C: Oxymoron and Apostrophe
+D: Personification and Irony
+ANS: Pun and Metaphor
+EXP: 'Ringed' plays on two meanings (pun): encircled by a physical wedding ring and surrounded/trapped (metaphor) by lifelong marital hardships.
+---
+ID: ENG_CH13_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which poetic device is used in 'her terrified hands will lie'?
+A: Transferred Epithet and Synecdoche
+B: Simile
+C: Oxymoron
+D: Onomatopoeia
+ANS: Transferred Epithet and Synecdoche
+EXP: The emotion 'terrified' is transferred from Aunt Jennifer to her 'hands', and 'hands' (a part) stands for Aunt Jennifer as a whole person.
+---
+ID: ENG_CH13_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the deeper irony in the third stanza of 'Aunt Jennifer's Tigers'?
+A: The creator (Aunt Jennifer) dies defeated and enslaved by fear, whereas her creation (the embroidered tigers) lives on proudly and fearlessly
+B: Aunt Jennifer finally tames real tigers in the forest before dying
+C: Uncle learns embroidery after Aunt Jennifer's death
+D: The tigers on the screen attack Uncle when he enters the room
+ANS: The creator (Aunt Jennifer) dies defeated and enslaved by fear, whereas her creation (the embroidered tigers) lives on proudly and fearlessly
+EXP: This dramatic irony underscores both the tragedy of Aunt Jennifer's lived reality and the immortality of art.
+---
+ID: ENG_CH13_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What do the 'men beneath the tree' symbolize in the first stanza?
+A: Patriarchal authority and male figures whom Aunt Jennifer fears in real life, but whom her fearless tigers completely ignore
+B: Forest rangers protecting endangered tigers
+C: Farmers resting during their afternoon lunch break
+D: Art critics admiring Aunt Jennifer's tapestry
+ANS: Patriarchal authority and male figures whom Aunt Jennifer fears in real life, but whom her fearless tigers completely ignore
+EXP: In her imaginative world, Aunt Jennifer creates creatures who stand unintimidated before the very male power that dominates her own life.
+---
+ID: ENG_CH13_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which poetic device is used in 'Bright topaz denizens of a world of green'?
+A: Metaphor and Visual Imagery
+B: Simile
+C: Personification
+D: Antithesis
+ANS: Metaphor and Visual Imagery
+EXP: The tigers are directly compared to 'bright topaz' (a golden-yellow gem) without 'like' or 'as', creating vivid colour imagery against 'a world of green'.
+---
+ID: ENG_CH13_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The tigers in the panel that Aunt Jennifer made will go on prancing, proud and ________.
+ANS: unafraid
+EXP: The closing word 'unafraid' stands in sharp triumph against Aunt Jennifer's lifelong terror.
+---
+ID: ENG_CH13_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The rigid, structured ________ rhyme scheme of the poem mirrors the tight, inescapable constraints of Aunt Jennifer's domestic life.
+ANS: AABB
+EXP: The neat, predictable couplets reflect the controlled boundaries of her existence, contrasting with the wild freedom of the tigers.
+---
+ID: ENG_CH13_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Aunt Jennifer's needlework is a form of silent ________ against the patriarchal suppression she endures in her marriage.
+ANS: rebellion (protest)
+EXP: Unable to rebel openly against Uncle, she channels her resistance into fearless artistic symbols.
+---
+ID: ENG_CH13_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In the line 'Sits heavily upon Aunt Jennifer's hand', the wedding band is personified as an oppressive ________ weighing down her life.
+ANS: burden
+EXP: The image of the ring sitting heavily upon her hand conveys physical and psychological subjugation.
+---

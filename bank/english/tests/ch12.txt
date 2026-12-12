@@ -1,0 +1,290 @@
+ID: ENG_CH12_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the poet of the poem 'A Roadside Stand'?
+A: Robert Frost
+B: John Keats
+C: Pablo Neruda
+D: Adrienne Rich
+ANS: Robert Frost
+EXP: 'A Roadside Stand' is written by the acclaimed American poet Robert Frost, known for depicting rural life and social realities.
+---
+ID: ENG_CH12_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Where was the little new shed (roadside stand) set up by the poor farmers?
+A: At the edge of the road in front of a little old house
+B: Inside a busy shopping mall in the city
+C: On the banks of a remote mountain lake
+D: Outside a government railway station
+ANS: At the edge of the road in front of a little old house
+EXP: The little old house was out with a little new shed right at the edge of the road where traffic sped past.
+---
+ID: ENG_CH12_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What did the roadside stand pathetically plead for from the passing city traffic?
+A: Some city money to feel in hand and support their lives
+B: Free charity bread and old clothes
+C: A lift to the nearest city hospital
+D: Tickets to a cinema theatre
+ANS: Some city money to feel in hand and support their lives
+EXP: The poet clarifies that the stand did not beg for a dole of bread, but wished for some of the city money whose flow keeps cities from sinking.
+---
+ID: ENG_CH12_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What goods were offered for sale at the roadside stand?
+A: Wild berries in wooden quarts and crook-necked golden squash with silver warts
+B: Imported silk garments and gold jewellery
+C: Freshly baked cakes and bottled juices
+D: Handmade wooden furniture and clay pots
+ANS: Wild berries in wooden quarts and crook-necked golden squash with silver warts
+EXP: The poor rural vendors sold simple farm and forest produce like wild berries in wooden quarts and golden squash.
+---
+ID: ENG_CH12_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How did the 'polished traffic' (rich city drivers) generally treat the roadside stand?
+A: They passed by with a mind ahead, completely ignoring the stand, or stopped only to complain or ask directions
+B: They eagerly bought all the wild berries and squash
+C: They donated large sums of money to renovate the shed
+D: They stayed overnight at the farmer's house
+ANS: They passed by with a mind ahead, completely ignoring the stand, or stopped only to complain or ask directions
+EXP: Wealthy city travellers sped past without noticing the rural poverty, or stopped merely out of irritation.
+---
+ID: ENG_CH12_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What irritated the city travellers who momentarily noticed the roadside stand?
+A: That the artless paint of the signs with 'N' turned wrong and 'S' turned wrong marred the beauty of the mountain landscape
+B: That the prices of berries were too high
+C: That the road was blocked by parked tractors
+D: That the farmers played loud music
+ANS: That the artless paint of the signs with 'N' turned wrong and 'S' turned wrong marred the beauty of the mountain landscape
+EXP: Self-absorbed city dwellers cared more about the spoiled scenic view caused by crookedly painted 'N' and 'S' signs than about the starvation of the farmers.
+---
+ID: ENG_CH12_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: For what trivial reasons did a few cars occasionally stop at the roadside stand?
+A: To use the yard to back and turn around, to ask the way to where it was bound, or to ask if they sold a gallon of gas
+B: To buy fresh vegetables for dinner
+C: To offer jobs to the farmer's children
+D: To repair their punctured tyres
+ANS: To use the yard to back and turn around, to ask the way to where it was bound, or to ask if they sold a gallon of gas
+EXP: None of the cars stopped to buy the farmers' produce, leaving the rural folk deeply disappointed.
+---
+ID: ENG_CH12_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: In the poem, Robert Frost criticizes the ________ (unequal economic) divide between wealthy city dwellers and poor rural people.
+ANS: economic
+EXP: Frost presents the lives of poor deprived people with pitiless clarity and deepest sympathy.
+---
+ID: ENG_CH12_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The farmers hoped to earn some ________ money, the flower of cities, to expand their lives as promised by moving pictures.
+ANS: city
+EXP: The farmers longed to experience the better life shown in movies ('moving-pictures'), which the ruling party was accused of keeping from them.
+---
+ID: ENG_CH12_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: In the opening lines, the poet says it would not be fair to say the roadside stand begged for a dole of ________.
+ANS: bread
+EXP: The rural villagers sought dignified earnings through trade, not charity or alms.
+---
+ID: ENG_CH12_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Who are the 'greedy good-doers' and 'beneficent beasts of prey' referred to by Robert Frost?
+A: Selfish politicians, welfare agencies, and social planners who pretend to help the poor while actually exploiting and controlling them
+B: Wild wolves and bears attacking the village farms
+C: Generous doctors providing free medicine to villagers
+D: School teachers educating rural children
+ANS: Selfish politicians, welfare agencies, and social planners who pretend to help the poor while actually exploiting and controlling them
+EXP: Through oxymorons, Frost exposes hypocritical elites who swarm over the poor to enforce calculated 'benefits' that soothe the poor out of their wits.
+---
+ID: ENG_CH12_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What plan do the so-called 'good-doers' have for relocating the poor rural villagers?
+A: To buy out all the pitiful kin and gather them into villages next to the theatre and the store where they won't have to think for themselves anymore
+B: To give them free farmland in the fertile river valley
+C: To send them abroad for higher technical education
+D: To make them equal partners in city industries
+ANS: To buy out all the pitiful kin and gather them into villages next to the theatre and the store where they won't have to think for themselves anymore
+EXP: By crowding villagers near theatres and stores, manipulators rob them of independent thought and self-reliance while claiming to help them.
+---
+ID: ENG_CH12_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How do the 'greedy good-doers' destroy the natural sleeping habits of the rural folk?
+A: By teaching them how to sleep all day, thereby destroying their ancient way of sleeping at night
+B: By playing loud loudspeakers throughout the night
+C: By forcing them to work night shifts in factories
+D: By taking away all their beds and blankets
+ANS: By teaching them how to sleep all day, thereby destroying their ancient way of sleeping at night
+EXP: 'And by teaching them how to sleep they sleep all day, / Destroy their sleeping at night the ancient way'—showing how artificial urban dependency ruins healthy rural rhythms.
+---
+ID: ENG_CH12_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What is the 'childish longing' that the poet says he can hardly bear?
+A: The vain, hopeful waiting of the farmers near the open window all day for the squeal of brakes and the sound of a stopping car
+B: A small child crying for expensive toys in a shop
+C: City drivers longing to return to their offices
+D: The poet's desire to become a wealthy politician
+ANS: The vain, hopeful waiting of the farmers near the open window all day for the squeal of brakes and the sound of a stopping car
+EXP: Frost calls their endless expectation 'childish longing in vain' because it brings constant heartbreak when thousands of selfish cars pass without buying.
+---
+ID: ENG_CH12_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did one car driver crossly ask if they sold 'a gallon of gas' at the roadside stand?
+A: Because the driver was arrogant and blind to the fact that the humble rural stand clearly had no petrol pumps
+B: Because the stand had a huge sign advertising petrol
+C: Because the farmer had offered to sell petrol earlier
+D: Because the car had run out of water
+ANS: Because the driver was arrogant and blind to the fact that the humble rural stand clearly had no petrol pumps
+EXP: 'They couldn't (this crossly); they had none, didn't it see?' highlights the insensitivity of wealthy motorists toward the rural vendors.
+---
+ID: ENG_CH12_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What does 'the voice of the country' complain about in the poem?
+A: The complete absence of the required 'lift of spirit' (economic and emotional upliftment) in rural areas
+B: The excessive rainfall damaging the berry crops
+C: The lack of cinema halls in mountain villages
+D: The noisy traffic disturbing afternoon naps
+ANS: The complete absence of the required 'lift of spirit' (economic and emotional upliftment) in rural areas
+EXP: In country areas, the lack of money and hope leaves the rural spirit depressed and stagnant.
+---
+ID: ENG_CH12_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What sudden, extreme thought crosses the poet's mind out of overwhelming pity for the suffering farmers?
+A: That it would be a great relief to put these people out of their pain at one stroke, though next day when he comes back to sanity he wonders how he would feel if someone offered to do that to him
+B: That the farmers should burn down all passing cars
+C: That the government should ban all farming in the countryside
+D: That he should abandon writing poetry forever
+ANS: That it would be a great relief to put these people out of their pain at one stroke, though next day when he comes back to sanity he wonders how he would feel if someone offered to do that to him
+EXP: This poignant confession reveals Frost's deep empathy—feeling helpless before immense suffering, yet recognizing that mercy-killing is an irrational impulse.
+---
+ID: ENG_CH12_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The poet refers to the passing cars of rich city dwellers using the transferred epithet '________ traffic'.
+ANS: polished
+EXP: 'Polished traffic' transfers the shine of expensive cars and the refined yet cold manners of their wealthy owners onto the traffic itself.
+---
+ID: ENG_CH12_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The farmers trusted the ________ of wealth and progress made by politicians and moving pictures, only to be betrayed.
+ANS: promise
+EXP: Broken political promises left the country folk feeling sorrowful and deceived.
+---
+ID: ENG_CH12_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Out of thousands of selfish cars that pass by, just one stops to ask what a ________'s prices are.
+ANS: farmer
+EXP: Even that rare inquiry brings little real relief amidst widespread indifference.
+---
+ID: ENG_CH12_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Identify the poetic devices used in 'greedy good-doers' and 'beneficent beasts of prey'.
+A: Oxymoron and Alliteration
+B: Simile and Personification
+C: Hyperbole and Onomatopoeia
+D: Anaphora and Pun
+ANS: Oxymoron and Alliteration
+EXP: Both phrases combine contradictory terms ('greedy' + 'good-doers'; 'beneficent' + 'beasts of prey') while repeating initial consonant sounds ('g' and 'b').
+---
+ID: ENG_CH12_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the deeper irony in the city travellers complaining that the roadside stand's paint marred the beauty of the landscape?
+A: While rich tourists fuss over aesthetic beauty, they remain completely blind to the ugly reality of human poverty right in front of them
+B: The roadside stand was actually painted by a famous European artist
+C: The mountain landscape had no trees or scenery at all
+D: The farmers had painted the signs specifically to annoy city tourists
+ANS: While rich tourists fuss over aesthetic beauty, they remain completely blind to the ugly reality of human poverty right in front of them
+EXP: Frost sharply contrasts superficial aesthetic sensitivity with callous moral blindness toward human suffering.
+---
+ID: ENG_CH12_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which poetic device is used in 'A roadside stand that too pathetically pled'?
+A: Personification
+B: Simile
+C: Oxymoron
+D: Antithesis
+ANS: Personification
+EXP: The inanimate roadside stand is given the human emotion and action of pleading pathetically.
+---
+ID: ENG_CH12_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What does the phrase 'flower of cities' mean in the line 'The flower of cities from sinking and withering faint'?
+A: The best and most prosperous people, wealth, and vitality of cities that prevent urban life from declining
+B: The ornamental flower gardens grown on city rooftops
+C: The wild berries sold by mountain villagers
+D: The newly elected mayors of metropolitan cities
+ANS: The best and most prosperous people, wealth, and vitality of cities that prevent urban life from declining
+EXP: Frost contrasts how abundant cash sustains the blooming prosperity of cities while its absence causes rural life to wither.
+---
+ID: ENG_CH12_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Identify the poetic device in 'selfish cars' and 'polished traffic'.
+A: Transferred Epithet
+B: Metaphor
+C: Apostrophe
+D: Irony
+ANS: Transferred Epithet
+EXP: The human qualities 'selfish' and 'polished' are transferred from the wealthy drivers inside the vehicles onto the 'cars' and 'traffic'.
+---
+ID: ENG_CH12_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What appeal does Robert Frost make to the reader at the very end of 'A Roadside Stand'?
+A: He asks the reader to come to him and offer gently to put him out of his pain, reflecting his unbearable anguish over rural suffering
+B: He asks readers to stop buying berries from supermarkets
+C: He advises farmers to move permanently to New York
+D: He urges drivers to honk loudly whenever they pass a stand
+ANS: He asks the reader to come to him and offer gently to put him out of his pain, reflecting his unbearable anguish over rural suffering
+EXP: Turning the question onto himself shows the depth of Frost's moral distress and helplessness in the face of systemic rural neglect.
+---
+ID: ENG_CH12_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The farmers' sad disappointment lurks behind the open ________ of their house as they wait all day in almost open prayer for a car to stop.
+ANS: window
+EXP: 'The sadness that lurks near the open window there' personifies sadness waiting silently alongside the hopeful villagers.
+---
+ID: ENG_CH12_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: According to the poem, the ruling party in ________ is said to be keeping the promised life of moving-pictures away from the rural poor.
+ANS: power
+EXP: Frost highlights how political parties exploit rural voters with empty promises while withholding genuine economic empowerment.
+---
+ID: ENG_CH12_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The signs at the roadside stand had 'N' turned wrong and 'S' turned wrong, showing the ________ (lack of formal education/artlessness) of the poor rural builders.
+ANS: artlessness (illiteracy)
+EXP: Their clumsy lettering reflects their poverty and lack of formal schooling, which wealthy passers-by mock instead of helping.
+---
+ID: ENG_CH12_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In the line 'To put these people at one stroke out of their pain', 'at one stroke' is a euphemism for ________ (ending their lives/suffering).
+ANS: death (mercy-killing)
+EXP: Frost briefly wishes for an instant end to their endless misery before returning to 'sanity' the next day.
+---

@@ -1,0 +1,290 @@
+ID: ENG_CH2_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of 'Lost Spring: Stories of Stolen Childhood'?
+A: Anees Jung
+B: Alphonse Daudet
+C: William Douglas
+D: Selma Lagerlof
+ANS: Anees Jung
+EXP: 'Lost Spring' is written by Anees Jung, who highlights the grinding poverty and traditions that condemn millions of children to a life of exploitation.
+---
+ID: ENG_CH2_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What is the full name of Saheb, the young ragpicker in Seemapuri?
+A: Saheb-e-Alam
+B: Saheb-e-Jahan
+C: Saheb-e-Hindustan
+D: Saheb-e-Watan
+ANS: Saheb-e-Alam
+EXP: Saheb's full name is Saheb-e-Alam, which ironically means 'Lord of the Universe', contrasting sharply with his life as a barefoot ragpicker.
+---
+ID: ENG_CH2_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Where did Saheb's family originally migrate from in 1971?
+A: Dhaka (Bangladesh)
+B: Lahore (Pakistan)
+C: Kathmandu (Nepal)
+D: Colombo (Sri Lanka)
+ANS: Dhaka (Bangladesh)
+EXP: Saheb's family left their green fields in Dhaka, Bangladesh, after many storms swept away their homes and fields, forcing them to move to Seemapuri on the periphery of Delhi.
+---
+ID: ENG_CH2_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What is the town of Firozabad famous for across India?
+A: Glass-blowing and bangle-making industry
+B: Silk weaving and embroidery
+C: Leather footwear manufacturing
+D: Brassware and metal craft
+ANS: Glass-blowing and bangle-making industry
+EXP: Firozabad is the centre of India's glass-blowing industry, where families have spent generations working around furnaces and making bangles.
+---
+ID: ENG_CH2_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What does Mukesh dream of becoming when he grows up?
+A: A motor mechanic
+B: A bangle maker
+C: A school teacher
+D: A police officer
+ANS: A motor mechanic
+EXP: Unlike the rest of his family trapped in bangle-making, Mukesh dares to dream of becoming a motor mechanic and driving a car.
+---
+ID: ENG_CH2_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Where did Saheb start working after giving up ragpicking?
+A: At a tea-stall
+B: At a bangle factory
+C: At a construction site
+D: At a shoe shop
+ANS: At a tea-stall
+EXP: Saheb took a job at a tea-stall down the road where he was paid 800 rupees and all his meals, though he lost his freedom.
+---
+ID: ENG_CH2_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What does 'Spring' symbolize in the title 'Lost Spring'?
+A: Childhood, joy, and innocence
+B: The rainy season in Delhi
+C: Old age and wisdom
+D: Wealth and prosperity
+ANS: Childhood, joy, and innocence
+EXP: Spring is the season of bloom and hope; in the title, it symbolizes the joyful, carefree phase of childhood lost to child labour and poverty.
+---
+ID: ENG_CH2_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Seemapuri is a settlement of squatters located on the periphery of ________.
+ANS: Delhi
+EXP: Seemapuri lies on the outskirts of Delhi, yet metaphorically it is miles away from the capital's development and prosperity.
+---
+ID: ENG_CH2_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: In Indian culture, glass bangles symbolize an Indian woman's ________ (auspiciousness in marriage).
+ANS: suhaag
+EXP: Savita's grandmother explains that bangles symbolize an Indian woman's 'suhaag', making the irony of blind bangle-makers even deeper.
+---
+ID: ENG_CH2_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: In Seemapuri, garbage to the elders is a means of survival, whereas to the children it is wrapped in ________.
+ANS: wonder
+EXP: For adults, garbage provides daily bread and a roof, while for children like Saheb, finding a coin or ten-rupee note makes it wrapped in wonder.
+---
+ID: ENG_CH2_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Saheb's face lose its carefree look after he started working at the tea-stall?
+A: Because he was no longer his own master and worked under someone else's command
+B: Because he was not given enough food to eat
+C: Because he missed playing tennis with the author
+D: Because his parents scolded him every day
+ANS: Because he was no longer his own master and worked under someone else's command
+EXP: The steel canister he carried belonged to the shop owner and seemed heavier than the plastic bag he used to carry lightly over his shoulder as his own master.
+---
+ID: ENG_CH2_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What excuse do the ragpickers of Seemapuri give for not wearing chappals (footwear)?
+A: That staying barefoot is an old tradition, though it actually hides a perpetual state of poverty
+B: That shoes cause pain in their feet
+C: That their religion forbids wearing shoes
+D: That shops in Delhi do not sell shoes
+ANS: That staying barefoot is an old tradition, though it actually hides a perpetual state of poverty
+EXP: Anees Jung notes that calling barefootedness a 'tradition' is merely a cover-up for their inability to afford footwear.
+---
+ID: ENG_CH2_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why do the people living in Seemapuri value ration cards more than an official identity?
+A: Because ration cards enable them to buy grain and get on the voters' list, which matters more than identity for survival
+B: Because ration cards allow them to travel abroad
+C: Because ration cards give them free admission to schools
+D: Because ration cards help them get bank loans
+ANS: Because ration cards enable them to buy grain and get on the voters' list, which matters more than identity for survival
+EXP: For families struggling with hunger, food security through ration cards is far more essential than formal citizenship documents.
+---
+ID: ENG_CH2_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What are the major health hazards faced by children working in the glass bangle factories of Firozabad?
+A: Working in dingy cells without air and light near high-temperature furnaces causes them to lose the brightness of their eyes before becoming adults
+B: Frequent injuries from heavy agricultural machinery
+C: Exposure to freezing snowstorms in winter
+D: Hearing loss from loud aeroplane engines
+ANS: Working in dingy cells without air and light near high-temperature furnaces causes them to lose the brightness of their eyes before becoming adults
+EXP: About 20,000 children work illegally in dark, unventilated huts around hot furnaces, often going blind from polishing dust and bright flames.
+---
+ID: ENG_CH2_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Anees Jung feel embarrassed when Saheb asked her if her school was ready?
+A: Because she had made a casual promise to build a school without ever intending to keep it
+B: Because her school had been closed by the government
+C: Because Saheb knew more than her
+D: Because she had forgotten the name of her school
+ANS: Because she had made a casual promise to build a school without ever intending to keep it
+EXP: She realizes that promises like hers abound in every corner of the bleak world of poor children, making her feel hollow and ashamed.
+---
+ID: ENG_CH2_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Saheb get the pair of tennis shoes he was wearing one morning?
+A: They were discarded by a rich boy because one of them had a hole in it
+B: He bought them with his tea-stall salary
+C: The author gifted them to him on his birthday
+D: He found them inside a garbage dump in Dhaka
+ANS: They were discarded by a rich boy because one of them had a hole in it
+EXP: For someone who had walked barefoot all his life, even shoes with a hole were a dream come true.
+---
+ID: ENG_CH2_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why are the bangle-makers of Firozabad unable to organize themselves into a cooperative?
+A: Because they are trapped in a vicious circle of middlemen, sahukars, policemen, bureaucrats, and politicians who haul them up if they organize
+B: Because they earn very high profits individually
+C: Because they do not know how to make bangles
+D: Because the government has already formed cooperatives for them
+ANS: Because they are trapped in a vicious circle of middlemen, sahukars, policemen, bureaucrats, and politicians who haul them up if they organize
+EXP: Whenever young men try to organize, the police beat them and drag them to jail for doing something illegal, and they lack a leader.
+---
+ID: ENG_CH2_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Mukesh's grandmother calls their family's blindness and poverty their ________ (destiny/god-given lineage) which can never be broken.
+ANS: karam (destiny)
+EXP: Having watched her own husband go blind with the dust from polishing glass bangles, she believes a god-given lineage can never be broken.
+---
+ID: ENG_CH2_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Over ten thousand ragpickers live in Seemapuri in structures of mud, with roofs of tin and ________, devoid of sewage, drainage, or running water.
+ANS: tarpaulin
+EXP: The miserable living conditions in Seemapuri contrast sharply with its proximity to the national capital.
+---
+ID: ENG_CH2_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The young girl ________ sits beside an elderly woman in Firozabad, soldering pieces of glass mechanically like tongs of a machine.
+ANS: Savita
+EXP: Savita wears a drab pink dress and works silently without knowing the sanctity of the bangles she helps make.
+---
+ID: ENG_CH2_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What are the two distinct worlds Anees Jung identifies in Firozabad?
+A: One of the family caught in a web of poverty and stigma of caste, and the other a vicious circle of sahukars, middlemen, policemen, keepers of law, bureaucrats, and politicians
+B: One of wealthy factory owners and the other of foreign tourists
+C: One of modern schools and the other of ancient temples
+D: One of urban engineers and the other of rural farmers
+ANS: One of the family caught in a web of poverty and stigma of caste, and the other a vicious circle of sahukars, middlemen, policemen, keepers of law, bureaucrats, and politicians
+EXP: Together, these two worlds impose heavy baggage on the child that he cannot put down before he is even aware.
+---
+ID: ENG_CH2_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How is Mukesh's attitude different from that of Saheb and the rest of his community in Firozabad?
+A: Mukesh shows determination and courage to break away from family tradition and walk a long way to a garage to learn motor mechanics
+B: Mukesh accepts his fate passively and continues making bangles forever
+C: Mukesh wants to become a middleman and exploit other workers
+D: Mukesh dreams of flying aeroplanes over Firozabad
+ANS: Mukesh shows determination and courage to break away from family tradition and walk a long way to a garage to learn motor mechanics
+EXP: While others accept poverty as their 'karam', Mukesh's eyes gleam with practical determination; he is content to dream of cars rather than planes, which rarely fly over Firozabad.
+---
+ID: ENG_CH2_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What does the story of the man from Udipi who prayed for a pair of shoes at a temple signify in the chapter?
+A: It highlights the contrast between gradual socio-economic progress in some places and the unchanging destitution of ragpickers in Seemapuri
+B: It proves that miracles happen every day in temples
+C: It shows that priests are wealthier than businessmen
+D: It criticizes the architecture of old temples
+ANS: It highlights the contrast between gradual socio-economic progress in some places and the unchanging destitution of ragpickers in Seemapuri
+EXP: Thirty years later, the priest's son in Udipi wore shoes and uniform, whereas the ragpickers in Seemapuri still remained shoeless.
+---
+ID: ENG_CH2_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why does Anees Jung compare the piles of colourful bangles in Firozabad to 'mounds of blooming flowers' yet call the town a 'stinking lane choked with garbage'?
+A: To emphasize the stark irony between the beauty and auspiciousness of the bangles created and the grim, suffocating misery of their creators
+B: To praise the cleanliness drive in Firozabad
+C: To suggest that flower markets should replace bangle factories
+D: To describe the spring festival in Uttar Pradesh
+ANS: To emphasize the stark irony between the beauty and auspiciousness of the bangles created and the grim, suffocating misery of their creators
+EXP: Every other yard in Firozabad has spirals of sunny gold, paddy green, royal blue, and pink bangles, while the workers live in crumbling hovels with wobbly doors.
+---
+ID: ENG_CH2_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What happened to Mukesh's father despite years of hard labour first as a tailor and then as a bangle maker?
+A: He failed to renovate his house or send his two sons to school, managing only to teach them the art of making bangles
+B: He built a large mansion and bought two cars
+C: He became a rich sahukar in Firozabad
+D: He migrated to Delhi and opened a tea-stall
+ANS: He failed to renovate his house or send his two sons to school, managing only to teach them the art of making bangles
+EXP: Mukesh's father's life illustrates how lifelong labour in the unorganized bangle sector yields barely enough for survival.
+---
+ID: ENG_CH2_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which of the following literary devices is most prominent in the name 'Saheb-e-Alam' given to a ragpicker?
+A: Irony
+B: Personification
+C: Alliteration
+D: Hyperbole
+ANS: Irony
+EXP: Calling a destitute boy who scrounges through garbage 'Lord of the Universe' is a classic example of situational and verbal irony.
+---
+ID: ENG_CH2_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Through the years, ragpicking in Seemapuri has acquired the proportions of a ________ art.
+ANS: fine
+EXP: Anees Jung remarks that scrounging in garbage dumps has become a 'fine art' for survival in Seemapuri.
+---
+ID: ENG_CH2_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In Firozabad, Mukesh's elder brother's wife is respected as the ________ (daughter-in-law) of the house, responsible for cooking for three men.
+ANS: bahu
+EXP: Though a frail young woman, she commands respect as the 'bahu' and veils her face before older men as custom demands.
+---
+ID: ENG_CH2_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Listening to the families of Firozabad, Anees Jung notes that years of mind-numbing toil have killed all ________ and the ability to dream.
+ANS: initiative
+EXP: Generations of exploitation have crushed their spirit of initiative, making Mukesh's flash of determination a rare ray of hope.
+---
+ID: ENG_CH2_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Anees Jung's 'Lost Spring' is an excerpt from her book titled ________.
+ANS: Lost Spring, Stories of Stolen Childhood
+EXP: The chapter is taken from Anees Jung's non-fiction work 'Lost Spring, Stories of Stolen Childhood', which documents child labour across India.
+---

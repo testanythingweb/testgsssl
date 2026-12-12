@@ -1,0 +1,290 @@
+ID: ENG_CH19_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who are the two women authors whose autobiographical episodes are featured in 'Memories of Childhood'?
+A: Zitkala-Sa and Bama
+B: Kamala Das and Susan Hill
+C: Pearl S. Buck and Selma Lagerlöf
+D: Anees Jung and Adrienne Rich
+ANS: Zitkala-Sa and Bama
+EXP: 'Memories of Childhood' presents two autobiographical episodes from the lives of Native American writer Zitkala-Sa (Gertrude Simmons Bonnin) and Tamil Dalit writer Bama (Faustina Mary Fatima Rani).
+---
+ID: ENG_CH19_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What is the title of Zitkala-Sa's autobiographical extract in 'Memories of Childhood'?
+A: The Cutting of My Long Hair
+B: We Too are Human Beings
+C: The Last Lesson
+D: Lost Spring
+ANS: The Cutting of My Long Hair
+EXP: Zitkala-Sa's extract 'The Cutting of My Long Hair' recounts her painful first day at the Carlisle Indian School.
+---
+ID: ENG_CH19_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What is the title of Bama's autobiographical extract in 'Memories of Childhood'?
+A: We Too are Human Beings
+B: The Cutting of My Long Hair
+C: Going Places
+D: On the Face of It
+ANS: We Too are Human Beings
+EXP: Bama's extract 'We Too are Human Beings' is taken from her acclaimed Tamil autobiography 'Karukku'.
+---
+ID: ENG_CH19_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: According to Zitkala-Sa's mother, who wore short, shingled hair in their Native American culture?
+A: Mourners and unskilled warriors captured by the enemy (cowards)
+B: Tribal chiefs and brave hunters
+C: Young brides on their wedding day
+D: Medicine men and village elders
+ANS: Mourners and unskilled warriors captured by the enemy (cowards)
+EXP: Among Zitkala-Sa's Sioux people, short hair was worn by mourners, and shingled hair by cowards—making forced hair-cutting a deep cultural humiliation.
+---
+ID: ENG_CH19_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Where did Zitkala-Sa hide when she heard from her friend Judewin that the pale-faced woman was going to cut their long hair?
+A: Under a bed in a large dimly lit room upstairs
+B: Inside the school dining hall kitchen
+C: Behind the apple trees in the snowy yard
+D: Inside the principal's office closet
+ANS: Under a bed in a large dimly lit room upstairs
+EXP: Determined not to submit without a struggle, Zitkala-Sa crept up the stairs and crawled under a bed in a large room with dark green curtains.
+---
+ID: ENG_CH19_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: In which class was Bama studying when she first experienced the reality of untouchability?
+A: Third class
+B: Fifth class
+C: Eighth class
+D: Tenth class
+ANS: Third class
+EXP: When Bama was in the third class, she hadn't yet heard people speak openly of untouchability, though she had already felt, seen, and been humiliated by it.
+---
+ID: ENG_CH19_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What advice did Bama's elder brother Annan give her to overcome the indignity of caste discrimination?
+A: To study with care and learn all she could so people would come to her of their own accord and attach themselves to her
+B: To stop going to school and stay indoors
+C: To fight physically with the village landlord
+D: To leave the village immediately and never study again
+ANS: To study with care and learn all she could so people would come to her of their own accord and attach themselves to her
+EXP: Annan explained that because they were born into a marginalized community, they were stripped of dignity, and only education could earn them respect.
+---
+ID: ENG_CH19_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: In the Carlisle Indian School dining hall, students followed a rigid, mechanical routine controlled by the ringing of a ________.
+ANS: bell
+EXP: At the first bell everyone pulled out a chair, at the second bell sat down, and at the third bell began eating—humiliating Zitkala-Sa when she sat down too early.
+---
+ID: ENG_CH19_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Bama usually took half an hour to an hour to walk home from school—a distance that could actually be covered in ________ minutes—because she loved watching the street spectacles.
+ANS: ten
+EXP: Performing monkeys, snake charmers, cyclists, and bustling bazaar stalls fascinated young Bama on her walk home.
+---
+ID: ENG_CH19_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Bama saw an elder of her street carrying a small packet of vadai or green banana bhajji by its ________ without touching the packet itself.
+ANS: string
+EXP: At first Bama found the elder's careful posture hilarious, until Annan explained the painful truth of caste untouchability behind it.
+---
+ID: ENG_CH19_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Zitkala-Sa feel deeply uncomfortable on her very first day at the Carlisle Indian School?
+A: The biting cold snow, loud metallic clatter, unfamiliar English language, tight-fitting clothes, hard squeaking shoes, and strict bell-driven 'eating by formula' alienated her completely
+B: She missed her favourite television shows at home
+C: She was angry because the school had no playground
+D: She wanted to return to her job in New York
+ANS: The biting cold snow, loud metallic clatter, unfamiliar English language, tight-fitting clothes, hard squeaking shoes, and strict bell-driven 'eating by formula' alienated her completely
+EXP: Torn from her mother's gentle guidance, Zitkala-Sa felt like a wooden puppet stripped of her cultural identity.
+---
+ID: ENG_CH19_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Zitkala-Sa's friend Judewin react when she overheard the pale-faced woman talking about cutting their hair?
+A: Judewin said, 'We have to submit, because they are strong,' whereas Zitkala-Sa declared, 'No, I will not submit! I will struggle first!'
+B: Judewin ran away from the school into the forest
+C: Judewin immediately cut her own hair with scissors
+D: Judewin reported the woman to the school superintendent
+ANS: Judewin said, 'We have to submit, because they are strong,' whereas Zitkala-Sa declared, 'No, I will not submit! I will struggle first!'
+EXP: This contrast highlights Zitkala-Sa's fierce spirit of resistance against cultural assimilation.
+---
+ID: ENG_CH19_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What happened when Zitkala-Sa was finally dragged out from under the bed?
+A: She resisted by kicking and scratching wildly until she was carried downstairs, tied fast in a chair, and felt the cold blades of scissors gnaw off her thick braids
+B: She politely apologized and asked them to style her hair
+C: She escaped through an open window into the snow
+D: The teachers felt sorry for her and left her hair uncut
+ANS: She resisted by kicking and scratching wildly until she was carried downstairs, tied fast in a chair, and felt the cold blades of scissors gnaw off her thick braids
+EXP: Once her long braids were cut, she felt she had lost her spirit and moaned for her mother, feeling like one of many little animals driven by a herder.
+---
+ID: ENG_CH19_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did the village elder hold the food packet by its string while bringing it to the landlord?
+A: Because the landlord belonged to an upper caste and believed that if a member of Bama's lower caste touched the packet directly, the food would become polluted
+B: Because the packet was boiling hot and would burn his fingers
+C: Because the string was decorated with colourful ribbons
+D: Because his hands were covered in wet mud from the fields
+ANS: Because the landlord belonged to an upper caste and believed that if a member of Bama's lower caste touched the packet directly, the food would become polluted
+EXP: When Annan explained that upper-caste people believed they would be polluted if touched by members of their community, Bama's laughter instantly turned into shock and anger.
+---
+ID: ENG_CH19_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Bama react after Annan explained the real reason behind the elder's funny way of carrying the vadai packet?
+A: She stopped wanting to laugh, felt terribly sad and provoked, and wondered why upper-caste people thought so much of themselves just because they had scraped four coins together
+B: She continued laughing and made fun of the elder
+C: She decided to drop out of school immediately
+D: She thanked the landlord for giving work to the elder
+ANS: She stopped wanting to laugh, felt terribly sad and provoked, and wondered why upper-caste people thought so much of themselves just because they had scraped four coins together
+EXP: Bama realized with burning indignation that they too were human beings who should never bow down or run petty errands for oppressive landlords.
+---
+ID: ENG_CH19_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Annan's own experience at the village library demonstrate caste prejudice?
+A: An upper-caste follower of the landlord stopped Annan on his way home from the library and asked his name and which street he lived on simply to determine his caste
+B: The librarian awarded Annan a gold medal for reading the most books
+C: Annan was appointed headmaster of the village school
+D: The landlord invited Annan to dine inside his house
+ANS: An upper-caste follower of the landlord stopped Annan on his way home from the library and asked his name and which street he lived on simply to determine his caste
+EXP: Asking which street someone lived on was a direct way to identify their caste in the segregated village.
+---
+ID: ENG_CH19_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Bama act upon Annan's advice regarding education?
+A: She studied hard with all her breath and being, stood first in her class, and as a result many people became her friends
+B: She ignored his advice and focused only on street games
+C: She moved abroad to study medicine
+D: She failed her exams due to anger
+ANS: She studied hard with all her breath and being, stood first in her class, and as a result many people became her friends
+EXP: Academic excellence became Bama's instrument of empowerment and self-respect, just as Annan had promised.
+---
+ID: ENG_CH19_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Zitkala-Sa felt that her blanket had been stripped from her shoulders and her closely clinging dress was ________ (immodest) according to her tribal upbringing.
+ANS: immodest
+EXP: Forced into tight-fitting Western clothes and hard shoes, she felt exposed and stripped of cultural dignity.
+---
+ID: ENG_CH19_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: When Zitkala-Sa sat down at the first bell while everyone else remained standing, she noticed a pale-faced woman watching her keenly and felt humiliated by 'eating by ________'.
+ANS: formula
+EXP: The regimented dining routine symbolized colonial control over every natural human impulse.
+---
+ID: ENG_CH19_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Bama saw the landlord seated on a piece of sacking spread over a stone ledge, watching his people work hard at ________ the paddy.
+ANS: threshing
+EXP: The scene contrasts the hard physical labour of the marginalized workers with the arrogant leisure of the landlord.
+---
+ID: ENG_CH19_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What common thematic thread unites the childhood experiences of Zitkala-Sa and Bama despite belonging to completely different continents and cultures?
+A: Both experienced early humiliation and oppression from dominant social/colonial hierarchies—racial assimilation for Zitkala-Sa and caste untouchability for Bama—and resisted through courage and self-assertion
+B: Both grew up in wealthy royal families in Europe
+C: Both became famous Olympic athletes in their youth
+D: Both voluntarily abandoned their native cultures to adopt Western lifestyles
+ANS: Both experienced early humiliation and oppression from dominant social/colonial hierarchies—racial assimilation for Zitkala-Sa and caste untouchability for Bama—and resisted through courage and self-assertion
+EXP: Placed side by side, these two narratives expose universal patterns of discrimination against marginalized communities while celebrating resistance and dignity.
+---
+ID: ENG_CH19_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What does Zitkala-Sa's closing comparison—'now I was only one of many little animals driven by a herder'—signify?
+A: The total dehumanization and loss of cultural agency inflicted by forced assimilation policies in Native American boarding schools
+B: Her fondness for herding sheep on the plains
+C: That the boarding school was actually a zoo
+D: Her excitement about learning animal husbandry
+ANS: The total dehumanization and loss of cultural agency inflicted by forced assimilation policies in Native American boarding schools
+EXP: Once her long hair—a sacred symbol of tribal pride and bravery—was shorn, she felt reduced from a free human being to a herded creature.
+---
+ID: ENG_CH19_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why does Bama initially describe the elder carrying the vadai packet in such comic detail before revealing the tragic reality?
+A: To mirror the transition from innocent childhood humour to painful social awakening, making the reader feel the shock of caste cruelty even more sharply
+B: Because Bama never understood that untouchability was wrong
+C: Because the elder was actually a street clown performing tricks
+D: To mock the elder for being clumsy
+ANS: To mirror the transition from innocent childhood humour to painful social awakening, making the reader feel the shock of caste cruelty even more sharply
+EXP: Through a child's innocent eyes, bowing low while holding a tiny packet by a string looks absurd—exposing how unnatural and ridiculous caste taboos truly are.
+---
+ID: ENG_CH19_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How do Zitkala-Sa's and Bama's methods of resistance complement each other in 'Memories of Childhood'?
+A: Zitkala-Sa represents immediate, spirited physical and emotional defiance against forced subjugation, while Bama represents strategic, long-term empowerment through education and intellectual excellence
+B: Both relied exclusively on violent armed rebellion
+C: Both surrendered silently without questioning authority
+D: Both moved away to foreign countries to forget their roots
+ANS: Zitkala-Sa represents immediate, spirited physical and emotional defiance against forced subjugation, while Bama represents strategic, long-term empowerment through education and intellectual excellence
+EXP: Together, they demonstrate that both courageous protest and transformative education are vital tools against systemic injustice.
+---
+ID: ENG_CH19_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What does the title 'We Too are Human Beings' assert against the caste system?
+A: A fundamental demand for equal human dignity, rejecting the notion that any person's touch can pollute another human being
+B: A scientific comparison between humans and animals
+C: A request for higher wages for factory workers
+D: A celebration of traditional village festivals
+ANS: A fundamental demand for equal human dignity, rejecting the notion that any person's touch can pollute another human being
+EXP: Bama's title affirms universal human equality and dismantles the moral hypocrisy of untouchability.
+---
+ID: ENG_CH19_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Who translated Bama's Tamil autobiography 'Karukku' into English, from which 'We Too are Human Beings' is excerpted?
+A: Lakshmi Holmström
+B: A.K. Ramanujan
+C: Gayatri Chakravorty Spivak
+D: Arvind Krishna Mehrotra
+ANS: Lakshmi Holmström
+EXP: Lakshmi Holmström translated Bama's groundbreaking 1992 Tamil work 'Karukku' into English.
+---
+ID: ENG_CH19_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Zitkala-Sa's pen name literally translates to '________ Bird' in the Lakota Sioux language.
+ANS: Red
+EXP: Born Gertrude Simmons Bonnin, she adopted the Lakota name Zitkala-Sa ('Red Bird') and became a fierce advocate for Native American rights.
+---
+ID: ENG_CH19_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: When Zitkala-Sa's braids were cut, she felt she had lost her ________, as no one came to comfort her the way her mother would have.
+ANS: spirit
+EXP: 'Then I lost my spirit' captures the deep psychological trauma of cultural erasure.
+---
+ID: ENG_CH19_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In Bama's village, workers drove cattle in pairs round and round to ________ out the grain from the straw, while muzzling the animals so they wouldn't eat the grain.
+ANS: tread
+EXP: Bama observed every vivid detail of rural labour and social hierarchy on her daily walk.
+---
+ID: ENG_CH19_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Bama's elder brother Annan taught her that if they are always ahead in their lessons, people will come to them of their own ________ and attach themselves to them.
+ANS: accord
+EXP: Knowledge and self-respect proved to be the most enduring answer to social prejudice.
+---

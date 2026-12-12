@@ -1,0 +1,290 @@
+ID: ENG_CH11_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the poet of the poem 'A Thing of Beauty'?
+A: John Keats
+B: Pablo Neruda
+C: Kamala Das
+D: Robert Frost
+ANS: John Keats
+EXP: 'A Thing of Beauty' is written by the famous British Romantic poet John Keats.
+---
+ID: ENG_CH11_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: From which longer poetic romance by John Keats is 'A Thing of Beauty' an excerpt?
+A: Endymion: A Poetic Romance
+B: Hyperion
+C: Ode to a Nightingale
+D: The Eve of St. Agnes
+ANS: Endymion: A Poetic Romance
+EXP: The poem is the opening passage of John Keats's epic poem 'Endymion: A Poetic Romance' (1818), based on a Greek legend.
+---
+ID: ENG_CH11_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: According to the opening line of the poem, what is a thing of beauty?
+A: A joy for ever
+B: A fleeting illusion
+C: A source of pride
+D: A temporary comfort
+ANS: A joy for ever
+EXP: The poem famously begins with 'A thing of beauty is a joy for ever: Its loveliness increases; it will never pass into nothingness.'
+---
+ID: ENG_CH11_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What does a thing of beauty keep for us, providing peaceful rest?
+A: A bower quiet for us
+B: A golden palace
+C: A locked treasure chest
+D: A swift sailing ship
+ANS: A bower quiet for us
+EXP: A thing of beauty offers a 'bower quiet'—a shady, peaceful shelter under trees—and a sleep full of sweet dreams, health, and quiet breathing.
+---
+ID: ENG_CH11_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What are we wreathing every morrow (morning) to bind us to the Earth?
+A: A flowery band
+B: A silver chain
+C: A golden crown
+D: A silk ribbon
+ANS: A flowery band
+EXP: Despite sorrows and gloom, every morning we weave a 'flowery band' of beautiful things that keeps us connected to life on Earth.
+---
+ID: ENG_CH11_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Which flowers are specifically mentioned in the poem as blooming amidst the green world?
+A: Daffodils and musk-roses
+B: Sunflowers and lotuses
+C: Tulips and orchids
+D: Jasmines and marigolds
+ANS: Daffodils and musk-roses
+EXP: Keats lists daffodils with the green world they live in, and mid-forest brakes rich with a sprinkling of fair musk-rose blooms.
+---
+ID: ENG_CH11_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: To what does John Keats compare all lovely tales that we have heard or read?
+A: An endless fountain of immortal drink
+B: A bright rainbow after rain
+C: A roaring mountain waterfall
+D: A shooting star in the night sky
+ANS: An endless fountain of immortal drink
+EXP: The poem concludes by describing beauty and inspiring tales as 'An endless fountain of immortal drink, Pouring unto us from the heaven's brink.'
+---
+ID: ENG_CH11_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: A thing of beauty will never pass into ________; its loveliness keeps increasing with time.
+ANS: nothingness
+EXP: Unlike material possessions that fade away, true beauty leaves an everlasting impression on the human soul.
+---
+ID: ENG_CH11_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Clear ________ (small streams) make a cooling covert for themselves against the hot season.
+ANS: rills
+EXP: Clear streams flowing through thick bushes create cool, refreshing shelters during the scorching summer.
+---
+ID: ENG_CH11_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: In the poem, the 'mighty dead' refers to our noble ________ and heroic figures whose grandeur inspires us.
+ANS: ancestors
+EXP: The inspiring stories and heroic deeds of the 'mighty dead' are themselves things of beauty that uplift humanity.
+---
+ID: ENG_CH11_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What causes human suffering and gloom on Earth according to John Keats?
+A: Despondence, inhuman dearth of noble natures, gloomy days, and unhealthy and o'er-darkened ways
+B: Natural disasters like earthquakes and floods
+C: Lack of modern technology and machinery
+D: Extreme cold weather in European winters
+ANS: Despondence, inhuman dearth of noble natures, gloomy days, and unhealthy and o'er-darkened ways
+EXP: Keats acknowledges that human life is filled with despair, lack of noble people, sad days, and morally darkened paths made for our searching.
+---
+ID: ENG_CH11_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How do things of beauty help us endure the sorrows and trials of life?
+A: Some shape of beauty moves away the pall (dark covering) of sadness from our dark spirits
+B: They make us wealthy enough to buy everything we desire
+C: They erase all memories of our past completely
+D: They transport us physically to another planet
+ANS: Some shape of beauty moves away the pall (dark covering) of sadness from our dark spirits
+EXP: Just as sunlight lifts a dark cloud, encountering beauty removes the heavy shroud of gloom from our troubled minds.
+---
+ID: ENG_CH11_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What is the 'grandeur of the dooms' that we have imagined for the mighty dead?
+A: The magnificent rewards, glory, and divine honour imagined for noble heroes on the Day of Judgement
+B: The destruction of ancient kingdoms in war
+C: The fear of death experienced by cowardly rulers
+D: The ruined monuments left behind by tyrants
+ANS: The magnificent rewards, glory, and divine honour imagined for noble heroes on the Day of Judgement
+EXP: Keats suggests that the glorious legacy and heavenly reward envisioned for great souls who lived and died nobly inspire awe and beauty.
+---
+ID: ENG_CH11_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Which natural objects are listed by Keats as sources of eternal beauty and comfort?
+A: The sun, the moon, trees old and young, daffodils, clear rills, and musk-rose blooms
+B: Volcanoes, deserts, lightning, and thunder
+C: Skyscrapers, bridges, ships, and trains
+D: Diamonds, rubies, gold coins, and crowns
+ANS: The sun, the moon, trees old and young, daffodils, clear rills, and musk-rose blooms
+EXP: Keats draws heavily from simple, timeless elements of nature that offer unconditional solace to all living beings.
+---
+ID: ENG_CH11_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What blessing do old and young trees provide in the poem?
+A: They sprout a shady boon for simple sheep
+B: They produce sweet fruits for kings
+C: They provide timber for building ships
+D: They block the sunlight from reaching flowers
+ANS: They sprout a shady boon for simple sheep
+EXP: 'Trees old, and young, sprouting a shady boon / For simple sheep' shows nature's nurturing generosity toward innocent creatures.
+---
+ID: ENG_CH11_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What does the phrase 'inhuman dearth of noble natures' mean?
+A: The cruel scarcity of good, kind, and virtuous human beings in the world
+B: The abundance of generous leaders in society
+C: The lack of wild animals in forests
+D: The shortage of food during a famine
+ANS: The cruel scarcity of good, kind, and virtuous human beings in the world
+EXP: 'Dearth' means scarcity; humanity suffers deeply from a painful lack of noble, compassionate people.
+---
+ID: ENG_CH11_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What kind of sleep does a quiet bower of beauty bring to human beings?
+A: A sleep full of sweet dreams, health, and quiet breathing
+B: A restless sleep filled with nightmares
+C: A deep coma from which nobody wakes
+D: A brief nap disturbed by loud noises
+ANS: A sleep full of sweet dreams, health, and quiet breathing
+EXP: Beauty heals both body and mind, fostering restful sleep, peaceful breathing, and emotional well-being.
+---
+ID: ENG_CH11_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: In the mid-forest ________ (thick mass of ferns/bushes), fair musk-rose blooms sprinkle fragrance and beauty.
+ANS: brake
+EXP: A 'brake' is a thick undergrowth of ferns or bushes in the middle of a forest where wild musk-roses bloom.
+---
+ID: ENG_CH11_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The poetic device used in 'noble natures', 'cooling covert', and 'band to bind' is ________.
+ANS: Alliteration
+EXP: The repetition of initial consonant sounds ('n', 'c', and 'b') lends musical harmony to Keats's heroic couplets.
+---
+ID: ENG_CH11_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: By 'simple sheep', John Keats alludes both to actual sheep grazing under trees and symbolically to ________ protected by divine grace.
+ANS: mankind (humanity)
+EXP: In Christian and pastoral imagery, 'simple sheep' also symbolizes innocent human beings seeking shelter from harsh realities.
+---
+ID: ENG_CH11_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the rhyme scheme and metrical form of 'A Thing of Beauty'?
+A: Rhyming couplets (AABBCC...) written in iambic pentameter
+B: Alternate rhyme (ABAB CDCD) in free verse
+C: Shakespearean sonnet form (ABAB CDCD EFEF GG)
+D: Blank verse with no rhyme at all
+ANS: Rhyming couplets (AABBCC...) written in iambic pentameter
+EXP: The poem is composed in heroic couplets (AABBCC...) with smooth enjambment, giving the verse a flowing, musical continuity.
+---
+ID: ENG_CH11_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which poetic device is used in 'unhealthy and o'er-darkened ways'?
+A: Transferred Epithet
+B: Simile
+C: Oxymoron
+D: Onomatopoeia
+ANS: Transferred Epithet
+EXP: The adjectives 'unhealthy' and 'o'er-darkened' are transferred from human beings and their morally corrupt actions onto the 'ways' (paths) they follow.
+---
+ID: ENG_CH11_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the central Romantic philosophy reflected in John Keats's 'A Thing of Beauty'?
+A: Beauty—both in nature and in noble human art and deeds—is eternal, spiritual, and capable of redeeming human life from despair
+B: Only scientific reasoning can solve human unhappiness
+C: Nature is hostile and indifferent to human emotions
+D: Youth and beauty perish quickly and leave nothing behind
+ANS: Beauty—both in nature and in noble human art and deeds—is eternal, spiritual, and capable of redeeming human life from despair
+EXP: Keats elevates beauty to an immortal nectar pouring from heaven's brink, sustaining the human spirit across generations.
+---
+ID: ENG_CH11_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which poetic device is used in the closing lines: 'An endless fountain of immortal drink, / Pouring unto us from the heaven's brink'?
+A: Metaphor and Hyperbole (Imagery)
+B: Personification
+C: Irony
+D: Pun
+ANS: Metaphor and Hyperbole (Imagery)
+EXP: Beauty is implicitly compared to a divine, inexhaustible fountain of nectar ('immortal drink') flowing directly from heaven.
+---
+ID: ENG_CH11_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What does the word 'pall' signify in the line 'Some shape of beauty moves away the pall / From our dark spirits'?
+A: A dark cloth spread over a coffin, symbolizing the heavy shroud of gloom and despair covering human souls
+B: A bright silk curtain in a royal palace
+C: A crown worn by victorious kings
+D: A bridge built across a wide river
+ANS: A dark cloth spread over a coffin, symbolizing the heavy shroud of gloom and despair covering human souls
+EXP: Literally a funeral cloth, 'pall' is used metaphorically for the suffocating sadness that beauty lifts away.
+---
+ID: ENG_CH11_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: In the Greek legend upon which 'Endymion' is based, who was Endymion?
+A: A young shepherd and poet who lived on Mount Latmos and loved the Moon Goddess Cynthia (Selene)
+B: A mighty Trojan warrior who defeated Achilles
+C: The king of Athens who built the Parthenon
+D: A sailor who discovered the island of Crete
+ANS: A young shepherd and poet who lived on Mount Latmos and loved the Moon Goddess Cynthia (Selene)
+EXP: Endymion had a vision of Cynthia, the moon goddess, and resolved to seek her out through forest and sea—representing the soul's quest for ideal beauty.
+---
+ID: ENG_CH11_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In the line 'Of noble natures, of the gloomy days, / Of all the unhealthy and o'er-darkened ways', the repetition of 'Of' at the beginning of successive phrases is ________.
+ANS: Anaphora
+EXP: Anaphora emphasizes the cumulative weight of human sorrows before beauty lifts the pall.
+---
+ID: ENG_CH11_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The expression 'wreathing a flowery band to bind us to the earth' is a ________ for the daily memories and joys of beauty that keep us attached to life.
+ANS: Metaphor
+EXP: Beauty is metaphorically depicted as a garland of flowers linking humanity to earthly existence.
+---
+ID: ENG_CH11_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In 'A Thing of Beauty', 'grandeur of the dooms' combines two contrasting ideas ('grandeur' and 'dooms'), making it an example of ________.
+ANS: Oxymoron
+EXP: Pairing 'grandeur' (magnificence) with 'dooms' (death/judgement) highlights the noble glory achieved by heroes even in death.
+---
+ID: ENG_CH11_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: John Keats was originally trained to be a ________ before abandoning medicine to devote himself entirely to poetry.
+ANS: surgeon
+EXP: As mentioned in the textbook introduction, John Keats was trained as a surgeon before deciding to dedicate his life to poetry.
+---

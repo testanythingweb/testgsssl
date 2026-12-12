@@ -1,0 +1,290 @@
+ID: ENG_CH3_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of the autobiographical essay 'Deep Water'?
+A: William Douglas
+B: Anees Jung
+C: Alphonse Daudet
+D: Louis Fischer
+ANS: William Douglas
+EXP: 'Deep Water' is written by William O. Douglas, an American jurist and Associate Justice of the U.S. Supreme Court, taken from his book 'Of Men and Mountains'.
+---
+ID: ENG_CH3_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Where did William Douglas decide to learn swimming when he was ten or eleven years old?
+A: At the Y.M.C.A. pool in Yakima
+B: In the Yakima River
+C: In Lake Wentworth
+D: In the Columbia River
+ANS: At the Y.M.C.A. pool in Yakima
+EXP: Douglas chose the Y.M.C.A. pool in Yakima because it was safe—only two or three feet deep at the shallow end and nine feet deep at the other with a gradual drop.
+---
+ID: ENG_CH3_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Why did Douglas's mother continually warn him against swimming in the Yakima River?
+A: Because the Yakima River was treacherous and many people had drowned in it
+B: Because the river water was frozen throughout the year
+C: Because there were crocodiles in the river
+D: Because the river was too far from their house
+ANS: Because the Yakima River was treacherous and many people had drowned in it
+EXP: Douglas's mother kept fresh in his mind the details of every drowning in the treacherous Yakima River.
+---
+ID: ENG_CH3_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: At what age did Douglas first experience an aversion to water at the beach in California?
+A: Three or four years old
+B: Ten or eleven years old
+C: Eighteen years old
+D: Fifteen years old
+ANS: Three or four years old
+EXP: When Douglas was three or four years old, his father took him to the beach in California where a powerful wave knocked him down and swept over him.
+---
+ID: ENG_CH3_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who tossed young Douglas into the deep end of the Y.M.C.A. swimming pool?
+A: A big bruiser of a boy, probably eighteen years old
+B: His swimming instructor
+C: His elder brother
+D: The pool lifeguard
+ANS: A big bruiser of a boy, probably eighteen years old
+EXP: While Douglas was sitting alone on the side of the pool waiting for others, a muscular eighteen-year-old boy yelled 'Hi, Skinny! How'd you like to be ducked?' and tossed him into the deep end.
+---
+ID: ENG_CH3_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How many times did Douglas go down to the bottom of the Y.M.C.A. pool before losing consciousness?
+A: Three times
+B: Two times
+C: Four times
+D: Once
+ANS: Three times
+EXP: Douglas sank to the bottom of the nine-foot pool three times, making desperate attempts to spring upward each time until exhaustion overcame him on the third attempt.
+---
+ID: ENG_CH3_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Whom did Douglas hire to overcome his fear and finally learn how to swim?
+A: A professional swimming instructor
+B: A local fisherman from Yakima
+C: The eighteen-year-old boy
+D: His school physical education teacher
+ANS: A professional swimming instructor
+EXP: In October, Douglas decided to get an instructor and learn to swim; he practiced five days a week, an hour each day.
+---
+ID: ENG_CH3_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: To the young boy Douglas, the nine feet of water at the deep end of the pool felt more like ________ feet.
+ANS: ninety
+EXP: As he sank slowly, 'Those nine feet were more like ninety, and before I touched bottom my lungs were ready to burst.'
+---
+ID: ENG_CH3_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Douglas hated to walk naked into the pool and show his ________ legs, though he subdued his pride and did it.
+ANS: skinny
+EXP: Douglas was self-conscious about his thin legs at the age of ten or eleven, yet his desire to learn swimming overcame his shyness.
+---
+ID: ENG_CH3_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: According to President Roosevelt's famous words quoted by Douglas, 'All we have to fear is ________ itself.'
+ANS: fear
+EXP: Having experienced both the sensation of dying and the terror that fear of it can produce, Douglas understood the deeper truth of Roosevelt's words.
+---
+ID: ENG_CH3_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What strategy did Douglas plan while going down to the bottom of the pool for the first time?
+A: To make a big jump when his feet hit the bottom, come to the surface like a cork, lie flat on it, and paddle to the edge
+B: To hold his breath underwater until someone came to rescue him
+C: To swim directly toward the shallow end underwater
+D: To shout loudly for help while still underwater
+ANS: To make a big jump when his feet hit the bottom, come to the surface like a cork, lie flat on it, and paddle to the edge
+EXP: Although frightened, Douglas was not yet frightened out of his wits and planned a logical escape strategy on the way down.
+---
+ID: ENG_CH3_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Douglas's planned jump from the bottom of the pool fail to bring him safely to the surface?
+A: He came up slowly instead of popping up like a cork, saw nothing but water, and swallowed water when he tried to yell
+B: His feet got stuck in the tiled floor of the pool
+C: He forgot how to move his hands
+D: The eighteen-year-old boy pushed him back down
+ANS: He came up slowly instead of popping up like a cork, saw nothing but water, and swallowed water when he tried to yell
+EXP: Instead of springing up rapidly, he rose slowly through yellowish water, panicked when his eyes and nose barely cleared the surface, and sank again.
+---
+ID: ENG_CH3_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did the haunting fear of water ruin Douglas's enjoyment of outdoor life in later years?
+A: It deprived him of the joy of canoeing, boating, swimming, and fishing in cascades and lakes
+B: It prevented him from travelling by aeroplane
+C: It made him afraid of drinking water
+D: It forced him to leave his legal career
+ANS: It deprived him of the joy of canoeing, boating, swimming, and fishing in cascades and lakes
+EXP: Whenever he waded into rivers like the Tieton or Bumping River or bathed in Warm Lake, the icy terror seized his heart and paralyzed his legs.
+---
+ID: ENG_CH3_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did the instructor train Douglas step by step to overcome his panic?
+A: He used a belt attached to a rope through an overhead pulley, then taught him to exhale underwater and inhale above, and finally to kick his legs
+B: He threw Douglas into a deep river immediately
+C: He made Douglas read books on swimming for six months
+D: He tied wooden planks to Douglas's arms
+ANS: He used a belt attached to a rope through an overhead pulley, then taught him to exhale underwater and inhale above, and finally to kick his legs
+EXP: Piece by piece—over several months from October to April—the instructor built a swimmer out of Douglas and integrated all the steps into a whole.
+---
+ID: ENG_CH3_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What happened when Douglas went down the third time in the Y.M.C.A. pool?
+A: All effort ceased, his legs felt limp, blackness swept over his brain, panic wiped out, and he crossed to oblivion peacefully
+B: He suddenly found the strength to swim across the pool
+C: He grabbed the edge of the pool by himself
+D: He shouted loudly and alerted the entire building
+ANS: All effort ceased, his legs felt limp, blackness swept over his brain, panic wiped out, and he crossed to oblivion peacefully
+EXP: On the third descent, terror gave way to quietness and drowsiness—'There was no more panic. It was quiet and peaceful... It was nice, to be carried gently, to float along in space.'
+---
+ID: ENG_CH3_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why was Douglas still not completely satisfied even after the instructor declared his training finished in April?
+A: Because he wondered whether he would still be terror-stricken when he was alone in the pool without the instructor
+B: Because he wanted to win an Olympic gold medal
+C: Because he could not swim the backstroke
+D: Because the instructor demanded more money
+ANS: Because he wondered whether he would still be terror-stricken when he was alone in the pool without the instructor
+EXP: Tiny vestiges of the old terror returned when he swam alone in the pool, prompting him to test himself in larger natural lakes.
+---
+ID: ENG_CH3_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Where did Douglas go to test his swimming skills and ensure that all traces of fear had vanished?
+A: Lake Wentworth in New Hampshire and Warm Lake
+B: The Pacific Ocean in California
+C: The Y.M.C.A. pool in New York
+D: The Mississippi River
+ANS: Lake Wentworth in New Hampshire and Warm Lake
+EXP: Douglas swam two miles across Lake Wentworth (from Triggs Island to Stamp Act Island) and later swam across Warm Lake and back, shouting with joy when Gilbert Peak returned the echo.
+---
+ID: ENG_CH3_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: When Douglas regained consciousness after the Y.M.C.A. incident, he found himself lying on his stomach beside the pool, ________.
+ANS: vomiting
+EXP: Someone had rescued him just in time; the boy who threw him in claimed he was 'only fooling', while another person said the kid nearly died.
+---
+ID: ENG_CH3_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: During the training, Douglas repeated the breathing exercise—putting his face under water and exhaling, then raising his nose and inhaling—________ of times.
+ANS: hundreds
+EXP: Through repetitive drills over three months, the instructor gradually relaxed the tension on the rope until Douglas stopped panicking underwater.
+---
+ID: ENG_CH3_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: When a miniature version of the old terror returned in the middle of Lake Wentworth, Douglas laughed and said, 'Well, Mr ________, what do you think you can do to me?'
+ANS: Terror
+EXP: By confronting and mocking his fear directly, Douglas watched the terror flee and swam on triumphantly.
+---
+ID: ENG_CH3_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What deeper philosophical realization did Douglas gain from his near-death experience and eventual triumph over fear?
+A: In death there is peace, and there is terror only in the fear of death; conquering fear allows one to truly appreciate the intensity of living
+B: Swimming is the most dangerous sport and should be avoided by children
+C: Physical strength is always superior to mental determination
+D: Help from strangers can never be trusted in emergencies
+ANS: In death there is peace, and there is terror only in the fear of death; conquering fear allows one to truly appreciate the intensity of living
+EXP: Douglas emphasizes that only those who have known stark terror and conquered it can truly appreciate how wonderful it feels to be free from fear and walk the trails and climb the peaks.
+---
+ID: ENG_CH3_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How does William Douglas describe the sensation of stark terror gripping him underwater?
+A: As an enveloping paralysis that froze his limbs, silenced his throat, and allowed only his beating heart and pounding head to show he was alive
+B: As a mild feeling of excitement and curiosity
+C: As a sudden burst of superhuman energy that helped him fly out of the pool
+D: As anger directed solely at his swimming coach
+ANS: As an enveloping paralysis that froze his limbs, silenced his throat, and allowed only his beating heart and pounding head to show he was alive
+EXP: Douglas's vivid psychological description—'I was shrieking under water. I was paralyzed under water — stiff, rigid with fear'—captures the exact anatomy of panic.
+---
+ID: ENG_CH3_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did Douglas continue swimming until July even after his instructor had finished building him into a swimmer in April?
+A: Because he wanted to test whether the old terror would return when he was completely alone without the instructor's safety rope
+B: Because he was preparing for a cross-channel championship
+C: Because his mother insisted he practice for four more months
+D: Because he wanted to confront the eighteen-year-old boy at the pool
+ANS: Because he wanted to test whether the old terror would return when he was completely alone without the instructor's safety rope
+EXP: Douglas knew that true mastery meant self-reliance; therefore, he systematically tested himself alone in the pool, in Lake Wentworth, and in Warm Lake.
+---
+ID: ENG_CH3_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which swimming strokes did Douglas use while swimming two miles across Lake Wentworth?
+A: The crawl, breast stroke, side stroke, and back stroke
+B: Only the butterfly stroke
+C: Only dog-paddling
+D: Floating on a wooden raft
+ANS: The crawl, breast stroke, side stroke, and back stroke
+EXP: Demonstrating complete mastery of water, Douglas alternated between the crawl, breast stroke, side stroke, and back stroke across the two-mile stretch.
+---
+ID: ENG_CH3_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What happened to Douglas physically and emotionally for days after he was rescued from the Y.M.C.A. pool?
+A: He was weak and trembling, shook and cried on his bed, couldn't eat that night, and the slightest exertion upset him for days
+B: He returned to the pool the very next morning without any fear
+C: He became furious and attacked the older boy
+D: He forgot the entire incident within an hour
+ANS: He was weak and trembling, shook and cried on his bed, couldn't eat that night, and the slightest exertion upset him for days
+EXP: The trauma left a deep psychological scar—a haunting fear in his heart that kept him away from water for years.
+---
+ID: ENG_CH3_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: From which book by William O. Douglas is the chapter 'Deep Water' an excerpt?
+A: Of Men and Mountains
+B: The Court Years
+C: Go East, Young Man
+D: Almanac of Liberty
+ANS: Of Men and Mountains
+EXP: As noted in the textbook introduction, 'Deep Water' is taken from William O. Douglas's autobiographical work 'Of Men and Mountains'.
+---
+ID: ENG_CH3_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: After the instructor taught Douglas to kick his legs for weeks, Douglas finally felt he could command his legs and the instructor said, 'Now you can ________.'
+ANS: swim
+EXP: Once Douglas mastered relaxing his legs and kicking smoothly, the instructor integrated all the separate skills into complete swimming.
+---
+ID: ENG_CH3_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: When Douglas camped in the high meadow by the side of Warm Lake, he swam across to the other shore and back just as ________ Corpron used to do.
+ANS: Doug
+EXP: Swimming across Warm Lake and back like Doug Corpron confirmed beyond doubt that he had conquered his fear of water.
+---
+ID: ENG_CH3_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: At the Y.M.C.A. pool, Douglas initially went there with a pair of ________ (inflatable swimming aids) to learn swimming.
+ANS: water wings
+EXP: Douglas walked to the pool carrying his water wings, feeling shy about his skinny legs before deciding to paddle with them.
+---
+ID: ENG_CH3_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: When Douglas shouted with joy upon conquering his fear in Warm Lake, ________ Peak returned the echo.
+ANS: Gilbert
+EXP: Gilbert Peak echoing his triumphant shout symbolizes his complete victory over fear and his renewed bond with nature.
+---

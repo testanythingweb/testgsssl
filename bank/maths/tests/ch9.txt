@@ -1,0 +1,290 @@
+ID: MATH_CH9_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: अवकल समीकरण d²y/dx² + 3(dy/dx)² = x² log(d²y/dx²) की कोटि (Order) तथा घात (Degree) क्रमशः क्या हैं?
+A: कोटि 2, घात अपरिभाषित
+B: कोटि 2, घात 1
+C: कोटि 2, घात 2
+D: कोटि 1, घात 2
+ANS: कोटि 2, घात अपरिभाषित
+EXP: उच्चतम कोटि का अवकलज d²y/dx² है, अतः कोटि = 2। चूँकि अवकल समीकरण अवकलजों में एक बहुपद समीकरण नहीं है (log(d²y/dx²) पद के कारण), इसलिए इसकी घात परिभाषित नहीं है।
+---
+ID: MATH_CH9_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: अवकल समीकरण 2x² (d²y/dx²) - 3(dy/dx) + y = 0 की कोटि (Order) क्या है?
+A: 2
+B: 1
+C: 0
+D: 3
+ANS: 2
+EXP: इस अवकल समीकरण में उपस्थित उच्चतम अवकलज d²y/dx² है, अतः इसकी कोटि 2 है।
+---
+ID: MATH_CH9_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: अवकल समीकरण (d³y/dx³)² + (d²y/dx²)³ + (dy/dx)⁴ + y⁵ = 0 की घात (Degree) कितनी है?
+A: 2
+B: 3
+C: 4
+D: 5
+ANS: 2
+EXP: उच्चतम कोटि के अवकलज d³y/dx³ की उच्चतम घात 2 है, अतः अवकल समीकरण की घात 2 होगी।
+---
+ID: MATH_CH9_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: चार कोटि वाले किसी अवकल समीकरण के व्यापक हल (General Solution) में उपस्थित स्वेच्छ अचरों (Arbitrary Constants) की संख्या कितनी होती है?
+A: 4
+B: 3
+C: 2
+D: 0
+ANS: 4
+EXP: किसी n कोटि के अवकल समीकरण के व्यापक हल में स्वेच्छ अचरों की संख्या सदैव उसकी कोटि n के बराबर होती है।
+---
+ID: MATH_CH9_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: तीन कोटि वाले किसी अवकल समीकरण के विशिष्ट हल (Particular Solution) में उपस्थित स्वेच्छ अचरों की संख्या कितनी होती है?
+A: 0
+B: 3
+C: 2
+D: 1
+ANS: 0
+EXP: विशिष्ट हल में स्वेच्छ अचरों को प्रारंभिक शर्तों से विशिष्ट मान दे दिए जाते हैं, अतः इसमें स्वेच्छ अचरों की संख्या सदैव शून्य (0) होती है।
+---
+ID: MATH_CH9_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: अवकल समीकरण dy/dx = e^(x + y) का व्यापक हल निम्नलिखित में से कौन-सा है?
+A: eˣ + e⁻ʸ = C
+B: eˣ + eʸ = C
+C: e⁻ˣ + eʸ = C
+D: e⁻ˣ + e⁻ʸ = C
+ANS: eˣ + e⁻ʸ = C
+EXP: चर पृथक्करण से e⁻ʸ dy = eˣ dx ⇒ समाकलन करने पर -e⁻ʸ = eˣ + C1 ⇒ eˣ + e⁻ʸ = C।
+---
+ID: MATH_CH9_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: प्रथम कोटि के रैखिक अवकल समीकरण dy/dx + Py = Q (जहाँ P तथा Q केवल x के फलन हैं) का समाकलन गुणक (Integrating Factor, I.F.) क्या होता है?
+A: e^(∫ P dx)
+B: e^(∫ Q dx)
+C: ∫ P dx
+D: e^(-∫ P dx)
+ANS: e^(∫ P dx)
+EXP: मानक सूत्र के अनुसार रैखिक अवकल समीकरण dy/dx + Py = Q का समाकलन गुणक I.F. = e^(∫ P dx) होता है।
+---
+ID: MATH_CH9_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: किसी अवकल समीकरण में सम्मिलित उच्चतम अवकलज की कोटि को उस अवकल समीकरण की ________ कहते हैं।
+ANS: कोटि (Order)
+EXP: अवकल समीकरण की कोटि सदैव एक धनात्मक पूर्णांक होती है जो उच्चतम अवकलन क्रम को दर्शाती है।
+---
+ID: MATH_CH9_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: अवकल समीकरण dy/dx = y / x का व्यापक हल y = ________ है (जहाँ C एक स्वेच्छ अचर है)।
+ANS: Cx
+EXP: dy/y = dx/x का समाकलन करने पर log|y| = log|x| + log|C| ⇒ y = Cx प्राप्त होता है।
+---
+ID: MATH_CH9_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: अवकल समीकरण dy/dx + y = 1 (जहाँ y ≠ 1) का हल y = ________ है।
+ANS: 1 + Ce⁻ˣ
+EXP: dy / (1 - y) = dx ⇒ -log|1 - y| = x + C1 ⇒ 1 - y = Ae⁻ˣ ⇒ y = 1 + Ce⁻ˣ।
+---
+ID: MATH_CH9_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: अवकल समीकरण x (dy/dx) - y = 2x² का समाकलन गुणक (Integrating Factor) क्या होगा?
+A: 1 / x
+B: x
+C: e⁻ˣ
+D: eˣ
+ANS: 1 / x
+EXP: समीकरण को मानक रूप में लिखने पर dy/dx - (1/x)y = 2x। यहाँ P = -1/x, अतः I.F. = e^(∫ (-1/x) dx) = e^(-log x) = 1/x।
+---
+ID: MATH_CH9_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: अवकल समीकरण (1 - y²) dx/dy + yx = ay (-1 < y < 1) का समाकलन गुणक (I.F.) क्या है?
+A: 1 / √(1 - y²)
+B: 1 / (1 - y²)
+C: √(1 - y²)
+D: 1 / (y² - 1)
+ANS: 1 / √(1 - y²)
+EXP: dx/dy + [y / (1 - y²)] x = ay / (1 - y²)। यहाँ P = y / (1 - y²), अतः ∫ P dy = -(1/2) log(1 - y²) = log(1 / √(1 - y²)) ⇒ I.F. = 1 / √(1 - y²)।
+---
+ID: MATH_CH9_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: निम्नलिखित में से कौन-सा अवकल समीकरण समघातीय (Homogeneous) है?
+A: (x² + y²) dx - 2xy dy = 0
+B: (x² + y) dx + (y² + x) dy = 0
+C: (x + 1) dy/dx = 2y
+D: dy/dx + y = sin x
+ANS: (x² + y²) dx - 2xy dy = 0
+EXP: dy/dx = (x² + y²) / (2xy) में अंश और हर दोनों के प्रत्येक पद की घात 2 है, अतः F(λx, λy) = λ⁰ F(x, y) होने से यह समघातीय अवकल समीकरण है।
+---
+ID: MATH_CH9_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: अवकल समीकरण dy/dx = (1 + y²) / (1 + x²) का व्यापक हल क्या होगा?
+A: tan⁻¹y - tan⁻¹x = C
+B: tan⁻¹y + tan⁻¹x = C
+C: log(1 + y²) = log(1 + x²) + C
+D: y - x = C(1 + xy)
+ANS: tan⁻¹y - tan⁻¹x = C
+EXP: चर पृथक्करण से dy / (1 + y²) = dx / (1 + x²) ⇒ दोनों पक्षों का समाकलन करने पर tan⁻¹y = tan⁻¹x + C ⇒ tan⁻¹y - tan⁻¹x = C।
+---
+ID: MATH_CH9_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: अवकल समीकरण (dy/dx)² + dy/dx - sin²y = 0 की कोटि तथा घात का योगफल कितना होगा?
+A: 3
+B: 2
+C: 1
+D: 4
+ANS: 3
+EXP: यहाँ उच्चतम कोटि का अवकलज dy/dx है जिसकी कोटि 1 है तथा इसकी उच्चतम घात 2 है। अतः कोटि + घात = 1 + 2 = 3।
+---
+ID: MATH_CH9_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: अवकल समीकरण dy/dx + y tan x = sec x का समाकलन गुणक (I.F.) क्या है?
+A: sec x
+B: cos x
+C: tan x
+D: sin x
+ANS: sec x
+EXP: यहाँ P = tan x है। अतः I.F. = e^(∫ tan x dx) = e^(log|sec x|) = sec x।
+---
+ID: MATH_CH9_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: वक्रों के कुल y = aeˣ + be⁻ˣ को निरूपित करने वाला अवकल समीकरण क्या होगा (जहाँ a, b स्वेच्छ अचर हैं)?
+A: d²y/dx² - y = 0
+B: d²y/dx² + y = 0
+C: dy/dx - y = 0
+D: d²y/dx² + dy/dx = 0
+ANS: d²y/dx² - y = 0
+EXP: dy/dx = aeˣ - be⁻ˣ तथा पुनः अवकलन करने पर d²y/dx² = aeˣ + be⁻ˣ = y ⇒ d²y/dx² - y = 0।
+---
+ID: MATH_CH9_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: समघातीय अवकल समीकरण dy/dx = f(y/x) को हल करने के लिए y = ________ प्रतिस्थापित किया जाता है।
+ANS: vx
+EXP: y = vx रखने पर dy/dx = v + x(dv/dx) प्राप्त होता है जिससे चर पृथक्करण संभव हो जाता है।
+---
+ID: MATH_CH9_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: अवकल समीकरण [1 + (dy/dx)²]^(3/2) = k (d²y/dx²) की घात ________ होती है।
+ANS: 2
+EXP: भिन्नात्मक घात 3/2 हटाने के लिए दोनों पक्षों का वर्ग करने पर [1 + (dy/dx)²]³ = k² (d²y/dx²)² प्राप्त होता है, जिससे d²y/dx² की घात 2 मिलती है।
+---
+ID: MATH_CH9_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: अवकल समीकरण dy/dx = -4xy² का विशिष्ट हल, यदि y = 1 जब x = 0 हो, y = ________ है।
+ANS: 1 / (2x² + 1)
+EXP: -dy/y² = 4x dx ⇒ 1/y = 2x² + C। x = 0, y = 1 रखने पर C = 1 ⇒ 1/y = 2x² + 1 ⇒ y = 1 / (2x² + 1)।
+---
+ID: MATH_CH9_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: अवकल समीकरण x dy - y dx = √(x² + y²) dx का व्यापक हल क्या होगा?
+A: y + √(x² + y²) = Cx²
+B: y - √(x² + y²) = Cx²
+C: x + √(x² + y²) = Cy²
+D: √(x² + y²) = Cx
+ANS: y + √(x² + y²) = Cx²
+EXP: dy/dx = [y + √(x² + y²)] / x में y = vx रखने पर v + x(dv/dx) = v + √(1 + v²) ⇒ dv / √(1 + v²) = dx / x ⇒ log|v + √(1 + v²)| = log|x| + log|C| ⇒ y + √(x² + y²) = Cx²।
+---
+ID: MATH_CH9_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: अवकल समीकरण (x + 3y²) dy/dx = y (y > 0) का व्यापक हल क्या होगा?
+A: x = 3y² + Cy
+B: y = 3x² + Cx
+C: x = y² + Cy
+D: x + 3y² = Cy
+ANS: x = 3y² + Cy
+EXP: dx/dy - (1/y)x = 3y। यहाँ P = -1/y, I.F. = 1/y। हल: x(1/y) = ∫ 3y(1/y) dy + C = 3y + C ⇒ x = 3y² + Cy।
+---
+ID: MATH_CH9_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: अवकल समीकरण cos²x (dy/dx) + y = tan x (0 ≤ x < π/2) का व्यापक हल क्या है?
+A: y = tan x - 1 + Ce^(-tan x)
+B: y = tan x + 1 + Ce^(-tan x)
+C: y = sec x - 1 + Ce^(tan x)
+D: y = tan x - 1 + Ce^(tan x)
+ANS: y = tan x - 1 + Ce^(-tan x)
+EXP: dy/dx + (sec²x)y = tan x sec²x। I.F. = e^(tan x)। हल: y e^(tan x) = ∫ tan x sec²x e^(tan x) dx = e^(tan x)(tan x - 1) + C ⇒ y = tan x - 1 + Ce^(-tan x)।
+---
+ID: MATH_CH9_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: मूल बिंदु से गुजरने वाले तथा x-अक्ष पर केंद्र वाले सभी वृत्तों के कुल का अवकल समीकरण क्या होगा?
+A: y² - x² = 2xy (dy/dx)
+B: x² - y² = 2xy (dy/dx)
+C: x² + y² = 2xy (dy/dx)
+D: y² - x² + 2xy (dy/dx) = 0
+ANS: y² - x² = 2xy (dy/dx)
+EXP: वृत्त का समीकरण: (x - a)² + y² = a² ⇒ x² + y² = 2ax ⇒ a = (x² + y²)/(2x)। अवकलन करने पर 2x + 2y(dy/dx) = 2a = (x² + y²)/x ⇒ 2x² + 2xy(dy/dx) = x² + y² ⇒ y² - x² = 2xy(dy/dx)।
+---
+ID: MATH_CH9_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: अवकल समीकरण (tan⁻¹y - x) dy = (1 + y²) dx का व्यापक हल क्या है?
+A: x = tan⁻¹y - 1 + Ce^(-tan⁻¹y)
+B: x = tan⁻¹y + 1 + Ce^(-tan⁻¹y)
+C: y = tan⁻¹x - 1 + Ce^(-tan⁻¹x)
+D: x = tan⁻¹y - 1 + Ce^(tan⁻¹y)
+ANS: x = tan⁻¹y - 1 + Ce^(-tan⁻¹y)
+EXP: dx/dy + x / (1 + y²) = tan⁻¹y / (1 + y²) में I.F. = e^(tan⁻¹y) है। समाकलन करने पर x e^(tan⁻¹y) = e^(tan⁻¹y)(tan⁻¹y - 1) + C ⇒ x = tan⁻¹y - 1 + Ce^(-tan⁻¹y)।
+---
+ID: MATH_CH9_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: किसी बैंक में मूलधन की वृद्धि 5% वार्षिक की दर से होती है। कितने वर्षों में 1000 रुपये की राशि दुगुनी हो जाएगी?
+A: 20 log_e 2 वर्ष
+B: 10 log_e 2 वर्ष
+C: 5 log_e 2 वर्ष
+D: 20 वर्ष
+ANS: 20 log_e 2 वर्ष
+EXP: dP/dt = (5/100)P = P/20 ⇒ P = P₀ e^(t/20)। P = 2P₀ रखने पर 2 = e^(t/20) ⇒ t/20 = log_e 2 ⇒ t = 20 log_e 2 वर्ष।
+---
+ID: MATH_CH9_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: अवकल समीकरण (x log x) dy/dx + y = (2 / x) log x का समाकलन गुणक ________ होता है।
+ANS: log x
+EXP: dy/dx + [1 / (x log x)] y = 2 / x² में P = 1 / (x log x), अतः I.F. = e^(∫ dx / (x log x)) = e^(log(log x)) = log x।
+---
+ID: MATH_CH9_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: अवकल समीकरण dy/dx = (1 + x²)(1 + y²) का व्यापक हल tan⁻¹y = ________ + C होता है।
+ANS: x + x³/3
+EXP: dy / (1 + y²) = (1 + x²) dx का समाकलन करने पर tan⁻¹y = x + x³/3 + C प्राप्त होता है।
+---
+ID: MATH_CH9_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: बिंदु (0, 1) से गुजरने वाले उस वक्र का समीकरण जिसका किसी भी बिंदु (x, y) पर स्पर्श रेखा की प्रवणता x + y के बराबर है, y = ________ है।
+ANS: 2eˣ - x - 1
+EXP: dy/dx - y = x ⇒ I.F. = e⁻ˣ ⇒ y e⁻ˣ = -(x + 1)e⁻ˣ + C ⇒ y = Ceˣ - x - 1। (0, 1) रखने पर 1 = C - 1 ⇒ C = 2 ⇒ y = 2eˣ - x - 1।
+---
+ID: MATH_CH9_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: अवकल समीकरण y dx - (x + 2y²) dy = 0 का व्यापक हल x = ________ है।
+ANS: 2y² + Cy
+EXP: dx/dy - (1/y)x = 2y में I.F. = 1/y है। हल: x(1/y) = ∫ 2 dy + C = 2y + C ⇒ x = 2y² + Cy।
+---

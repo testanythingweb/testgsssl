@@ -1,0 +1,290 @@
+ID: ENG_CH1_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of the lesson 'The Last Lesson'?
+A: Alphonse Daudet
+B: Anees Jung
+C: William Douglas
+D: Selma Lagerlof
+ANS: Alphonse Daudet
+EXP: 'The Last Lesson' is written by the French novelist and short-story writer Alphonse Daudet, set during the Franco-Prussian War (1870–1871).
+---
+ID: ENG_CH1_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the narrator of the story 'The Last Lesson'?
+A: Franz
+B: M. Hamel
+C: Old Hauser
+D: Wachter
+ANS: Franz
+EXP: Franz, a young schoolboy in Alsace, narrates the story of his last French lesson.
+---
+ID: ENG_CH1_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Which two French districts passed into Prussian hands according to the order from Berlin?
+A: Alsace and Lorraine
+B: Paris and Lyon
+C: Normandy and Brittany
+D: Marseille and Bordeaux
+ANS: Alsace and Lorraine
+EXP: France was defeated by Prussia led by Bismarck, and the districts of Alsace and Lorraine came under Prussian control.
+---
+ID: ENG_CH1_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What topic had M. Hamel assigned Franz to prepare for that day's class?
+A: Participles
+B: Tenses
+C: Prepositions
+D: Articles
+ANS: Participles
+EXP: M. Hamel had announced that he would question the students on participles, and Franz did not know even the first word about them.
+---
+ID: ENG_CH1_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What language was ordered to be taught in the schools of Alsace and Lorraine from the next day?
+A: German
+B: English
+C: Spanish
+D: Italian
+ANS: German
+EXP: The order from Berlin stated that only German would be taught in the schools of Alsace and Lorraine starting the very next day.
+---
+ID: ENG_CH1_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: For how many years had M. Hamel faithfully served the school in Alsace?
+A: Forty years
+B: Twenty years
+C: Thirty years
+D: Fifty years
+ANS: Forty years
+EXP: M. Hamel had taught French in the same school for forty years before being forced to leave the country.
+---
+ID: ENG_CH1_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What words did M. Hamel write on the blackboard with all his might at the end of the lesson?
+A: Vive La France!
+B: Bonjour France!
+C: Merci Beaucoup!
+D: Au Revoir!
+ANS: Vive La France!
+EXP: Overwhelmed with emotion and unable to speak, M. Hamel wrote 'Vive La France!' (Long Live France!) in large letters on the blackboard.
+---
+ID: ENG_CH1_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: When Franz passed the town hall, he saw a crowd in front of the ________.
+ANS: bulletin-board
+EXP: For the last two years, all bad news—lost battles, drafts, and orders of the commanding officer—had come from the bulletin-board.
+---
+ID: ENG_CH1_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The blacksmith who told Franz not to go so fast because he would get to school in plenty of time was named ________.
+ANS: Wachter
+EXP: Wachter, the blacksmith, was reading the bulletin-board with his apprentice when Franz hurried past.
+---
+ID: ENG_CH1_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: On the day of the last lesson, the school atmosphere was as quiet and solemn as a ________ morning.
+ANS: Sunday
+EXP: Usually, the opening of school was full of bustle, but that morning everything was completely still like a Sunday morning.
+---
+ID: ENG_CH1_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why was M. Hamel wearing his fine green coat, frilled shirt, and little black silk cap on that day?
+A: In honour of his last French lesson
+B: Because it was the annual prize distribution day
+C: Because an inspector was visiting the school
+D: Because it was his birthday
+ANS: In honour of his last French lesson
+EXP: M. Hamel wore his special Sunday clothes—which he normally wore only on inspection and prize days—to show respect for his final French lesson.
+---
+ID: ENG_CH1_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why were the elderly villagers sitting quietly on the back benches of the classroom?
+A: To thank M. Hamel for his forty years of faithful service and show respect for their country and language
+B: To complain about the noise made by the students
+C: To take an examination in German
+D: To celebrate the Prussian victory
+ANS: To thank M. Hamel for his forty years of faithful service and show respect for their country and language
+EXP: Old Hauser, the former mayor, the former postmaster, and others came to attend the last lesson out of regret for not having gone to school more and to honour their master.
+---
+ID: ENG_CH1_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: According to M. Hamel, what was the great trouble with Alsace?
+A: She puts off learning till tomorrow
+B: She has no good schools
+C: Her people do not like speaking
+D: She lacks wealthy merchants
+ANS: She puts off learning till tomorrow
+EXP: M. Hamel pointed out that the people of Alsace always postponed education, thinking they had plenty of time until it was suddenly too late.
+---
+ID: ENG_CH1_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Whom did M. Hamel blame besides the students for Franz's inability to read and write French properly?
+A: Both the parents and himself
+B: Only the Prussian soldiers
+C: Only the village mayor
+D: Only Franz's friends
+ANS: Both the parents and himself
+EXP: M. Hamel admitted that parents preferred putting children to work on farms or mills for extra money, and he himself often sent them to water his flowers or gave holidays when he wanted to go fishing.
+---
+ID: ENG_CH1_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did M. Hamel describe the French language to the class?
+A: As the most beautiful, clearest, and most logical language in the world
+B: As a difficult and outdated language
+C: As inferior to German
+D: As useful only for poets
+ANS: As the most beautiful, clearest, and most logical language in the world
+EXP: M. Hamel urged everyone to guard their mother tongue and never forget it, calling French the most beautiful, clearest, and most logical language.
+---
+ID: ENG_CH1_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What did Franz think when he heard the pigeons cooing very low on the roof?
+A: Will they make them sing in German, even the pigeons?
+B: The pigeons are welcoming the Prussian soldiers
+C: The pigeons are hungry for grain
+D: M. Hamel has trained the pigeons
+ANS: Will they make them sing in German, even the pigeons?
+EXP: Franz's innocent yet sarcastic thought highlights the absurdity and cruelty of linguistic chauvinism imposed by conquerors.
+---
+ID: ENG_CH1_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What happened to Franz's attitude toward his books and M. Hamel once he learned it was the last lesson?
+A: His books seemed like old friends he couldn't give up, and he forgot all about M. Hamel's ruler and crankiness
+B: He threw his books out of the window in anger
+C: He became even more afraid of M. Hamel
+D: He decided to stop studying altogether
+ANS: His books seemed like old friends he couldn't give up, and he forgot all about M. Hamel's ruler and crankiness
+EXP: The sudden realization of losing his language transformed Franz's indifference into deep affection and respect for both his books and his teacher.
+---
+ID: ENG_CH1_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: M. Hamel said that when a people are enslaved, as long as they hold fast to their language it is as if they had the ________ to their prison.
+ANS: key
+EXP: Language preserves cultural identity and unity, acting as the key to freedom for an enslaved nation.
+---
+ID: ENG_CH1_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Old Hauser had brought an old ________, thumbed at the edges, and held it open on his knees with his great spectacles lying across the pages.
+ANS: primer
+EXP: Old Hauser sat on the back bench holding his worn-out elementary reading book (primer) to learn the alphabet alongside the children.
+---
+ID: ENG_CH1_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: During the writing lesson, M. Hamel had prepared new copies written in a beautiful round hand saying: '________, Alsace, France, Alsace.'
+ANS: France
+EXP: The repeating words 'France, Alsace' looked like little flags floating everywhere in the school-room, symbolizing patriotism.
+---
+ID: ENG_CH1_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What central theme does Alphonse Daudet explore through 'The Last Lesson'?
+A: Linguistic chauvinism, the pain of losing one's mother tongue, and the value of not procrastinating education
+B: The military strategies of Otto von Bismarck during the 1870 war
+C: The superiority of European languages over Asian languages
+D: The importance of strict corporal punishment in schools
+ANS: Linguistic chauvinism, the pain of losing one's mother tongue, and the value of not procrastinating education
+EXP: The story powerfully depicts how conquerors impose their language to erase native identity, and how people realize the true worth of their language and education only when threatened with losing them.
+---
+ID: ENG_CH1_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did Franz understand everything M. Hamel taught on the last day so easily?
+A: Because Franz listened with complete attention and M. Hamel explained everything with extraordinary patience
+B: Because the Prussian soldiers helped him
+C: Because he had already memorized the entire grammar book at home
+D: Because M. Hamel gave him the answers beforehand
+ANS: Because Franz listened with complete attention and M. Hamel explained everything with extraordinary patience
+EXP: Franz realized he had never listened so carefully before, and M. Hamel wanted to give all his knowledge at one stroke before leaving.
+---
+ID: ENG_CH1_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the significance of the church-clock striking twelve followed immediately by the Angelus and the trumpets of the Prussians?
+A: It marks the exact end of French education and the final takeover of Alsace by Prussian rule
+B: It signals the start of lunch break for the Prussian army
+C: It announces a village festival in honour of M. Hamel
+D: It warns the villagers of an approaching storm
+ANS: It marks the exact end of French education and the final takeover of Alsace by Prussian rule
+EXP: The simultaneous sounds of the church clock, midday prayer (Angelus), and Prussian trumpets returning from drill create a poignant climax signaling the end of an era.
+---
+ID: ENG_CH1_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How do the beetles flying into the classroom during the writing lesson illustrate the students' concentration?
+A: Nobody paid any attention to them, not even the littlest ones tracing their fish-hooks
+B: All the boys jumped up to catch the beetles
+C: M. Hamel stopped the class to chase the beetles out
+D: Old Hauser got frightened by the beetles
+ANS: Nobody paid any attention to them, not even the littlest ones tracing their fish-hooks
+EXP: Even the youngest children kept working on their strokes as if that too was French, showing complete absorption and silent patriotism.
+---
+ID: ENG_CH1_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did M. Hamel sit motionless in his chair gazing first at one thing and then at another during the lesson?
+A: He wanted to fix in his mind just how everything looked in that little school-room before leaving forever
+B: He was feeling dizzy from the heat
+C: He was waiting for his sister to finish packing
+D: He had forgotten the next part of the grammar lesson
+ANS: He wanted to fix in his mind just how everything looked in that little school-room before leaving forever
+EXP: After forty years in the same place—with his garden outside and his class in front of him—M. Hamel was trying to imprint every memory before his departure the next day.
+---
+ID: ENG_CH1_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which historical war forms the backdrop of 'The Last Lesson'?
+A: The Franco-Prussian War (1870–1871)
+B: The First World War (1914–1918)
+C: The Napoleonic Wars (1803–1815)
+D: The Hundred Years' War
+ANS: The Franco-Prussian War (1870–1871)
+EXP: In the Franco-Prussian War (1870–1871), Prussia—then consisting of Germany, Poland, and parts of Austria—defeated France and annexed Alsace and Lorraine.
+---
+ID: ENG_CH1_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Overhead in the room above the classroom, M. Hamel's ________ could be heard walking about, packing their trunks to leave the country next day.
+ANS: sister
+EXP: The sound of M. Hamel's sister packing their trunks upstairs adds to the heartbreak and finality of their departure.
+---
+ID: ENG_CH1_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: When Franz got mixed up on the first words of the rule for participles, he stood holding onto his desk, his heart beating, not daring to ________.
+ANS: look up
+EXP: Franz felt deeply ashamed when he failed to recite the rule for participles on the very day he wished he could say it loudly and clearly without a mistake.
+---
+ID: ENG_CH1_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: At the end of the story, M. Hamel could not speak because something ________ him, so he leaned his head against the wall and made a gesture with his hand.
+ANS: choked
+EXP: Overcome by grief and patriotism, M. Hamel's throat choked with emotion, and he silently dismissed the class with a hand gesture.
+---
+ID: ENG_CH1_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: M. Hamel observed that the Prussians would have the right to ask the people of Alsace how they pretended to be Frenchmen when they could neither speak nor ________ their own language.
+ANS: write
+EXP: M. Hamel reminded them that neglecting one's own language leaves people defenseless against cultural domination by outsiders.
+---

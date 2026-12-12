@@ -1,0 +1,290 @@
+ID: MATH_CH5_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: फलन f(x) = sin(x²) का x के सापेक्ष अवकलज (Derivative) क्या होगा?
+A: 2x cos(x²)
+B: cos(x²)
+C: 2x sin(x²)
+D: -2x cos(x²)
+ANS: 2x cos(x²)
+EXP: शृंखला नियम (Chain Rule) से: d/dx [sin(x²)] = cos(x²) · d/dx(x²) = 2x cos(x²)।
+---
+ID: MATH_CH5_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: यदि y = e^(3x) हो, तो dy/dx का मान क्या होगा?
+A: 3e^(3x)
+B: e^(3x)
+C: e^(3x) / 3
+D: 3xe^(3x)
+ANS: 3e^(3x)
+EXP: dy/dx = e^(3x) · d/dx(3x) = 3e^(3x)।
+---
+ID: MATH_CH5_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: फलन f(x) = log(sin x) का x के सापेक्ष अवकलज क्या होगा?
+A: cot x
+B: tan x
+C: 1 / sin x
+D: -cot x
+ANS: cot x
+EXP: d/dx [log(sin x)] = (1 / sin x) · cos x = cot x।
+---
+ID: MATH_CH5_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: यदि y = sin⁻¹(x) हो, तो dy/dx किसके बराबर होता है (जहाँ -1 < x < 1)?
+A: 1 / √(1 - x²)
+B: -1 / √(1 - x²)
+C: 1 / (1 + x²)
+D: 1 / √(x² - 1)
+ANS: 1 / √(1 - x²)
+EXP: मानक अवकलज सूत्र के अनुसार d/dx (sin⁻¹x) = 1 / √(1 - x²) होता है।
+---
+ID: MATH_CH5_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: यदि y = tan⁻¹(x) हो, तो dy/dx का मान क्या होगा?
+A: 1 / (1 + x²)
+B: -1 / (1 + x²)
+C: 1 / √(1 - x²)
+D: sec²x
+ANS: 1 / (1 + x²)
+EXP: मानक अवकलज सूत्र के अनुसार d/dx (tan⁻¹x) = 1 / (1 + x²) होता है।
+---
+ID: MATH_CH5_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: फलन f(x) = |x| बिंदु x = 0 पर किस प्रकार का व्यवहार प्रदर्शित करता है?
+A: संतत है परंतु अवकलनीय नहीं
+B: अवकलनीय है परंतु संतत नहीं
+C: संतत तथा अवकलनीय दोनों
+D: न तो संतत और न ही अवकलनीय
+ANS: संतत है परंतु अवकलनीय नहीं
+EXP: x = 0 पर बायाँ अवकलज (LHD = -1) और दायाँ अवकलज (RHD = +1) असमान होने के कारण |x| अवकलनीय नहीं है, किंतु यह सर्वत्र संतत है।
+---
+ID: MATH_CH5_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: यदि y = cos(√x) हो, तो dy/dx का मान क्या होगा?
+A: -sin(√x) / (2√x)
+B: sin(√x) / (2√x)
+C: -sin(√x)
+D: -2√x sin(√x)
+ANS: -sin(√x) / (2√x)
+EXP: dy/dx = -sin(√x) · d/dx(√x) = -sin(√x) · (1 / 2√x) = -sin(√x) / (2√x)।
+---
+ID: MATH_CH5_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: प्रत्येक अवकलनीय फलन अनिवार्य रूप से ________ होता है, परंतु इसका विलोम सदैव सत्य नहीं होता।
+ANS: संतत (Continuous)
+EXP: प्रमेय के अनुसार यदि कोई फलन f किसी बिंदु c पर अवकलनीय है, तो वह उस बिंदु पर अवश्य ही संतत होता है।
+---
+ID: MATH_CH5_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: फलन f(x) = aˣ (जहाँ a > 0) का x के सापेक्ष अवकलज ________ होता है।
+ANS: aˣ log a
+EXP: चरघातांकी फलन का मानक अवकलज सूत्र d/dx (aˣ) = aˣ log_e(a) होता है।
+---
+ID: MATH_CH5_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: सभी बहुपद फलन (Polynomial Functions) वास्तविक संख्याओं के समुच्चय R पर सर्वत्र ________ होते हैं।
+ANS: संतत
+EXP: प्रत्येक बहुपद फलन अपने संपूर्ण प्रांत R में प्रत्येक बिंदु पर संतत एवं अवकलनीय होता है।
+---
+ID: MATH_CH5_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: यदि f(x) = { kx + 1, यदि x ≤ 5; 3x - 5, यदि x > 5 } द्वारा परिभाषित फलन x = 5 पर संतत है, तो k का मान क्या होगा?
+A: 9 / 5
+B: 5 / 9
+C: 2
+D: 10 / 3
+ANS: 9 / 5
+EXP: x = 5 पर सांतत्य के लिए LHL = RHL = f(5) ⇒ 5k + 1 = 3(5) - 5 ⇒ 5k + 1 = 10 ⇒ 5k = 9 ⇒ k = 9/5।
+---
+ID: MATH_CH5_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: यदि y = xˣ हो, तो dy/dx का मान क्या होगा?
+A: xˣ(1 + log x)
+B: x · x^(x-1)
+C: xˣ log x
+D: xˣ(1 - log x)
+ANS: xˣ(1 + log x)
+EXP: दोनों पक्षों का लघुगणक लेने पर: log y = x log x ⇒ (1/y) dy/dx = x(1/x) + log x(1) = 1 + log x ⇒ dy/dx = xˣ(1 + log x)।
+---
+ID: MATH_CH5_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: यदि x = at² तथा y = 2at हो, तो dy/dx का मान किसके बराबर होगा?
+A: 1 / t
+B: t
+C: 2t
+D: -1 / t
+ANS: 1 / t
+EXP: dx/dt = 2at तथा dy/dt = 2a। अतः प्राचलिक अवकलन से dy/dx = (dy/dt) / (dx/dt) = 2a / (2at) = 1 / t।
+---
+ID: MATH_CH5_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: यदि x + y = sin(xy) हो, तो dy/dx का मान क्या होगा?
+A: (y cos(xy) - 1) / (1 - x cos(xy))
+B: (1 - y cos(xy)) / (x cos(xy) - 1)
+C: (y cos(xy) + 1) / (1 + x cos(xy))
+D: cos(xy)
+ANS: (y cos(xy) - 1) / (1 - x cos(xy))
+EXP: अवकलन करने पर: 1 + dy/dx = cos(xy) [x(dy/dx) + y] ⇒ dy/dx [1 - x cos(xy)] = y cos(xy) - 1 ⇒ dy/dx = (y cos(xy) - 1) / (1 - x cos(xy))।
+---
+ID: MATH_CH5_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: यदि y = log(log x), जहाँ x > 1 हो, तो dy/dx का मान क्या होगा?
+A: 1 / (x log x)
+B: 1 / log x
+C: log x / x
+D: 1 / x²
+ANS: 1 / (x log x)
+EXP: dy/dx = (1 / log x) · d/dx(log x) = (1 / log x) · (1 / x) = 1 / (x log x)।
+---
+ID: MATH_CH5_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: यदि y = sin⁻¹(2x / (1 + x²)) हो, तो dy/dx का मान क्या होगा (जहाँ |x| < 1)?
+A: 2 / (1 + x²)
+B: 1 / (1 + x²)
+C: -2 / (1 + x²)
+D: 2x / (1 + x²)
+ANS: 2 / (1 + x²)
+EXP: x = tan θ रखने पर y = sin⁻¹(sin 2θ) = 2θ = 2 tan⁻¹x। अवकलन करने पर dy/dx = 2 / (1 + x²)।
+---
+ID: MATH_CH5_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: महत्तम पूर्णांक फलन (Greatest Integer Function) f(x) = [x] किन बिंदुओं पर असंतत (Discontinuous) होता है?
+A: सभी पूर्णांक बिंदुओं पर
+B: केवल x = 0 पर
+C: केवल धनात्मक पूर्णांकों पर
+D: किसी भी बिंदु पर नहीं
+ANS: सभी पूर्णांक बिंदुओं पर
+EXP: प्रत्येक पूर्णांक बिंदु पर बायीं सीमा और दायीं सीमा भिन्न होती हैं, इसलिए f(x) = [x] समस्त पूर्णांक बिंदुओं पर असंतत होता है।
+---
+ID: MATH_CH5_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: यदि y = e^(cos x) हो, तो dy/dx = ________ होगा।
+ANS: -sin x · e^(cos x)
+EXP: शृंखला नियम से d/dx [e^(cos x)] = e^(cos x) · (-sin x) = -sin x · e^(cos x)।
+---
+ID: MATH_CH5_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: यदि y = x³ + tan x हो, तो द्वितीय कोटि का अवकलज d²y/dx² = ________ होगा।
+ANS: 6x + 2 sec²x tan x
+EXP: dy/dx = 3x² + sec²x; पुनः अवकलन करने पर d²y/dx² = 6x + 2 sec x · (sec x tan x) = 6x + 2 sec²x tan x।
+---
+ID: MATH_CH5_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: sin(x) का cos(x) के सापेक्ष अवकलज ________ होता है।
+ANS: -cot x
+EXP: u = sin x तथा v = cos x मानने पर du/dv = (du/dx)/(dv/dx) = cos x / (-sin x) = -cot x।
+---
+ID: MATH_CH5_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: यदि f(x) = { (k cos x) / (π - 2x), यदि x ≠ π/2; 3, यदि x = π/2 } बिंदु x = π/2 पर संतत है, तो k का मान क्या होगा?
+A: 6
+B: 3
+C: 3 / 2
+D: 12
+ANS: 6
+EXP: x = π/2 - h रखने पर lim(h→0) [k sin h / 2h] = k/2। सांतत्य के लिए k/2 = f(π/2) = 3 ⇒ k = 6।
+---
+ID: MATH_CH5_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: यदि x = a(θ - sin θ) तथा y = a(1 + cos θ) हो, तो dy/dx का मान क्या होगा?
+A: -cot(θ/2)
+B: cot(θ/2)
+C: -tan(θ/2)
+D: tan(θ/2)
+ANS: -cot(θ/2)
+EXP: dy/dθ = -a sin θ = -2a sin(θ/2)cos(θ/2) तथा dx/dθ = a(1 - cos θ) = 2a sin²(θ/2)। भाग देने पर dy/dx = -cos(θ/2)/sin(θ/2) = -cot(θ/2)।
+---
+ID: MATH_CH5_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: यदि y = √(sin x + √(sin x + √(sin x + ... ∞))) हो, तो dy/dx किसके बराबर होगा?
+A: cos x / (2y - 1)
+B: cos x / (2y + 1)
+C: sin x / (2y - 1)
+D: cos x / (1 - 2y)
+ANS: cos x / (2y - 1)
+EXP: y = √(sin x + y) ⇒ y² = sin x + y। x के सापेक्ष अवकलन करने पर: 2y(dy/dx) = cos x + dy/dx ⇒ (2y - 1) dy/dx = cos x ⇒ dy/dx = cos x / (2y - 1)।
+---
+ID: MATH_CH5_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: यदि x√(1 + y) + y√(1 + x) = 0 (जहाँ x ≠ y) हो, तो dy/dx का मान क्या होगा?
+A: -1 / (1 + x)²
+B: 1 / (1 + x)²
+C: -1 / (1 + x)
+D: 1 / (1 - x)²
+ANS: -1 / (1 + x)²
+EXP: x√(1 + y) = -y√(1 + x) ⇒ वर्ग करने पर x²(1 + y) = y²(1 + x) ⇒ x² - y² + xy(x - y) = 0 ⇒ (x - y)(x + y + xy) = 0 ⇒ y = -x/(1 + x) ⇒ dy/dx = -1/(1 + x)²।
+---
+ID: MATH_CH5_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: यदि y = 3 cos(log x) + 4 sin(log x) हो, तो x²y2 + xy1 + y का मान क्या होगा (जहाँ y1 = dy/dx तथा y2 = d²y/dx²)?
+A: 0
+B: y
+C: -y
+D: 2y
+ANS: 0
+EXP: y1 = [-3 sin(log x) + 4 cos(log x)] / x ⇒ xy1 = -3 sin(log x) + 4 cos(log x)। पुनः अवकलन करने पर xy2 + y1 = [-3 cos(log x) - 4 sin(log x)] / x = -y/x ⇒ x²y2 + xy1 + y = 0।
+---
+ID: MATH_CH5_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: यदि x = a cos³θ तथा y = a sin³θ हो, तो θ = π/4 पर dy/dx का मान कितना होगा?
+A: -1
+B: 1
+C: 0
+D: -√2
+ANS: -1
+EXP: dy/dθ = 3a sin²θ cos θ तथा dx/dθ = -3a cos²θ sin θ ⇒ dy/dx = -tan θ। θ = π/4 रखने पर dy/dx = -tan(π/4) = -1।
+---
+ID: MATH_CH5_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: यदि y = sin⁻¹(x) हो, तो (1 - x²) d²y/dx² - x dy/dx = ________ होता है।
+ANS: 0
+EXP: y1 = 1 / √(1 - x²) ⇒ (1 - x²)y1² = 1। पुनः अवकलन करने पर (1 - x²)(2y1 y2) - 2x y1² = 0 ⇒ (1 - x²)y2 - xy1 = 0।
+---
+ID: MATH_CH5_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: यदि y = (tan⁻¹x)² हो, तो (x² + 1)² y2 + 2x(x² + 1) y1 = ________ होता है।
+ANS: 2
+EXP: y1 = 2 tan⁻¹x / (1 + x²) ⇒ (1 + x²)y1 = 2 tan⁻¹x। पुनः अवकलन करने पर (1 + x²)y2 + 2x y1 = 2 / (1 + x²) ⇒ (x² + 1)²y2 + 2x(x² + 1)y1 = 2।
+---
+ID: MATH_CH5_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: यदि xʸ = e^(x - y) हो, तो dy/dx = ________ होता है।
+ANS: log x / (1 + log x)²
+EXP: लघुगणक लेने पर y log x = x - y ⇒ y(1 + log x) = x ⇒ y = x / (1 + log x)। भागफल नियम से dy/dx = [(1 + log x)(1) - x(1/x)] / (1 + log x)² = log x / (1 + log x)²।
+---
+ID: MATH_CH5_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: फलन f(x) = |x - 1| + |x - 2| अंतराल [0, 3] में बिंदुओं x = 1 तथा x = ________ पर अवकलनीय नहीं है।
+ANS: 2
+EXP: मापांक फलन |x - a| बिंदु x = a पर नुकीला मोड़ (Sharp corner) बनाता है, अतः यह x = 1 और x = 2 दोनों पर असंतत न होते हुए भी अवकलनीय नहीं है।
+---

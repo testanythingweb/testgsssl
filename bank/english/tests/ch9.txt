@@ -1,0 +1,290 @@
+ID: ENG_CH9_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the poet of the poem 'My Mother at Sixty-six'?
+A: Kamala Das
+B: Pablo Neruda
+C: John Keats
+D: Adrienne Rich
+ANS: Kamala Das
+EXP: 'My Mother at Sixty-six' is composed by the celebrated Indian poet Kamala Das, known for capturing complex human relationships in lyrical verse.
+---
+ID: ENG_CH9_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Where was the poet driving to from her parent's home on Friday morning?
+A: Cochin airport
+B: Madras railway station
+C: Mumbai harbour
+D: Delhi bus terminal
+ANS: Cochin airport
+EXP: The poem opens with the poet driving from her parent's home to Cochin airport last Friday morning with her mother sitting beside her.
+---
+ID: ENG_CH9_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What was the poet's mother doing in the car beside her?
+A: Dozing with her mouth open
+B: Reading a morning newspaper
+C: Singing a Malayalam lullaby
+D: Looking out at the passing trees
+ANS: Dozing with her mouth open
+EXP: Her sixty-six-year-old mother was dozing open-mouthed, her face pale and ashen like that of a corpse.
+---
+ID: ENG_CH9_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: To what does the poet compare her mother's ashen face inside the car?
+A: That of a corpse (dead body)
+B: A blooming rose
+C: A bright morning star
+D: A freshly painted canvas
+ANS: That of a corpse (dead body)
+EXP: Seeing her mother's pale, lifeless face, the poet painfully realizes that she looked as old as she actually was, resembling a corpse.
+---
+ID: ENG_CH9_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What did the poet see when she looked outside the car window to put away her painful thoughts?
+A: Young trees sprinting and merry children spilling out of their homes
+B: Heavy rain flooding the highway
+C: Old men resting under banyan trees
+D: Snow-covered mountains in the distance
+ANS: Young trees sprinting and merry children spilling out of their homes
+EXP: The energetic sights of 'Young Trees sprinting' and 'merry children spilling out of their homes' contrast sharply with her aging mother's frailty.
+---
+ID: ENG_CH9_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: To what does the poet compare her mother's pale face after the airport security check?
+A: A late winter's moon
+B: A full summer sun
+C: A glowing silver lamp
+D: A golden autumn leaf
+ANS: A late winter's moon
+EXP: Standing a few yards away after the security check, her mother looked wan and pale like a 'late winter's moon', lacking brightness and vitality.
+---
+ID: ENG_CH9_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What were the parting words spoken by the poet to her mother at the airport?
+A: See you soon, Amma
+B: Goodbye forever, Mother
+C: Take care of the house
+D: Write to me every week
+ANS: See you soon, Amma
+EXP: Hiding her fear of permanent separation behind a brave facade, the poet said, 'see you soon, Amma' and kept smiling.
+---
+ID: ENG_CH9_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Kamala Das wrote in English under her own name and in Malayalam under the pen name ________.
+ANS: Madhavikutty
+EXP: Born in Malabar, Kerala, Kamala Das published many acclaimed novels and short stories in Malayalam under the name 'Madhavikutty'.
+---
+ID: ENG_CH9_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: In the line 'her face ashen like that of a corpse', the poetic device used is ________.
+ANS: Simile
+EXP: A direct comparison using the word 'like' between the mother's pale face and a corpse is an example of Simile.
+---
+ID: ENG_CH9_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: At the very end of the poem, the poet did nothing but ________ and smile and smile.
+ANS: smile
+EXP: The repetition of 'smile' emphasizes the poet's effort to conceal her deep sorrow and reassure both her mother and herself.
+---
+ID: ENG_CH9_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why are the young trees described as 'sprinting' in the poem?
+A: Because from a fast-moving car, stationary roadside trees appear to be racing backward, symbolizing the rapid passage of time and youth
+B: Because a strong storm was uprooting the trees along the road
+C: Because gardeners were planting trees in a straight line
+D: Because the car was parked beside a forest
+ANS: Because from a fast-moving car, stationary roadside trees appear to be racing backward, symbolizing the rapid passage of time and youth
+EXP: Through personification, 'Young Trees sprinting' captures the visual illusion from a moving vehicle while symbolizing life's fast-moving youth against her mother's stillness.
+---
+ID: ENG_CH9_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What is the significance of the image 'merry children spilling out of their homes'?
+A: It represents energy, vitality, spontaneous joy, and the beginning of life in stark contrast to the mother's old age and approaching end
+B: It shows that children in Kerala do not attend school on Fridays
+C: It indicates that an accident had occurred near the airport
+D: It criticizes parents for leaving children unattended
+ANS: It represents energy, vitality, spontaneous joy, and the beginning of life in stark contrast to the mother's old age and approaching end
+EXP: The poet uses juxtaposition between vibrant childhood and frail old age to distract herself from the painful thought of losing her mother.
+---
+ID: ENG_CH9_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What was the 'old familiar ache, my childhood's fear' that returned to the poet at the airport?
+A: The deep-seated childhood fear of losing her mother and being separated from her forever
+B: The fear of boarding an aeroplane for the first time
+C: The fear of forgetting her luggage at the security check
+D: The fear of driving alone in heavy traffic
+ANS: The deep-seated childhood fear of losing her mother and being separated from her forever
+EXP: Every child fears separation from their mother; seeing her aged, pale mother at sixty-six revived that exact childhood anxiety with acute pain.
+---
+ID: ENG_CH9_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why does the poet compare her mother specifically to a 'late winter's moon' rather than a summer moon?
+A: Because a late winter's moon looks dim, hazy, and faded due to mist and fog, symbolizing the waning strength and approaching end of life
+B: Because winter nights in Cochin are extremely cold and snowy
+C: Because the moon was shining brightly at midday
+D: Because her mother loved watching the winter sky
+ANS: Because a late winter's moon looks dim, hazy, and faded due to mist and fog, symbolizing the waning strength and approaching end of life
+EXP: Just as late winter marks the end of the season with a pale, obscured moon, the mother at sixty-six has lost her youthful glow and vitality.
+---
+ID: ENG_CH9_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Kamala Das look out of the car window right after noticing her mother's corpse-like face?
+A: To distract herself from the agonizing realization that her mother had grown very old and might not live much longer
+B: To check how far they were from the Cochin airport gate
+C: To wave at her friends standing on the roadside
+D: To admire the newly constructed highway
+ANS: To distract herself from the agonizing realization that her mother had grown very old and might not live much longer
+EXP: The phrase 'and soon put that thought away, and looked out' shows her immediate emotional attempt to escape the unbearable thought of her mother's mortality.
+---
+ID: ENG_CH9_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What does the poet's repeated smiling at the end of the poem signify?
+A: A deliberate effort to hide her inner grief, reassure her mother of meeting again, and mask her helplessness
+B: Genuine happiness at leaving her parent's home
+C: Amusement at the airport security officers
+D: Relief that the journey was finally over
+ANS: A deliberate effort to hide her inner grief, reassure her mother of meeting again, and mask her helplessness
+EXP: Her prolonged smile is bittersweet—it hides tears and fear so her mother does not sense her anxiety at the moment of parting.
+---
+ID: ENG_CH9_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What is the central theme of 'My Mother at Sixty-six'?
+A: Aging, the inevitability of mortality, and the tender bond and fear of separation between a daughter and her aging mother
+B: The environmental beauty of Kerala's coastal highways
+C: The excitement of modern air travel
+D: The conflict between traditional and modern lifestyles
+ANS: Aging, the inevitability of mortality, and the tender bond and fear of separation between a daughter and her aging mother
+EXP: The poem delicately captures the universal human experience of watching a parent grow old and confronting the quiet pain of parting.
+---
+ID: ENG_CH9_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The poet noticed with pain that her mother was as ________ as she looked.
+ANS: old
+EXP: Realizing 'that she was as old as she looked' marks the moment of sudden, painful acceptance of her mother's frailty.
+---
+ID: ENG_CH9_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: In the phrase 'merry children spilling out of their homes', the word 'spilling' is an example of ________.
+ANS: Metaphor
+EXP: Children rushing out joyfully are implicitly compared to liquid overflowing from a vessel, conveying boundless energy.
+---
+ID: ENG_CH9_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Structurally, the entire poem 'My Mother at Sixty-six' is written in a single continuous ________ punctuated by commas.
+ANS: sentence
+EXP: The single-sentence structure mirrors an unbroken stream of thought and emotion flowing seamlessly from the car ride to the airport farewell.
+---
+ID: ENG_CH9_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How does the single-sentence structure of 'My Mother at Sixty-six' enhance the poetic effect?
+A: It reflects the continuous, uninterrupted flow of the poet's anxious thoughts and emotional turmoil from the car journey to the final parting
+B: It proves that the poet forgot to use full stops
+C: It creates a fast-paced comedic rhythm throughout the poem
+D: It divides the poem into four separate historical episodes
+ANS: It reflects the continuous, uninterrupted flow of the poet's anxious thoughts and emotional turmoil from the car journey to the final parting
+EXP: Connected by commas and dashes without a full stop until the very end, the form mirrors how the fear of losing her mother lingers persistently in the poet's mind.
+---
+ID: ENG_CH9_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What contrast is created between the inside of the car and the scene outside the car window?
+A: Inside is stillness, pallor, and decay (the dozing mother), while outside is speed, vibrancy, and renewal (sprinting trees and merry children)
+B: Inside is bright sunlight and music, while outside is darkness and silence
+C: Inside is anger and argument, while outside is peaceful meditation
+D: Inside is winter snow, while outside is summer heat
+ANS: Inside is stillness, pallor, and decay (the dozing mother), while outside is speed, vibrancy, and renewal (sprinting trees and merry children)
+EXP: This deliberate contrast intensifies the poet's realization of human mortality against the cyclical vitality of nature and youth.
+---
+ID: ENG_CH9_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why does the poet use repetition in 'all I did was smile and smile and smile......' at the end of the poem?
+A: To convey the strained, prolonged effort required to mask her heartache and offer hope despite knowing this could be their last meeting
+B: To show that she had completely forgotten her earlier sadness
+C: To indicate that her mother told a humorous joke at the airport
+D: To express excitement about her upcoming flight
+ANS: To convey the strained, prolonged effort required to mask her heartache and offer hope despite knowing this could be their last meeting
+EXP: The repetition and trailing ellipsis suggest both emotional vulnerability and courage—smiling through tears because words fail her.
+---
+ID: ENG_CH9_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which poetic device is used in 'Young Trees sprinting'?
+A: Personification (and Imagery)
+B: Oxymoron
+C: Alliteration
+D: Onomatopoeia
+ANS: Personification (and Imagery)
+EXP: Trees are given the human quality of 'sprinting' (running fast), creating dynamic visual imagery of youth and motion.
+---
+ID: ENG_CH9_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why is the airport security check an effective setting for the second half of the poem?
+A: It physically separates the poet from her mother, reinforcing the theme of impending separation and helplessness
+B: It allows the poet to meet other passengers from Cochin
+C: It highlights the strict rules of international aviation
+D: It provides a noisy background that drowns out their conversation
+ANS: It physically separates the poet from her mother, reinforcing the theme of impending separation and helplessness
+EXP: Standing 'a few yards away' across the security barrier mirrors the emotional distance created by time and mortality.
+---
+ID: ENG_CH9_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the rhyme scheme of 'My Mother at Sixty-six'?
+A: Free verse (no fixed rhyme scheme)
+B: AABBCC
+C: ABAB CDCD
+D: Heroic couplets
+ANS: Free verse (no fixed rhyme scheme)
+EXP: The poem is written in free verse without a regular rhyme scheme or meter, giving it an intimate, conversational, and heartfelt tone.
+---
+ID: ENG_CH9_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: After the airport security check, the poet looked again at her mother, who appeared ________ and pale as a late winter's moon.
+ANS: wan
+EXP: The adjective 'wan' means colourless, weak, and exhausted, reinforcing the mother's fragile physical state.
+---
+ID: ENG_CH9_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The word 'Amma' used in 'see you soon, Amma' is a ________ word meaning 'mother', grounding the poem in Indian familial warmth.
+ANS: Malayalam
+EXP: Using the native Malayalam term 'Amma' adds cultural authenticity and tender intimacy to the farewell.
+---
+ID: ENG_CH9_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Kamala Das's poetry is widely noted for capturing subtle ________ of human relationships in lyrical idioms.
+ANS: complexities
+EXP: As mentioned in the textbook introduction, Kamala Das is renowned for her originality, versatility, and indigenous flavour of the soil.
+---
+ID: ENG_CH9_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The parting words 'see you soon, Amma' reflect the poet's ________ (optimism/hope) against her inner fear of losing her mother.
+ANS: hope (optimism)
+EXP: Even while gripped by her childhood fear, the poet clings to hope and comfort by promising to see her mother again.
+---

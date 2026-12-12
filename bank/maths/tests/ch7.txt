@@ -1,0 +1,290 @@
+ID: MATH_CH7_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: ∫ (x² + 1) dx का मान क्या होगा (जहाँ C समाकलन अचर है)?
+A: x³/3 + x + C
+B: 2x + C
+C: x³ + x + C
+D: x²/2 + x + C
+ANS: x³/3 + x + C
+EXP: सूत्र ∫ xⁿ dx = x^(n+1)/(n+1) + C के अनुसार, ∫ (x² + 1) dx = x³/3 + x + C प्राप्त होता है।
+---
+ID: MATH_CH7_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: ∫ sec²x dx का मान निम्नलिखित में से किसके बराबर होता है?
+A: tan x + C
+B: sec x + C
+C: cot x + C
+D: -tan x + C
+ANS: tan x + C
+EXP: चूँकि d/dx(tan x) = sec²x होता है, इसलिए समाकलन और अवकलन के व्युत्क्रम संबंध से ∫ sec²x dx = tan x + C।
+---
+ID: MATH_CH7_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: निश्चित समाकल ∫₀¹ eˣ dx का मान कितना होगा?
+A: e - 1
+B: e
+C: e + 1
+D: 1 - e
+ANS: e - 1
+EXP: ∫₀¹ eˣ dx = [eˣ]₀¹ = e¹ - e⁰ = e - 1।
+---
+ID: MATH_CH7_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: ∫ (1 / (1 + x²)) dx का मान क्या होता है?
+A: tan⁻¹x + C
+B: sin⁻¹x + C
+C: sec⁻¹x + C
+D: log(1 + x²) + C
+ANS: tan⁻¹x + C
+EXP: मानक समाकलन सूत्र के अनुसार ∫ dx / (1 + x²) = tan⁻¹x + C होता है।
+---
+ID: MATH_CH7_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: ∫ (1 / √(1 - x²)) dx किसके बराबर होता है?
+A: sin⁻¹x + C
+B: tan⁻¹x + C
+C: sec⁻¹x + C
+D: log|x| + C
+ANS: sin⁻¹x + C
+EXP: d/dx(sin⁻¹x) = 1 / √(1 - x²) होने के कारण ∫ dx / √(1 - x²) = sin⁻¹x + C।
+---
+ID: MATH_CH7_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: निश्चित समाकल ∫₀^(π/2) cos x dx का मान क्या होगा?
+A: 1
+B: 0
+C: -1
+D: π/2
+ANS: 1
+EXP: ∫₀^(π/2) cos x dx = [sin x]₀^(π/2) = sin(π/2) - sin(0) = 1 - 0 = 1।
+---
+ID: MATH_CH7_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: ∫ aˣ dx का मान क्या होता है (जहाँ a > 0, a ≠ 1)?
+A: aˣ / log a + C
+B: aˣ log a + C
+C: x a^(x-1) + C
+D: aˣ + C
+ANS: aˣ / log a + C
+EXP: मानक समाकलन सूत्र के अनुसार ∫ aˣ dx = aˣ / log_e(a) + C।
+---
+ID: MATH_CH7_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: ∫ (1 / x) dx = ________ + C होता है (जहाँ x ≠ 0)।
+ANS: log|x|
+EXP: x > 0 तथा x < 0 दोनों स्थितियों को सम्मिलित करने के लिए ∫ (1/x) dx = log|x| + C लिखा जाता है।
+---
+ID: MATH_CH7_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: यदि f(-x) = -f(x) अर्थात् f एक विषम फलन (Odd Function) हो, तो निश्चित समाकल ∫_(-a)^a f(x) dx का मान सदैव ________ होता है।
+ANS: शून्य (0)
+EXP: निश्चित समाकलन के गुणधर्म P7 के अनुसार, यदि f(x) एक विषम फलन है, तो ∫_(-a)^a f(x) dx = 0 होता है।
+---
+ID: MATH_CH7_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: खण्डशः समाकलन (Integration by Parts) के नियम में दो फलनों के गुणनफल का क्रम निर्धारित करने के लिए ________ नियम का उपयोग किया जाता है।
+ANS: ILATE
+EXP: ILATE का अर्थ Inverse, Logarithmic, Algebraic, Trigonometric, Exponential फलन है, जिससे प्रथम फलन (u) का चयन किया जाता है।
+---
+ID: MATH_CH7_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: ∫ eˣ (sin x + cos x) dx का मान क्या होगा?
+A: eˣ sin x + C
+B: eˣ cos x + C
+C: -eˣ cos x + C
+D: eˣ (sin x - cos x) + C
+ANS: eˣ sin x + C
+EXP: मानक सूत्र ∫ eˣ [f(x) + f'(x)] dx = eˣ f(x) + C का उपयोग करने पर, यहाँ f(x) = sin x तथा f'(x) = cos x है, अतः उत्तर eˣ sin x + C।
+---
+ID: MATH_CH7_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: ∫ (tan⁻¹x / (1 + x²)) dx का मान क्या होगा?
+A: (tan⁻¹x)² / 2 + C
+B: log|tan⁻¹x| + C
+C: tan⁻¹x + C
+D: 1 / (1 + x²)² + C
+ANS: (tan⁻¹x)² / 2 + C
+EXP: tan⁻¹x = t रखने पर dx / (1 + x²) = dt। अतः ∫ t dt = t²/2 + C = (tan⁻¹x)² / 2 + C।
+---
+ID: MATH_CH7_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: ∫ tan x dx का मान निम्नलिखित में से किसके बराबर होता है?
+A: log|sec x| + C
+B: log|sin x| + C
+C: sec²x + C
+D: log|cos x| + C
+ANS: log|sec x| + C
+EXP: ∫ (sin x / cos x) dx में cos x = t रखने पर -sin x dx = dt ⇒ -log|cos x| + C = log|sec x| + C।
+---
+ID: MATH_CH7_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: निश्चित समाकल ∫₀^(π/2) (sin x / (sin x + cos x)) dx का मान कितना होता है?
+A: π / 4
+B: π / 2
+C: 1
+D: 0
+ANS: π / 4
+EXP: गुणधर्म ∫₀^a f(x) dx = ∫₀^a f(a - x) dx लगाने पर I = ∫₀^(π/2) (cos x / (cos x + sin x)) dx। दोनों समीकरण जोड़ने पर 2I = ∫₀^(π/2) 1 dx = π/2 ⇒ I = π/4।
+---
+ID: MATH_CH7_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: ∫ (1 / (x² - a²)) dx का मान क्या होता है?
+A: (1 / 2a) log|(x - a) / (x + a)| + C
+B: (1 / 2a) log|(a + x) / (a - x)| + C
+C: (1 / a) tan⁻¹(x / a) + C
+D: log|x + √(x² - a²)| + C
+ANS: (1 / 2a) log|(x - a) / (x + a)| + C
+EXP: आंशिक भिन्नों द्वारा वियोजन करने पर मानक सूत्र ∫ dx / (x² - a²) = (1 / 2a) log|(x - a) / (x + a)| + C प्राप्त होता है।
+---
+ID: MATH_CH7_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: ∫ x eˣ dx का मान क्या होगा?
+A: eˣ(x - 1) + C
+B: eˣ(x + 1) + C
+C: x eˣ + C
+D: eˣ + C
+ANS: eˣ(x - 1) + C
+EXP: खण्डशः समाकलन से: x ∫ eˣ dx - ∫ [d/dx(x) · ∫ eˣ dx] dx = x eˣ - ∫ 1 · eˣ dx = x eˣ - eˣ + C = eˣ(x - 1) + C।
+---
+ID: MATH_CH7_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: निश्चित समाकल ∫_(-π/2)^(π/2) sin⁷x dx का मान क्या होगा?
+A: 0
+B: 1
+C: 2 / 7
+D: π
+ANS: 0
+EXP: यहाँ f(x) = sin⁷x एक विषम फलन है क्योंकि f(-x) = (-sin x)⁷ = -sin⁷x = -f(x)। अतः ∫_(-a)^a f(x) dx = 0।
+---
+ID: MATH_CH7_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: ∫ (1 / √(a² - x²)) dx = ________ + C होता है।
+ANS: sin⁻¹(x / a)
+EXP: x = a sin θ प्रतिस्थापित करने पर मानक समाकलन सूत्र ∫ dx / √(a² - x²) = sin⁻¹(x / a) + C प्राप्त होता है।
+---
+ID: MATH_CH7_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: ∫ (1 / (x² + a²)) dx = ________ + C होता है।
+ANS: (1 / a) tan⁻¹(x / a)
+EXP: x = a tan θ रखने पर मानक सूत्र ∫ dx / (x² + a²) = (1 / a) tan⁻¹(x / a) + C प्राप्त होता है।
+---
+ID: MATH_CH7_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: ∫ log x dx का मान ________ + C होता है।
+ANS: x log x - x
+EXP: log x · 1 मानकर खण्डशः समाकलन करने पर log x · x - ∫ (1/x) · x dx = x log x - x + C प्राप्त होता है।
+---
+ID: MATH_CH7_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: ∫ (dx / (eˣ + e⁻ˣ)) किसके बराबर होगा?
+A: tan⁻¹(eˣ) + C
+B: tan⁻¹(e⁻ˣ) + C
+C: log(eˣ - e⁻ˣ) + C
+D: log(eˣ + e⁻ˣ) + C
+ANS: tan⁻¹(eˣ) + C
+EXP: अंश व हर को eˣ से गुणा करने पर ∫ (eˣ dx / (e^(2x) + 1))। अब eˣ = t ⇒ eˣ dx = dt रखने पर ∫ dt / (t² + 1) = tan⁻¹(t) + C = tan⁻¹(eˣ) + C।
+---
+ID: MATH_CH7_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: निश्चित समाकल ∫₀^(π/2) log(tan x) dx का मान कितना होता है?
+A: 0
+B: π / 2
+C: π log 2
+D: -π/2 log 2
+ANS: 0
+EXP: I = ∫₀^(π/2) log(tan x) dx तथा गुणधर्म P4 से I = ∫₀^(π/2) log(cot x) dx। दोनों को जोड़ने पर 2I = ∫₀^(π/2) log(tan x · cot x) dx = ∫₀^(π/2) log(1) dx = 0 ⇒ I = 0।
+---
+ID: MATH_CH7_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: ∫ (cos 2x / (cos x + sin x)²) dx किसके बराबर होगा?
+A: log|cos x + sin x| + C
+B: -1 / (cos x + sin x) + C
+C: log|cos x - sin x| + C
+D: tan x + C
+ANS: log|cos x + sin x| + C
+EXP: cos 2x = cos²x - sin²x = (cos x - sin x)(cos x + sin x) रखने पर अंश व हर से (cos x + sin x) कट जाता है। शेष ∫ ((cos x - sin x) / (cos x + sin x)) dx = log|cos x + sin x| + C।
+---
+ID: MATH_CH7_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: निश्चित समाकल ∫₀^(π/2) log(sin x) dx का मान क्या होता है?
+A: -(π / 2) log 2
+B: (π / 2) log 2
+C: -π log 2
+D: 0
+ANS: -(π / 2) log 2
+EXP: यह एक प्रसिद्ध मानक परिणाम है: ∫₀^(π/2) log(sin x) dx = ∫₀^(π/2) log(cos x) dx = -(π/2) log 2।
+---
+ID: MATH_CH7_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: ∫ (dx / (sin²x cos²x)) किसके बराबर होगा?
+A: tan x - cot x + C
+B: tan x + cot x + C
+C: tan x cot x + C
+D: tan x - sec x + C
+ANS: tan x - cot x + C
+EXP: अंश में 1 = sin²x + cos²x रखने पर ∫ (sec²x + cosec²x) dx = tan x - cot x + C।
+---
+ID: MATH_CH7_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: यदि ∫₀^a 3x² dx = 8 हो, तो a का मान क्या होगा?
+A: 2
+B: 4
+C: 8
+D: 1
+ANS: 2
+EXP: [x³]₀^a = 8 ⇒ a³ - 0 = 8 ⇒ a³ = 8 ⇒ a = 2।
+---
+ID: MATH_CH7_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: निश्चित समाकल ∫₁^(√3) (dx / (1 + x²)) का मान ________ होता है।
+ANS: π / 12
+EXP: [tan⁻¹x]₁^(√3) = tan⁻¹(√3) - tan⁻¹(1) = π/3 - π/4 = π/12।
+---
+ID: MATH_CH7_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: ∫ (10x⁹ + 10ˣ log_e 10) / (x¹⁰ + 10ˣ) dx = ________ + C होता है।
+ANS: log(x¹⁰ + 10ˣ)
+EXP: हर x¹⁰ + 10ˣ = t रखने पर अंश (10x⁹ + 10ˣ log_e 10) dx = dt बनता है। अतः ∫ dt/t = log|t| + C = log(x¹⁰ + 10ˣ) + C।
+---
+ID: MATH_CH7_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: निश्चित समाकल ∫_(-1)^1 |x| dx का मान ________ होता है।
+ANS: 1
+EXP: |x| एक सम फलन (Even function) है, अतः 2 ∫₀¹ x dx = 2 [x²/2]₀¹ = 2(1/2) = 1।
+---
+ID: MATH_CH7_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: ∫ eˣ ((1 + sin x) / (1 + cos x)) dx का मान ________ + C होता है।
+ANS: eˣ tan(x / 2)
+EXP: (1 + sin x)/(1 + cos x) = [1 + 2 sin(x/2)cos(x/2)] / [2 cos²(x/2)] = (1/2)sec²(x/2) + tan(x/2)। सूत्र ∫ eˣ[f(x) + f'(x)]dx से eˣ tan(x/2) + C प्राप्त होता है।
+---

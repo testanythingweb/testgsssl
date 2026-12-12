@@ -1,0 +1,290 @@
+ID: ENG_CH16_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of 'Journey to the End of the Earth'?
+A: Tishani Doshi
+B: Pearl S. Buck
+C: Kalki
+D: Susan Hill
+ANS: Tishani Doshi
+EXP: 'Journey to the End of the Earth' is an insightful travelogue written by Indian poet, journalist, and dancer Tishani Doshi.
+---
+ID: ENG_CH16_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Aboard which Russian research vessel did Tishani Doshi travel to Antarctica?
+A: Akademik Shokalskiy
+B: Titanic
+C: Vostok
+D: Mir
+ANS: Akademik Shokalskiy
+EXP: Tishani Doshi boarded the Russian research vessel 'Akademik Shokalskiy' heading towards the coldest, driest, windiest continent in the world: Antarctica.
+---
+ID: ENG_CH16_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What is the name of the educational programme that takes high school students to Antarctica?
+A: Students on Ice
+B: Youth for Climate
+C: Polar Explorers
+D: Green Earth Mission
+ANS: Students on Ice
+EXP: The 'Students on Ice' programme takes high school students to the ends of the world to provide inspiring educational opportunities that foster understanding and respect for our planet.
+---
+ID: ENG_CH16_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who founded and headed the 'Students on Ice' programme?
+A: Geoff Green
+B: Ernest Shackleton
+C: Roald Amundsen
+D: Robert Scott
+ANS: Geoff Green
+EXP: Canadian educator Geoff Green started 'Students on Ice' after growing tired of carting celebrities and retired, rich, curiosity-seekers who could only 'give' back in a limited way.
+---
+ID: ENG_CH16_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What was the name of the giant amalgamated southern supercontinent that existed around 650 million years ago?
+A: Gondwana
+B: Laurasia
+C: Pangaea
+D: Atlantis
+ANS: Gondwana
+EXP: Six hundred and fifty million years ago, a giant amalgamated southern supercontinent—Gondwana—existed, centred roughly around present-day Antarctica.
+---
+ID: ENG_CH16_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How many hours did Tishani Doshi travel from Madras (Chennai) before actually setting foot on the Antarctic continent?
+A: Over 100 hours
+B: 24 hours
+C: 48 hours
+D: 12 hours
+ANS: Over 100 hours
+EXP: Starting from Madras at 13.09 degrees north of the Equator, her journey involved crossing nine time zones, six checkpoints, three bodies of water, and at least as many ecospheres—taking over 100 hours in car, aeroplane, and ship.
+---
+ID: ENG_CH16_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What percentage of the Earth's total ice volumes are stored in Antarctica?
+A: 90 per cent
+B: 50 per cent
+C: 25 per cent
+D: 70 per cent
+ANS: 90 per cent
+EXP: Antarctica holds 90 per cent of the Earth's total ice volumes, making it an awe-inspiring, desolate expanse devoid of human markers.
+---
+ID: ENG_CH16_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: To understand the Earth's present, past, and future, ________ is the place to go.
+ANS: Antarctica
+EXP: Because Antarctica has never sustained a human population and remains relatively pristine, it holds trapped carbon records half-a-million years old in its ice cores.
+---
+ID: ENG_CH16_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: In Antarctica, the visual scale ranges from the microscopic to the mighty: midges and ________ to blue whales and icebergs as big as countries.
+ANS: mites
+EXP: This vivid contrast captures the extraordinary ecological scale of Antarctica.
+---
+ID: ENG_CH16_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The single-celled microscopic sea plants that nourish and sustain the entire Southern Ocean's food chain are called ________.
+ANS: phytoplankton
+EXP: Phytoplankton use the sun's energy to assimilate carbon and synthesize organic compounds through photosynthesis.
+---
+ID: ENG_CH16_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Geoff Green decide to include high school students instead of celebrities in his Antarctic expeditions?
+A: Because high school students are the future generation of policy-makers at an age when they are ready to absorb, learn, and most importantly, act
+B: Because high school students paid double the ticket price
+C: Because celebrities refused to travel on a Russian ship
+D: Because high school students needed extra sports credits
+ANS: Because high school students are the future generation of policy-makers at an age when they are ready to absorb, learn, and most importantly, act
+EXP: Unlike retired celebrities who could give back very little, young students have their whole lives ahead to turn environmental awareness into concrete action.
+---
+ID: ENG_CH16_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why has the 'Students on Ice' programme been so successful in transforming young minds?
+A: Because it is impossible to go anywhere near the South Pole and remain unaffected—seeing glaciers retreating and ice shelves collapsing makes the threat of global warming real
+B: Because every student receives a cash prize after the trip
+C: Because students are allowed to hunt seals and penguins
+D: Because the ship has luxury casinos and theatres
+ANS: Because it is impossible to go anywhere near the South Pole and remain unaffected—seeing glaciers retreating and ice shelves collapsing makes the threat of global warming real
+EXP: It is easy to be blasé about polar ice-caps melting while sitting comfortably in one's living room, but witnessing collapsing ice shelves firsthand forces immediate realization.
+---
+ID: ENG_CH16_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What happened to Gondwana around the time when dinosaurs were wiped out and the age of mammals got under way?
+A: The landmass was forced to separate into countries, shaping the globe much as we know it today
+B: Gondwana sank completely beneath the Pacific Ocean
+C: Gondwana collided with the Moon
+D: Human civilizations built giant cities across Gondwana
+ANS: The landmass was forced to separate into countries, shaping the globe much as we know it today
+EXP: For 500 million years Gondwana thrived with a huge variety of flora and fauna in a much warmer climate before breaking apart—with India pushing northwards against Asia to buckle its crust and form the Himalayas, and South America drifting off to join North America.
+---
+ID: ENG_CH16_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did the drifting of South America to join North America affect Antarctica's climate?
+A: It opened up the Drake Passage to create a cold circumpolar current, keeping Antarctica frigid, desolate, and at the bottom of the world
+B: It turned Antarctica into a tropical rainforest
+C: It connected Antarctica directly to Australia by a land bridge
+D: It caused volcanic eruptions that melted all the ice
+ANS: It opened up the Drake Passage to create a cold circumpolar current, keeping Antarctica frigid, desolate, and at the bottom of the world
+EXP: For a sun-worshipping South Indian like Tishani Doshi, spending two weeks where 90 per cent of Earth's ice is stored felt like walking into a giant ping-pong ball devoid of human markers.
+---
+ID: ENG_CH16_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What ecological warning does the parable of the phytoplankton teach us?
+A: Take care of the small things and the big things will fall into place—further depletion of the ozone layer will affect phytoplankton, which in turn affects all marine animals, birds, and the global carbon cycle
+B: Big whales are the only creatures worth protecting in the ocean
+C: Ozone depletion has no impact on microscopic plants
+D: Human beings should stop eating all plant-based food
+ANS: Take care of the small things and the big things will fall into place—further depletion of the ozone layer will affect phytoplankton, which in turn affects all marine animals, birds, and the global carbon cycle
+EXP: Scientists warn that if ozone depletion harms these tiny single-celled grasses of the sea, the entire Southern Ocean food web and global carbon balance will collapse.
+---
+ID: ENG_CH16_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What was the author's immediate physical and emotional reaction upon finally setting foot on Antarctica?
+A: Profound relief followed by immediate, deep wonder at its expansiveness, isolation, and how India and Antarctica could ever have been part of the same landmass
+B: Extreme anger at the captain of the ship
+C: Fear of being attacked by polar bears
+D: Disappointment that there were no hotels or shops
+ANS: Profound relief followed by immediate, deep wonder at its expansiveness, isolation, and how India and Antarctica could ever have been part of the same landmass
+EXP: Facing the expansive white landscape and uninterrupted blue horizon, her first emotion was relief after over 100 hours of travel, followed quickly by awe.
+---
+ID: ENG_CH16_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why does Tishani Doshi call her Antarctic walk at 65.55 degrees south her 'epiphany' (best Antarctic experience)?
+A: Because all 52 expedition members climbed down the gangplank in Gore-Tex and glares and walked on a metre-thick ice pack above 180 metres of living, breathing salt water, realizing everything in nature is interconnected
+B: Because she discovered buried gold beneath the snow
+C: Because she broke the world record for skiing across the South Pole
+D: Because she met an ancient tribe living in ice caves
+ANS: Because all 52 expedition members climbed down the gangplank in Gore-Tex and glares and walked on a metre-thick ice pack above 180 metres of living, breathing salt water, realizing everything in nature is interconnected
+EXP: When the ship wedged itself into a thick white stretch of ice between the peninsula and Tadpole Island, the captain instructed them to walk on the frozen ocean—an unforgettable moment of revelation.
+---
+ID: ENG_CH16_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Human civilizations have been around for a paltry ________ years—barely a few seconds on the geological clock.
+ANS: 12,000
+EXP: Yet in that tiny geological span, humans have managed to create quite a ruckus, etching dominance over nature with villages, towns, cities, and megacities.
+---
+ID: ENG_CH16_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The rapid increase of human populations and the unmitigated burning of ________ fuels has created a blanket of carbon dioxide around the world, slowly increasing the average global temperature.
+ANS: fossil
+EXP: Burning fossil fuels has trapped heat in Earth's atmosphere, making climate change one of the most hotly contested environmental debates of our time.
+---
+ID: ENG_CH16_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: In Antarctica, there are no trees, no ________, and no buildings; you lose all earthly sense of perspective and time.
+ANS: billboards
+EXP: Completely devoid of human markers—no trees, billboards, or buildings—Antarctica erases familiar spatial and temporal reference points.
+---
+ID: ENG_CH16_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why does Tishani Doshi say that Antarctica holds the key to understanding the Earth's 'present, past, and future'?
+A: Because its pristine ice cores preserve half-million-year-old carbon records of the past, its simple ecosystem reveals how small environmental shifts affect the present, and its melting glaciers warn of our future
+B: Because ancient prophets wrote predictions on Antarctic rocks
+C: Because Antarctica has the largest libraries and museums in the world
+D: Because all modern satellites are launched from the South Pole
+ANS: Because its pristine ice cores preserve half-million-year-old carbon records of the past, its simple ecosystem reveals how small environmental shifts affect the present, and its melting glaciers warn of our future
+EXP: Antarctica's unspoiled geological archive and fragile biodiversity make it the ultimate scientific and philosophical classroom for humanity.
+---
+ID: ENG_CH16_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What comparison does Tishani Doshi draw between Crabeater seals on the Antarctic ice floes and stray dogs in India?
+A: Crabeater seals were stretching and sunning themselves on ice floes much like stray dogs do under the shade of a banyan tree
+B: Crabeater seals barked loudly at the ship just like street dogs
+C: Crabeater seals chased the students back onto the gangplank
+D: Crabeater seals lived inside wooden kennels built by scientists
+ANS: Crabeater seals were stretching and sunning themselves on ice floes much like stray dogs do under the shade of a banyan tree
+EXP: This relatable Indian simile bridges the exotic polar wilderness with the author's South Indian background, showing the universal harmony of living creatures.
+---
+ID: ENG_CH16_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the significance of the ship 'Akademik Shokalskiy' turning around at 65.55 degrees south?
+A: It had wedged itself into a thick white stretch of ice between the peninsula and Tadpole Island that prevented it from going any further south
+B: It ran out of fuel and drinking water
+C: A violent blizzard forced an emergency evacuation
+D: The students demanded to return home immediately
+ANS: It had wedged itself into a thick white stretch of ice between the peninsula and Tadpole Island that prevented it from going any further south
+EXP: Before turning back north, the captain seized this halt to let all 52 passengers walk on the metre-thick sea ice.
+---
+ID: ENG_CH16_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What questions remain open in the climate change debate according to Tishani Doshi?
+A: Will the West Antarctic ice sheet melt entirely? Will the Gulf Stream ocean current be disrupted? Will it be the end of the world as we know it? Maybe. Maybe not.
+B: Should Antarctica be divided into mining zones for industrial nations?
+C: Can humans build heated cities under the South Pole?
+D: Are penguins migrating permanently to the Sahara Desert?
+ANS: Will the West Antarctic ice sheet melt entirely? Will the Gulf Stream ocean current be disrupted? Will it be the end of the world as we know it? Maybe. Maybe not.
+EXP: Either way, Antarctica is a crucial element in this debate—not just because it has never sustained a human population, but because it holds half-million-year-old carbon records.
+---
+ID: ENG_CH16_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What hopeful realization stays with Tishani Doshi after spending two weeks with a bunch of idealistic teenagers in Antarctica?
+A: That a lot can happen in a million years, yet what a difference a single day makes—leaving her optimistic about the idealism of youth to save the planet
+B: That human beings are doomed and nothing can ever change
+C: That teenagers care only about video games and fashion
+D: That Antarctica will remain frozen forever regardless of pollution
+ANS: That a lot can happen in a million years, yet what a difference a single day makes—leaving her optimistic about the idealism of youth to save the planet
+EXP: The ending balances geological vastness ('a million years') with the immediate transformative power of awareness ('what a difference a day makes').
+---
+ID: ENG_CH16_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is an 'austral summer' as mentioned in the chapter?
+A: Summer in the Southern Hemisphere, during which Antarctica experiences 24-hour continuous daylight
+B: A rare winter storm that occurs once every century
+C: The rainy monsoon season in South India
+D: A scientific instrument used to measure ice thickness
+ANS: Summer in the Southern Hemisphere, during which Antarctica experiences 24-hour continuous daylight
+EXP: During the 24-hour austral summer light, a ubiquitous silence interrupted only by the occasional avalanche or calving ice sheet consecrates the place.
+---
+ID: ENG_CH16_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The title 'Journey to the End of the Earth' refers literally to the geographical ________ Pole (Antarctica) and figuratively to the brink of ecological survival.
+ANS: South
+EXP: The title carries both a literal geographical meaning and an urgent environmental warning.
+---
+ID: ENG_CH16_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The author compares walking in the endless white expanse of Antarctica to walking into a giant ________ ball devoid of any human markers.
+ANS: ping-pong
+EXP: This vivid simile captures the disorienting whiteness and absence of earthly scale.
+---
+ID: ENG_CH16_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The ubiquitous silence of Antarctica is interrupted only by an occasional avalanche or ________ ice sheet that consecrates the place.
+ANS: calving
+EXP: 'Calving' refers to the breaking off of huge chunks of ice from a glacier or ice shelf into the sea.
+---
+ID: ENG_CH16_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In Antarctica's simple ecosystem and lack of ________, researchers can easily study how little changes in the environment can have big repercussions.
+ANS: biodiversity
+EXP: Because Antarctica has very low biodiversity compared to tropical regions, ecological cause-and-effect relationships are remarkably clear.
+---

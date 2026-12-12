@@ -1,0 +1,290 @@
+ID: ENG_CH4_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of the story 'The Rattrap'?
+A: Selma Lagerlöf
+B: William Douglas
+C: Anees Jung
+D: Alphonse Daudet
+ANS: Selma Lagerlöf
+EXP: 'The Rattrap' is written by the Swedish author Selma Lagerlöf, the first woman to win the Nobel Prize in Literature.
+---
+ID: ENG_CH4_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: In which country is the story 'The Rattrap' set?
+A: Sweden
+B: France
+C: Norway
+D: England
+ANS: Sweden
+EXP: The story is set amidst the mines of Sweden, rich in iron ore, which figure largely in the history and legends of that country.
+---
+ID: ENG_CH4_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: According to the peddler's philosophical thought, what was the whole world like?
+A: A big rattrap
+B: A golden palace
+C: A deep ocean
+D: A peaceful garden
+ANS: A big rattrap
+EXP: The peddler struck upon the idea that the whole world with its lands, seas, cities, and villages was nothing but a big rattrap offering riches and joys as bait.
+---
+ID: ENG_CH4_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How much money did the peddler steal from the old crofter's pouch?
+A: Thirty kronor
+B: Fifty kronor
+C: Ten kronor
+D: Hundred kronor
+ANS: Thirty kronor
+EXP: The crofter proudly showed the peddler three wrinkled ten-kronor bills (thirty kronor in total) earned from selling cow's milk, which the peddler later stole.
+---
+ID: ENG_CH4_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What was the name of the ironworks where the peddler took shelter on a cold December evening?
+A: Ramsjö Ironworks
+B: Stockholm Steel Mill
+C: Uppsala Foundry
+D: Gothenburg Forge
+ANS: Ramsjö Ironworks
+EXP: Looking for warmth in the freezing December weather, the peddler entered the forge of Ramsjö Ironworks.
+---
+ID: ENG_CH4_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Whom did the ironmaster mistake the peddler for in the dim light of the forge?
+A: Captain von Stahle (an old regimental comrade)
+B: The village priest
+C: The owner of a rival iron mill
+D: His long-lost younger brother
+ANS: Captain von Stahle (an old regimental comrade)
+EXP: In the uncertain reflection from the furnace, the ironmaster mistook the ragged peddler for his old regimental acquaintance, Nils Olof (Captain von Stahle).
+---
+ID: ENG_CH4_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who persuaded the peddler to come to the manor house for Christmas Eve after he refused the ironmaster?
+A: Edla Willmansson (the ironmaster's daughter)
+B: The master blacksmith
+C: The old crofter
+D: The ironmaster's valet
+ANS: Edla Willmansson (the ironmaster's daughter)
+EXP: Edla Willmansson came to the forge with a valet carrying a big fur coat and persuaded the peddler with such compassion and friendliness that he agreed to go.
+---
+ID: ENG_CH4_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The peddler made small rattraps of ________ out of material he got by begging in the stores or at the big farms.
+ANS: wire
+EXP: Selling small wire rattraps was his main business, though it was not profitable, so he resorted to both begging and petty thievery.
+---
+ID: ENG_CH4_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The lonely old crofter played a card game called ________ with the peddler until bedtime.
+ANS: mjölis
+EXP: Happy to get someone to talk to in his loneliness, the crofter served porridge, shared tobacco, and played 'mjölis' with his guest.
+---
+ID: ENG_CH4_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Before leaving the manor house, the peddler left a small rattrap as a Christmas gift for Edla and signed his letter as ________.
+ANS: Captain von Stahle
+EXP: Treated with the dignity of a real captain by Edla, the peddler rose to that standard, returned the thirty kronor, and signed himself as Captain von Stahle.
+---
+ID: ENG_CH4_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did the peddler feel trapped in a forest after stealing the crofter's thirty kronor?
+A: He turned off the public highway into the woods to avoid being caught and lost his way in the confusing paths
+B: A bear chased him deep into the mountains
+C: He deliberately went into the woods to build a wooden cabin
+D: The crofter locked him inside a fenced forest
+ANS: He turned off the public highway into the woods to avoid being caught and lost his way in the confusing paths
+EXP: Afraid of walking on the public highway with stolen money, he entered a big and confusing forest where he walked in circles and realized he had let himself be fooled by bait.
+---
+ID: ENG_CH4_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did the peddler initially decline the ironmaster's invitation to go to the manor house?
+A: Because he had the stolen thirty kronor in his pocket and feared going to the manor house would be like throwing himself into the lion's den
+B: Because he was allergic to warm houses
+C: Because he had an urgent train to catch to Stockholm
+D: Because he disliked the ironmaster's daughter
+ANS: Because he had the stolen thirty kronor in his pocket and feared going to the manor house would be like throwing himself into the lion's den
+EXP: The peddler did not undeceive the ironmaster hoping to get a couple of kronor, but going home with him seemed far too risky with stolen money.
+---
+ID: ENG_CH4_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Edla Willmansson judge the peddler's real condition when she first saw him at the forge?
+A: She noticed his frightened eyes and deduced that he had either stolen something or escaped from jail
+B: She immediately recognized him as a wealthy nobleman in disguise
+C: She thought he was a famous Swedish poet
+D: She believed he was the new chief engineer of the mill
+ANS: She noticed his frightened eyes and deduced that he had either stolen something or escaped from jail
+EXP: Despite her father's belief that he was an educated captain, Edla's sharp observation told her he looked like a man hunted by fear, yet she treated him with kindness.
+---
+ID: ENG_CH4_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did the ironmaster react the next morning when he saw the peddler bathed, shaved, and dressed in good clothes in broad daylight?
+A: He realized his mistake, accused the peddler of dishonesty, and threatened to call the sheriff
+B: He laughed heartily and offered him a permanent job at the ironworks
+C: He apologized for mistaking him and gave him fifty kronor
+D: He immediately asked the peddler to marry Edla
+ANS: He realized his mistake, accused the peddler of dishonesty, and threatened to call the sheriff
+EXP: Seeing the stranger clearly in daylight, the ironmaster realized he was no old comrade and wanted to turn him out immediately.
+---
+ID: ENG_CH4_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Edla intercede on the peddler's behalf and insist that he stay for Christmas Eve?
+A: Because they had invited him and promised him Christmas cheer, and she felt it was wrong to chase away a poor man who had no place to feel welcome
+B: Because she needed someone to help clean the manor house
+C: Because she wanted to hand him over to the police herself
+D: Because she secretly knew he had stolen the crofter's money
+ANS: Because they had invited him and promised him Christmas cheer, and she felt it was wrong to chase away a poor man who had no place to feel welcome
+EXP: Edla's compassion made her argue that a man chased away everywhere should enjoy at least one day of peace with them in the whole year.
+---
+ID: ENG_CH4_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did the ironmaster and Edla learn that the peddler was a thief?
+A: At church the next morning, they heard that one of the old crofters of the ironworks had been robbed by a man selling rattraps
+B: The peddler confessed his crime during Christmas dinner
+C: The police arrived at the manor house with an arrest warrant
+D: The crofter came knocking at the manor door
+ANS: At church the next morning, they heard that one of the old crofters of the ironworks had been robbed by a man selling rattraps
+EXP: While attending the early Christmas service at church, they learned about the theft and feared the peddler had stolen all their silver spoons at home.
+---
+ID: ENG_CH4_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What did the peddler do most of the time during his stay at Ramsjö Manor on Christmas Eve?
+A: He slept soundly on the sofa and woke up only for meals
+B: He entertained guests by singing Swedish folk songs
+C: He repaired all the broken furniture in the house
+D: He secretly searched the rooms for silver spoons
+ANS: He slept soundly on the sofa and woke up only for meals
+EXP: Having never experienced safety and peace before, the peddler slept deeply as if he had not been able to sleep as quietly and safely for years.
+---
+ID: ENG_CH4_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The crofter hung his leather pouch containing three ten-kronor bills on a nail in the ________ frame.
+ANS: window
+EXP: When the crofter saw the peddler looked incredulous about his earnings, he took down the pouch from the window frame to prove it, unknowingly tempting the peddler.
+---
+ID: ENG_CH4_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: In his farewell letter to Edla, the peddler asked her to return the thirty kronor to the old man on the ________ who hangs his money pouch on the window frame as a bait for poor wanderers.
+ANS: roadside
+EXP: Through this request, the peddler acknowledged his guilt and sought to redeem himself completely.
+---
+ID: ENG_CH4_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Edla told the peddler at Christmas Eve that the suit he was wearing belonged to her father and he could keep it as a ________ present.
+ANS: Christmas
+EXP: She also assured him that if he wanted to spend next Christmas Eve in a place where he could rest in peace and be sure no evil would befall him, he would be welcomed back.
+---
+ID: ENG_CH4_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the central message or essential theme conveyed by Selma Lagerlöf in 'The Rattrap'?
+A: Essential goodness in a human being can be awakened through understanding, love, and dignified treatment
+B: Punishment and imprisonment are the only effective ways to reform criminals
+C: Material wealth is the sole source of peace and human dignity
+D: Strangers should never be trusted or given shelter in one's home
+ANS: Essential goodness in a human being can be awakened through understanding, love, and dignified treatment
+EXP: As highlighted in the text, Selma Lagerlöf's stories share the belief that human goodness can be awakened through empathy and respect—demonstrated by Edla transforming the cynical peddler.
+---
+ID: ENG_CH4_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did the peddler sign himself as 'Captain von Stahle' at the end of the story?
+A: Because Edla treated him as if he were a real captain, which gave him the moral strength to clear himself and rise above being a mere rattrap thief
+B: Because he wanted to trick the police into believing he was an army officer
+C: Because he had legally changed his name before leaving the manor
+D: Because he wanted to mock the ironmaster's poor eyesight
+ANS: Because Edla treated him as if he were a real captain, which gave him the moral strength to clear himself and rise above being a mere rattrap thief
+EXP: In his letter, he explicitly writes that since she was nice to him as if he were a captain, he wanted to be nice to her in return as if he were a real captain.
+---
+ID: ENG_CH4_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How does the crofter's hospitality differ from Edla Willmansson's hospitality in transforming the peddler?
+A: The crofter was hospitable out of loneliness and inadvertently tempted the peddler with his money, whereas Edla offered selfless, unconditional kindness even after knowing he was not a captain
+B: The crofter was rude and miserly, whereas Edla was strict and demanding
+C: The crofter gave him expensive clothes, whereas Edla gave him money
+D: There was no difference at all between their treatment of the peddler
+ANS: The crofter was hospitable out of loneliness and inadvertently tempted the peddler with his money, whereas Edla offered selfless, unconditional kindness even after knowing he was not a captain
+EXP: While the crofter's warmth was genuine, his pride in showing the thirty kronor acted as bait; Edla's grace and trust awakened the peddler's conscience.
+---
+ID: ENG_CH4_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did the peddler derive unwonted joy from thinking ill of the world as a rattrap?
+A: Because the world had never been kind to him, so imagining people who had let themselves be tempted to touch the bait gave him bitter amusement
+B: Because he earned huge profits selling rattraps to wealthy landlords
+C: Because he was writing a philosophical book on human greed
+D: Because the ironmaster paid him to entertain the workers
+ANS: Because the world had never been kind to him, so imagining people who had let themselves be tempted to touch the bait gave him bitter amusement
+EXP: To a lonely vagabond met with sour faces everywhere, thinking of others circling around the bait of wealth was a cherished pastime.
+---
+ID: ENG_CH4_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What drew the peddler out of his despair when he collapsed exhausted on the freezing forest floor?
+A: The regular thumping sound of hammer strokes from the nearby Ramsjö Ironworks
+B: The barking of the crofter's hunting dogs
+C: The ringing of church bells on Christmas morning
+D: The headlights of the ironmaster's carriage
+ANS: The regular thumping sound of hammer strokes from the nearby Ramsjö Ironworks
+EXP: Listening to the hard, regular thumping of the iron mill hammer gave him hope that people were nearby, enabling him to summon his remaining strength and reach the forge.
+---
+ID: ENG_CH4_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Which literary device is central to the entire structure of 'The Rattrap'?
+A: Extended metaphor (allegory)
+B: Dramatic monologue
+C: Personification of animals
+D: Blank verse
+ANS: Extended metaphor (allegory)
+EXP: The comparison of the world's material temptations to a rattrap with cheese and pork as bait serves as an extended metaphor throughout the narrative.
+---
+ID: ENG_CH4_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: When the peddler arrived at the Ramsjö forge, the master smith and his helper gave him only a casual, ________ glance without speaking a word.
+ANS: indifferent
+EXP: It was common for vagabonds to seek shelter near the warm forge in winter, so the blacksmiths barely noticed him.
+---
+ID: ENG_CH4_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: When the ironmaster threatened to call the sheriff, the peddler struck the table with his fist and warned that the day might come when the ironmaster himself would want to get a big piece of ________ and get caught in the world's rattrap.
+ANS: pork
+EXP: The peddler defended his philosophy boldly, reminding the ironmaster that anyone can fall prey to the temptations of the world.
+---
+ID: ENG_CH4_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Edla Willmansson is described as not at all pretty, but ________ and quite shy.
+ANS: modest
+EXP: Her genuine humility and gentle manner immediately won the peddler's confidence when she visited the forge.
+---
+ID: ENG_CH4_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: When Edla opened the package left by the peddler, she gave a little cry of joy upon finding a small rattrap and in it three wrinkled ________ bills.
+ANS: ten-kronor
+EXP: The rattrap present was a Christmas gift from a rat who would have been caught in this world's rattrap if he had not been raised to captain.
+---

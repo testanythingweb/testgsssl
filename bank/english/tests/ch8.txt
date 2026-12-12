@@ -1,0 +1,290 @@
+ID: ENG_CH8_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of the story 'Going Places'?
+A: A.R. Barton
+B: Christopher Silvester
+C: Asokamitran
+D: Selma Lagerlöf
+ANS: A.R. Barton
+EXP: 'Going Places' is written by A.R. Barton, a modern writer who explores adolescent fantasizing and hero-worship.
+---
+ID: ENG_CH8_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the central character (protagonist) of the story 'Going Places'?
+A: Sophie
+B: Jansie
+C: Edla
+D: Savita
+ANS: Sophie
+EXP: Sophie is an imaginative, daydreaming teenage girl from a lower-middle-class family who constantly weaves unrealistic fantasies.
+---
+ID: ENG_CH8_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is Sophie's realistic and practical classmate and friend?
+A: Jansie
+B: Mary
+C: Clara
+D: lucy
+ANS: Jansie
+EXP: Jansie is Sophie's practical, grounded friend who knows they are both earmarked for the biscuit factory after leaving school.
+---
+ID: ENG_CH8_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Which famous young Irish football prodigy does Sophie idolize and claim to have met?
+A: Danny Casey
+B: George Best
+C: Roy Keane
+D: David Beckham
+ANS: Danny Casey
+EXP: Danny Casey is the young Irish football wonder playing for United, whom Sophie's entire family admires and whom Sophie claims to have met at Royce's arcade.
+---
+ID: ENG_CH8_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Where were both Sophie and Jansie earmarked to work after finishing school?
+A: At the biscuit factory
+B: At a luxury boutique
+C: At a fashion magazine
+D: At a bank
+ANS: At the biscuit factory
+EXP: Because of their modest economic background, Jansie reminds Sophie that both of them are already earmarked for jobs at the local biscuit factory.
+---
+ID: ENG_CH8_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What is the name of Sophie's elder brother, who works as an apprentice mechanic?
+A: Geoff
+B: Derek
+C: Frank
+D: Tom
+ANS: Geoff
+EXP: Geoff is Sophie's quiet, introverted elder brother who left school three years ago and works as an apprentice mechanic on the far side of the city.
+---
+ID: ENG_CH8_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Which football club did Sophie's family enthusiastically support every Saturday?
+A: United
+B: Arsenal
+C: Liverpool
+D: Chelsea
+ANS: United
+EXP: Every Saturday, Sophie, her father, Derek, and Geoff made their weekly pilgrimage to watch United play.
+---
+ID: ENG_CH8_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Sophie dreamed of owning the most amazing ________ the city had ever seen, just like Mary Quant.
+ANS: boutique
+EXP: Sophie fantasized about opening a boutique—or becoming a manager, an actress, or a fashion designer—without having any money or realistic plan.
+---
+ID: ENG_CH8_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Sophie claimed she first met Danny Casey while looking at clothes in ________'s window in the arcade.
+ANS: Royce
+EXP: Sophie fabricated a detailed story for Geoff about meeting Danny Casey beside Royce's window in the arcade.
+---
+ID: ENG_CH8_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: Sophie waited in vain for Danny Casey on a wooden bench beneath a solitary ________ tree by the canal.
+ANS: elm
+EXP: Sitting on the wooden bench beneath the solitary elm tree beside the sheltered canal, Sophie experienced deep sadness when Danny Casey never came.
+---
+ID: ENG_CH8_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why was Sophie jealous of her elder brother Geoff's silence?
+A: Because she felt his silence hid an exciting, unknown world of interesting people and places from which she was excluded
+B: Because Geoff refused to share his pocket money with her
+C: Because Geoff was better at playing football than her
+D: Because their father praised Geoff for being silent
+ANS: Because she felt his silence hid an exciting, unknown world of interesting people and places from which she was excluded
+EXP: Words had to be prized out of Geoff like stones out of the ground, making Sophie impatient to enter the mysterious adult world he inhabited.
+---
+ID: ENG_CH8_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Sophie's father react when Geoff told him that Sophie had met Danny Casey?
+A: He looked at Sophie with disdain, dismissed it as another of her wild stories, and warned her that she would talk herself into a load of trouble
+B: He immediately congratulated Sophie and threw a party
+C: He rushed out to the arcade to meet Danny Casey himself
+D: He bought Sophie a new dress for her next date with Danny
+ANS: He looked at Sophie with disdain, dismissed it as another of her wild stories, and warned her that she would talk herself into a load of trouble
+EXP: Knowing Sophie's habit of inventing wild fantasies, her father refused to believe a single word of her story.
+---
+ID: ENG_CH8_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did Sophie feel a tightening in her throat when she saw her mother's crooked back over the sink?
+A: Because the harsh, cramped reality of her family's poverty clashed painfully with her glamorous daydreams
+B: Because her mother was scolding her loudly
+C: Because the kitchen was filled with thick smoke
+D: Because she had a sudden sore throat from the cold weather
+ANS: Because the harsh, cramped reality of her family's poverty clashed painfully with her glamorous daydreams
+EXP: The small steamy room, dirty washing piled in the corner, and her mother's weary, crooked back highlighted the stark gap between Sophie's dreams and her actual socioeconomic class.
+---
+ID: ENG_CH8_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What excuse did Sophie give Geoff for not having Danny Casey's autograph to show him?
+A: That neither she nor Danny Casey had any paper or a pen with them
+B: That Danny Casey refused to sign autographs for fans
+C: That she had lost the autograph paper on the bus
+D: That her younger brother Derek tore up the autograph
+ANS: That neither she nor Danny Casey had any paper or a pen with them
+EXP: To make her fabricated encounter sound plausible, Sophie invented the detail that neither of them had pen or paper, so Danny promised to meet her next week for an autograph.
+---
+ID: ENG_CH8_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why was Sophie horrified when she discovered that Jansie knew about her 'meeting' with Danny Casey?
+A: Because Jansie was nosey and could not keep a secret, and Sophie feared the whole neighbourhood would find out and her father would be furious
+B: Because Jansie was also secretly dating Danny Casey
+C: Because Jansie threatened to tell their school principal
+D: Because Sophie wanted to publish the story in a newspaper first
+ANS: Because Jansie was nosey and could not keep a secret, and Sophie feared the whole neighbourhood would find out and her father would be furious
+EXP: Sophie had trusted Geoff with her secret, not realizing Geoff had mentioned it to Jansie's brother Frank; Sophie desperately begged Jansie not to spread it around.
+---
+ID: ENG_CH8_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did Sophie reassure Jansie so that Jansie wouldn't suspect there was a romantic 'date' involved?
+A: She insisted she had only asked Danny Casey for an autograph for her younger brother Derek
+B: She claimed Danny Casey was her distant cousin from Ireland
+C: She said Jansie had misheard Frank's story
+D: She promised to take Jansie along to meet Danny Casey
+ANS: She insisted she had only asked Danny Casey for an autograph for her younger brother Derek
+EXP: Once Sophie explained it was just about getting an autograph for Derek, Jansie's curiosity subsided and she promised to keep it secret.
+---
+ID: ENG_CH8_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What did Sophie imagine as she walked along the canal toward her meeting spot with Danny Casey?
+A: She imagined Danny emerging from the shadows, feeling the pangs of doubt when he didn't appear, and fearing how people would mock her for making it up
+B: She planned how to tell her father that the whole story was a lie
+C: She decided to apply for a job at the biscuit factory immediately
+D: She met Jansie and Frank walking along the canal bank
+ANS: She imagined Danny emerging from the shadows, feeling the pangs of doubt when he didn't appear, and fearing how people would mock her for making it up
+EXP: Sophie had become so deeply absorbed in her own fantasy that she actually went to wait for him, experiencing genuine heartbreak when reality set in.
+---
+ID: ENG_CH8_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Sophie's younger brother ________ remarked sarcastically at the dinner table that Sophie thought money grew on trees.
+ANS: Derek
+EXP: Even Sophie's younger brother Derek saw through her impractical dreams of buying a boutique.
+---
+ID: ENG_CH8_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: Sophie dreamed of riding behind her brother Geoff on his motorcycle, wearing a yellow dress with a cape that flew out behind, to a world where people greeted them with ________.
+ANS: applause
+EXP: This vivid daydream shows Sophie's yearning for glamour, recognition, and escape from her mundane life.
+---
+ID: ENG_CH8_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: In the Saturday football match, Danny Casey scored the ________ goal for United, blending innocence and Irish genius.
+ANS: second
+EXP: United won two-nil, and Danny Casey's brilliant second goal filled Sophie with glowing pride and fueled her obsession.
+---
+ID: ENG_CH8_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What deeper psychological theme does A.R. Barton explore through Sophie's character in 'Going Places'?
+A: Adolescent fantasizing and hero-worship as an escape mechanism from socioeconomic limitations, and the inevitable pain when illusions collide with reality
+B: The importance of abandoning formal education to pursue a career in professional football
+C: How working-class families easily become wealthy through daydreaming
+D: The rivalry between English and Irish football clubs in the twentieth century
+ANS: Adolescent fantasizing and hero-worship as an escape mechanism from socioeconomic limitations, and the inevitable pain when illusions collide with reality
+EXP: Sophie's vivid imagination helps her cope with her bleak prospects, yet trapping herself in her own lies brings deep emotional distress and loneliness.
+---
+ID: ENG_CH8_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why does Sophie continue clinging to her fantasy of Danny Casey even after he fails to appear by the canal?
+A: Because admitting the truth would shatter her self-esteem and confirm everyone's mockery, so she retreats back into her comforting imaginary world
+B: Because she actually sees Danny Casey wave at her from across the canal
+C: Because Geoff promises to bring Danny Casey to their house on Sunday
+D: Because she receives a letter from Danny Casey apologizing for being late
+ANS: Because admitting the truth would shatter her self-esteem and confirm everyone's mockery, so she retreats back into her comforting imaginary world
+EXP: As she walks back past the pub and reaches the arcade, she once again pictures Danny Casey outside Royce's window, showing how deeply she prefers fantasy over harsh reality.
+---
+ID: ENG_CH8_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How do Sophie and Jansie act as literary foils (contrasting characters) to each other?
+A: Sophie is impulsive, romantic, and detached from reality, whereas Jansie is pragmatic, sensible, and accepts her social reality without illusions
+B: Sophie is wealthy and arrogant, whereas Jansie is poor and envious
+C: Sophie wants to work in a factory, whereas Jansie wants to become a Hollywood actress
+D: Sophie is quiet and secretive, whereas Jansie is loud and imaginative
+ANS: Sophie is impulsive, romantic, and detached from reality, whereas Jansie is pragmatic, sensible, and accepts her social reality without illusions
+EXP: A.R. Barton uses Jansie's grounded realism to highlight the extravagance and fragility of Sophie's daydreams.
+---
+ID: ENG_CH8_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the dual meaning of the title 'Going Places'?
+A: Literally visiting distant glamorous places, and idiomatically achieving great success in life—both of which remain mere fantasies for Sophie
+B: Travelling by train from London to Ireland every weekend
+C: Moving from one biscuit factory to another in search of higher wages
+D: Touring international stadiums as a sports journalist
+ANS: Literally visiting distant glamorous places, and idiomatically achieving great success in life—both of which remain mere fantasies for Sophie
+EXP: The idiomatic phrase 'going places' means rising to fame and success; ironically, Sophie goes nowhere in reality except inside her own mind.
+---
+ID: ENG_CH8_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why did Sophie choose her brother Geoff as the first person to confide her secret about Danny Casey?
+A: Because Geoff was quiet, rarely spoke, and represented the gateway to the glamorous outside world she longed to be part of
+B: Because Geoff was Danny Casey's personal mechanic
+C: Because Geoff promised to tell their father immediately
+D: Because Geoff gave her money whenever she told him stories
+ANS: Because Geoff was quiet, rarely spoke, and represented the gateway to the glamorous outside world she longed to be part of
+EXP: Sophie hoped that sharing an exciting secret with Geoff would win his admiration and bridge the distance between his mysterious adult life and hers.
+---
+ID: ENG_CH8_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What detail about Danny Casey's appearance did Sophie describe to Geoff to make her story convincing?
+A: That he had gentle, green eyes and was not as tall as one might think from watching him on the pitch
+B: That he had long blonde hair and wore a gold crown
+C: That he was over seven feet tall with a heavy beard
+D: That he wore glasses and walked with a wooden stick
+ANS: That he had gentle, green eyes and was not as tall as one might think from watching him on the pitch
+EXP: Sophie's sharp observational details—like his gentle green eyes and Irish accent—made Geoff half-believe her story at first.
+---
+ID: ENG_CH8_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Sophie's father celebrated United's victory by going down to the ________ to drink, while Sophie and Geoff went home.
+ANS: pub
+EXP: Later, when Sophie walked past the pub on her way back from the canal, she felt relieved to see her father's bicycle still propped against the wall, meaning he wasn't home yet.
+---
+ID: ENG_CH8_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Geoff warned Sophie that Danny Casey must have strings of ________ after him, trying to protect her from heartbreak.
+ANS: girls
+EXP: Although Geoff wanted to believe his sister, he sensibly cautioned her that a famous footballer wouldn't get serious about an ordinary girl.
+---
+ID: ENG_CH8_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: When Sophie's father reacted angrily to her claim about Danny Casey, he turned his head on his thick neck to look at her with an expression of ________.
+ANS: disdain
+EXP: His contemptuous look showed how tired he was of Sophie's habit of inventing tall tales.
+---
+ID: ENG_CH8_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: As Sophie sat waiting by the canal, she realized that knowing something is true and getting other people to ________ it are two completely different things.
+ANS: believe
+EXP: This reflection reveals how Sophie blurred the boundary between reality and imagination in her own mind.
+---

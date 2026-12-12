@@ -1,0 +1,290 @@
+ID: ENG_CH15_001
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who is the author of the satirical story 'The Tiger King'?
+A: Kalki (Ramaswamy Aiyer Krishnamurthy)
+B: Jack Finney
+C: Pearl S. Buck
+D: Tishani Doshi
+ANS: Kalki (Ramaswamy Aiyer Krishnamurthy)
+EXP: 'The Tiger King' is written by the renowned Tamil writer Kalki, who uses wit and sharp satire to mock autocratic rulers.
+---
+ID: ENG_CH15_002
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: Who was the 'Tiger King' in the story?
+A: The Maharaja of Pratibandapuram, Sir Jilani Jung Jung Bahadur
+B: The Dewan of Mysore
+C: The British Durai of Calcutta
+D: The Chief Astrologer of Delhi
+ANS: The Maharaja of Pratibandapuram, Sir Jilani Jung Jung Bahadur
+EXP: His Highness Jamedar-General, Khiledar-Major, Sata Vyaghra Samhari, Maharajadhiraja Visva Bhuvana Samrat Sir Jilani Jung Jung Bahadur was famously known as the Tiger King.
+---
+ID: ENG_CH15_003
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How old was the Crown Prince Jilani Jung Jung Bahadur when he first spoke clearly to the royal astrologers?
+A: Ten days old
+B: Ten months old
+C: Five years old
+D: Sixteen years old
+ANS: Ten days old
+EXP: In a miraculous scene that astounded everyone, the ten-day-old infant spoke in a clear squeaky voice, asking intelligent questions about the manner of his death.
+---
+ID: ENG_CH15_004
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What did the Chief Astrologer predict would be the cause of the Tiger King's death?
+A: A tiger (specifically the hundredth tiger)
+B: A venomous cobra
+C: A battle wound from a British rifle
+D: Drowning in a flooded river
+ANS: A tiger (specifically the hundredth tiger)
+EXP: The Chief Astrologer explained that because the prince was born in the hour of the Bull, and the Bull and the Tiger are enemies, his death would come from a tiger.
+---
+ID: ENG_CH15_005
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: At what age did the Crown Prince take over the rule of Pratibandapuram from the Court of Wards?
+A: Twenty years old
+B: Eighteen years old
+C: Twenty-five years old
+D: Sixteen years old
+ANS: Twenty years old
+EXP: Brought up by an English nanny, tutored in English by an Englishman, and drinking the milk of an English cow, he came of age at twenty and became Maharaja.
+---
+ID: ENG_CH15_006
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: How many tigers did the Maharaja vow to kill in order to disprove the astrologer's prophecy?
+A: One hundred tigers
+B: Fifty tigers
+C: Seventy tigers
+D: Five hundred tigers
+ANS: One hundred tigers
+EXP: The Chief Astrologer warned that the Maharaja might kill ninety-nine tigers in the same manner, but he must be very careful with the hundredth tiger.
+---
+ID: ENG_CH15_007
+TYPE: MCQ
+DIFFICULTY: EASY
+Q: What finally caused the death of the Tiger King?
+A: An infection caused by a tiny sliver from a poorly carved wooden toy tiger
+B: A fierce attack by a wild Bengal tiger in the jungle
+C: Poison mixed into his royal banquet by his Dewan
+D: A gunshot wound during a hunting expedition
+ANS: An infection caused by a tiny sliver from a poorly carved wooden toy tiger
+EXP: Ironically, after surviving ninety-nine real tigers, the Maharaja died from suppurating sores caused by a wooden toy tiger bought for his son's third birthday.
+---
+ID: ENG_CH15_008
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: When the infant prince heard the astrologer's prediction, he uttered the terrifying words, 'Let ________ beware!'
+ANS: tigers
+EXP: Instead of showing fear at the prophecy, the ten-day-old prince boldly challenged all tigers.
+---
+ID: ENG_CH15_009
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: The Maharaja issued a royal proclamation banning tiger hunting in Pratibandapuram by anyone except ________.
+ANS: himself (the Maharaja)
+EXP: If anyone dared to fling so much as a stone at a tiger, all their wealth and property would be confiscated.
+---
+ID: ENG_CH15_010
+TYPE: FILL_BLANK
+DIFFICULTY: EASY
+Q: To save his kingdom from a high-ranking British officer whom he refused permission to hunt tigers, the Maharaja sent fifty expensive ________ rings to the officer's wife.
+ANS: diamond
+EXP: Expecting the British lady ('duraisani') to choose one or two rings, the Maharaja lost three lakh rupees when she greedily kept all fifty.
+---
+ID: ENG_CH15_011
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did the Maharaja come in danger of losing his throne during his tiger-hunting campaign?
+A: He refused permission to a high-ranking British officer ('durai') who wanted to hunt tigers in Pratibandapuram or even just be photographed holding a gun beside a dead tiger
+B: He refused to pay annual taxes to the British Viceroy
+C: He insulted the British King during a ceremony in London
+D: He declared war against neighbouring British provinces
+ANS: He refused permission to a high-ranking British officer ('durai') who wanted to hunt tigers in Pratibandapuram or even just be photographed holding a gun beside a dead tiger
+EXP: The Maharaja stood firm because allowing one British officer would bring a flood of other officers wanting to hunt, leaving him with too few tigers to reach his target of hundred.
+---
+ID: ENG_CH15_012
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did the Maharaja decide to get married after killing seventy tigers?
+A: Because the tiger population in Pratibandapuram had become extinct, and he wanted to marry a princess from a royal state with a large tiger population
+B: Because his mother forced him to settle down and stop hunting
+C: Because the British government ordered him to marry an English princess
+D: Because he wanted a queen to help him rule the kingdom
+ANS: Because the tiger population in Pratibandapuram had become extinct, and he wanted to marry a princess from a royal state with a large tiger population
+EXP: He instructed his Dewan to draw up statistics of tiger populations in different native states and married a girl from a state rich in tigers, killing five or six tigers every time he visited his father-in-law.
+---
+ID: ENG_CH15_013
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did the Dewan arrange the hundredth tiger when none could be found in the forest and the Maharaja grew furious?
+A: He brought an old, weak tiger from the People's Park in Madras, kept it hidden in his house, and dragged it at midnight into the forest where the Maharaja was hunting
+B: He painted stripes on a large domestic cow and released it in the jungle
+C: He hired hunters from Africa to capture a tiger
+D: He dressed up in a tiger skin himself
+ANS: He brought an old, weak tiger from the People's Park in Madras, kept it hidden in his house, and dragged it at midnight into the forest where the Maharaja was hunting
+EXP: Fearing he would lose his job if the Maharaja's wrath wasn't pacified, the elderly Dewan and his aged wife shoved the exhausted tiger into their car and released it near the Maharaja's camp.
+---
+ID: ENG_CH15_014
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: What actually happened when the Maharaja shot at the hundredth tiger arranged by the Dewan?
+A: The bullet missed the tiger completely, and the old beast merely fainted from the loud shock of the bullet whizzing past
+B: The tiger died instantly from a direct shot through its heart
+C: The tiger leaped onto the Maharaja and injured his right arm
+D: The rifle jammed and failed to fire any bullet
+ANS: The bullet missed the tiger completely, and the old beast merely fainted from the loud shock of the bullet whizzing past
+EXP: After the Maharaja left in triumph, the hunters realized the tiger was still alive; afraid of losing their jobs if the Maharaja discovered he had missed, one hunter shot the tiger from a foot away.
+---
+ID: ENG_CH15_015
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did the Maharaja double the land tax on a hillside village near the end of his tiger hunt?
+A: Because after announcing a three-year tax exemption when news came of sheep disappearing, no tiger was found and the Maharaja felt the villagers had lied or hidden it
+B: Because the villagers refused to celebrate his birthday
+C: Because the village farmers had hunted a tiger secretly
+D: Because the royal treasury needed money to buy diamond rings
+ANS: Because after announcing a three-year tax exemption when news came of sheep disappearing, no tiger was found and the Maharaja felt the villagers had lied or hidden it
+EXP: This episode exposes the Maharaja's whimsical, tyrannical governance—rewarding or punishing subjects based solely on his personal obsession.
+---
+ID: ENG_CH15_016
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: Why did the shopkeeper quote a price of three hundred rupees for a wooden toy tiger worth only two annas and a quarter?
+A: Because he feared being punished under the rules of the Emergency if he quoted such a low price to the Maharaja
+B: Because the toy tiger was inlaid with pure gold and diamonds
+C: Because the toy tiger was imported from London
+D: Because he wanted to cheat the Maharaja out of his royal wealth
+ANS: Because he feared being punished under the rules of the Emergency if he quoted such a low price to the Maharaja
+EXP: Knowing the autocratic temperament of the ruler, the terrified shopkeeper pretended the rough wooden toy was an extremely rare masterpiece of craftsmanship.
+---
+ID: ENG_CH15_017
+TYPE: MCQ
+DIFFICULTY: MEDIUM
+Q: How did the three famous surgeons from Madras react after operating on the Maharaja's infected right hand?
+A: They came out of the theatre and announced, 'The operation was successful. The Maharaja is dead.'
+B: They declared that the Maharaja would live for another hundred years
+C: They blamed the wooden toy maker and arrested him
+D: They refused to perform the operation without extra fees
+ANS: They came out of the theatre and announced, 'The operation was successful. The Maharaja is dead.'
+EXP: Kalki uses dark, biting irony through the surgeons' absurd announcement, showing that the hundredth tiger—the wooden one—had finally taken its revenge.
+---
+ID: ENG_CH15_018
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The Chief Astrologer vowed to cut off his ________, crop his hair short, and become an insurance agent if the hundredth tiger did not kill the Maharaja.
+ANS: tuft
+EXP: This humorous vow reflects the astrologer's absolute confidence in his astrological prediction.
+---
+ID: ENG_CH15_019
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: When the Maharaja couldn't find the hundredth tiger, he ordered the Dewan to ________ the land tax forthwith.
+ANS: double
+EXP: His erratic abuse of power terrified even the Dewan, who warned that the people would become discontented and the state would fall prey to the Indian National Congress.
+---
+ID: ENG_CH15_020
+TYPE: FILL_BLANK
+DIFFICULTY: MEDIUM
+Q: The wooden toy tiger had been carved by an ________ carpenter, so its surface was rough with tiny slivers of wood standing up like quills.
+ANS: unskilled
+EXP: One of those tiny wooden slivers pierced the Maharaja's right hand while he was playing with his three-year-old son.
+---
+ID: ENG_CH15_021
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What is the central dramatic irony in Kalki's 'The Tiger King'?
+A: The Maharaja spends his entire life slaughtering ninety-nine fierce wild tigers to cheat death, yet misses the hundredth real tiger and is killed by a harmless wooden toy tiger
+B: The Chief Astrologer himself gets eaten by a tiger in the royal palace
+C: The British officer's wife returns all fifty diamond rings to the Maharaja
+D: The Maharaja spares all tigers and becomes a wildlife conservationist
+ANS: The Maharaja spends his entire life slaughtering ninety-nine fierce wild tigers to cheat death, yet misses the hundredth real tiger and is killed by a harmless wooden toy tiger
+EXP: Every measure the Maharaja takes to outsmart fate only leads him step by step toward the exact destiny foretold at his birth.
+---
+ID: ENG_CH15_022
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How does Kalki satirize the sycophancy and fear surrounding autocratic rulers in princely states?
+A: Ministers, hunters, shopkeepers, and even surgeons are so terrified of the Maharaja's wrath that they lie, stage fake hunts, overprice cheap toys, and speak absurdities
+B: All citizens openly revolt against the Maharaja and establish a democracy
+C: The Maharaja's ministers constantly advise him on wildlife ecology
+D: The court poets write honest critiques of the Maharaja's failures
+ANS: Ministers, hunters, shopkeepers, and even surgeons are so terrified of the Maharaja's wrath that they lie, stage fake hunts, overprice cheap toys, and speak absurdities
+EXP: Because no one dares tell the Maharaja that his bullet missed the hundredth tiger, he remains trapped in fatal overconfidence.
+---
+ID: ENG_CH15_023
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What ecological and ethical commentary is embedded within the humour of 'The Tiger King'?
+A: Human arrogance and ruthless slaughter can wipe out entire wildlife populations (causing tiger extinction in two kingdoms) for selfish ego
+B: Wild tigers pose an existential threat to human civilization and must be eliminated
+C: Royal hunting expeditions are the best way to boost state revenue
+D: Wooden toys should be banned across all Indian kingdoms
+ANS: Human arrogance and ruthless slaughter can wipe out entire wildlife populations (causing tiger extinction in two kingdoms) for selfish ego
+EXP: Beneath its comic tone, the story critiques mindless ecological destruction driven by human vanity and superstition.
+---
+ID: ENG_CH15_024
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: Why does Kalki introduce the story by comparing the Tiger King's courage to the Stuka bomber?
+A: To mockingly exaggerate the Maharaja's heroic image—claiming even a Stuka bomber would beat a hasty retreat from his story—setting a tone of mock-heroic satire
+B: To prove that World War II was fought in Pratibandapuram
+C: Because the Maharaja actually piloted German fighter planes
+D: To show that the Maharaja was terrified of airplanes
+ANS: To mockingly exaggerate the Maharaja's heroic image—claiming even a Stuka bomber would beat a hasty retreat from his story—setting a tone of mock-heroic satire
+EXP: From the very first paragraph, Kalki uses hyperbole and mock-epic humour to deflate royal pomposity.
+---
+ID: ENG_CH15_025
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: How did the Maharaja justify killing tigers in self-defence?
+A: By quoting the old saying, 'You may kill even a cow in self-defence,' arguing there could certainly be no objection to killing tigers in self-defence
+B: By claiming the British Viceroy ordered him to clear the forests
+C: By proving that tigers were eating all the royal diamonds
+D: By stating that astrologers had become rulers of the state
+ANS: By quoting the old saying, 'You may kill even a cow in self-defence,' arguing there could certainly be no objection to killing tigers in self-defence
+EXP: The Maharaja twisted a traditional proverb to rationalize a systematic campaign of aggression disguised as 'self-defence'.
+---
+ID: ENG_CH15_026
+TYPE: MCQ
+DIFFICULTY: HARD
+Q: What happened to the tiger population in the Maharaja's father-in-law's kingdom?
+A: The tiger farms ran dry even in his father-in-law's kingdom after the Maharaja killed twenty-nine more tigers there, bringing his tally to ninety-nine
+B: The tigers multiplied rapidly and attacked the wedding guests
+C: His father-in-law banned the Maharaja from ever visiting again
+D: The British army rescued all the tigers from his father-in-law's forests
+ANS: The tiger farms ran dry even in his father-in-law's kingdom after the Maharaja killed twenty-nine more tigers there, bringing his tally to ninety-nine
+EXP: Thus, his reckless hunting wiped out tigers in both Pratibandapuram and his in-laws' state, leaving just one elusive tiger needed to reach a hundred.
+---
+ID: ENG_CH15_027
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: In the Maharaja's reception hall, ninety-nine tiger ________ adorned the walls as trophies of his hunting obsession.
+ANS: skins
+EXP: The ninety-nine tiger skins hanging on the walls visually displayed his ruthless conquest over nature.
+---
+ID: ENG_CH15_028
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: The British officer's secretary sent word to the Dewan that the durai himself did not have to kill the tiger; the Maharaja could do the actual killing, and what was important to the durai was a ________ of himself holding the gun and standing over the tiger's carcass.
+ANS: photograph
+EXP: This detail satirizes the hollow vanity of colonial officers who cared more about status symbols than actual bravery.
+---
+ID: ENG_CH15_029
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Because the Maharaja spent ten years exclusively hunting tigers, his state affairs suffered until he had only one obsession—tallying ________ tigers.
+ANS: hundred
+EXP: For ten years, the Maharaja vowed he would attend to all other matters only after killing the hundred tigers.
+---
+ID: ENG_CH15_030
+TYPE: FILL_BLANK
+DIFFICULTY: HARD
+Q: Kalki's 'The Tiger King' is a sharp satire on the ________ (arrogance/hubris) of those in power who believe they can defy fate and nature.
+ANS: conceit (arrogance)
+EXP: The story demonstrates that blind pride and unchecked authority inevitably lead to downfall.
+---
