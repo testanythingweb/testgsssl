@@ -98,7 +98,6 @@ async function startExam() {
 
   let qs = await window.loadQuestions(selectedSubject, selectedChapters, level);
   
-  // अगर प्रश्न नहीं मिले तो एरर मैसेज
   if (!qs || qs.length === 0) {
     alert("इन अध्यायों में कोई प्रश्न नहीं मिला!\n\nसंभावित कारण:\n1. आपकी txt फाइल का नाम गलत है (उदा: ch1.txt होना चाहिए)।\n2. txt फाइल के अंदर का फॉर्मेट गलत है।\n3. चुने गए लेवल (Level) के प्रश्न उस फाइल में नहीं हैं।");
     btn.innerText = "🚀 परीक्षा शुरू करें";
@@ -194,10 +193,30 @@ function renderQuestion(index) {
     html += `<input type="text" placeholder="अपना उत्तर यहाँ लिखें..." value="${val}" oninput="saveAnswer(${index}, this.value)" style="padding:15px; font-size:1.1rem; width:100%; border:1px solid var(--border); border-radius:8px;">`;
   }
 
+  // 🔥 प्रैक्टिस मोड में सही/गलत दिखाने का लॉजिक
   if (examConfig.mode === 'PRACTICE' && studentAnswers[index] !== undefined) {
-    const isCorrect = (q.type === 'mcq') ? (studentAnswers[index] === q.answer) : (studentAnswers[index].toLowerCase().trim() === q.answer.toLowerCase().trim());
-    html += `<div style="margin-top:15px; padding:10px; border-radius:8px; background:${isCorrect ? '#dcfce7' : '#fee2e2'}; color:${isCorrect ? '#166534' : '#991b1b'}; font-weight:600;">
-      <strong>${isCorrect ? '✅ सही उत्तर!' : '❌ गलत उत्तर।'}</strong> सही उत्तर है: ${q.answer}
+    let isCorrect = false;
+    const uAns = studentAnswers[index];
+    const cAns = q.answer;
+    
+    if (q.type === 'mcq') {
+      // MCQ के लिए: चुना गया विकल्प (A, B, C, D) सही उत्तर से मिलाना
+      // लेकिन फाइल में उत्तर कभी 'A' होता है, तो कभी पूरा विकल्प (जैसे 'हरिवंशराय बच्चन')
+      // इसलिए हम चेक करेंगे कि सही उत्तर 'A' है या पूरा टेक्स्ट
+      if (cAns.length === 1 && cAns >= 'A' && cAns <= 'D') {
+        isCorrect = (uAns === cAns);
+      } else {
+        const selectedOptionText = q.options[letterToIndex(uAns)];
+        isCorrect = (selectedOptionText === cAns);
+      }
+    } else {
+      // Fill in the blanks के लिए
+      isCorrect = (uAns.toLowerCase().trim() === cAns.toLowerCase().trim());
+    }
+
+    html += `<div style="margin-top:15px; padding:15px; border-radius:8px; background:${isCorrect ? '#dcfce7' : '#fee2e2'}; color:${isCorrect ? '#166534' : '#991b1b'}; border-left: 4px solid ${isCorrect ? 'var(--success)' : 'var(--danger)'};">
+      <strong style="font-size:1.1rem;">${isCorrect ? '✅ सही उत्तर!' : '❌ गलत उत्तर।'}</strong>
+      <div style="margin-top:5px;">सही उत्तर है: <strong>${cAns}</strong></div>
     </div>`;
   }
 
@@ -206,9 +225,15 @@ function renderQuestion(index) {
   document.getElementById('nextBtn').innerText = (index === allQuestions.length - 1) ? 'अंतिम' : 'अगला ▶';
 }
 
+// Helper: A को 0, B को 1 बनाने के लिए
+function letterToIndex(letter) {
+  return letter.charCodeAt(0) - 65;
+}
+
 function saveAnswer(qIndex, value) {
   studentAnswers[qIndex] = value;
   renderPallet(); 
+  // 🔥 प्रैक्टिस मोड में उत्तर देते ही तुरंत रिजल्ट दिखाएं
   if (examConfig.mode === 'PRACTICE') renderQuestion(qIndex); 
 }
 
@@ -254,7 +279,20 @@ function confirmSubmit(isAuto = false) {
   let score = 0;
   const review = allQuestions.map((q, i) => {
     const uAns = studentAnswers[i] || '';
-    let isCorrect = (q.type === 'mcq') ? (uAns === q.answer) : (uAns.trim().toLowerCase() === q.answer.trim().toLowerCase());
+    let isCorrect = false;
+    
+    if (q.type === 'mcq') {
+      const cAns = q.answer;
+      if (cAns.length === 1 && cAns >= 'A' && cAns <= 'D') {
+        isCorrect = (uAns === cAns);
+      } else {
+        const selectedOptionText = q.options[letterToIndex(uAns)];
+        isCorrect = (selectedOptionText === cAns);
+      }
+    } else {
+      isCorrect = (uAns.trim().toLowerCase() === q.answer.trim().toLowerCase());
+    }
+
     if (isCorrect) score++;
     return { ...q, userAnswer: uAns, isCorrect };
   });
