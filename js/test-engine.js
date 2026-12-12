@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   // chapters.json लोड करें
   try {
-    const res = await fetch('data/chapters.json');
+    const res = await fetch('../data/chapters.json');
     chaptersData = await res.json();
     renderSubjects();
     

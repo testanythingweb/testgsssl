@@ -6,49 +6,81 @@
   <title>रा.उ.मा.वि. लछड़सर - होम</title>
   <link rel="stylesheet" href="css/styles.css">
   <style>
-    .hero { text-align: center; padding: 40px 20px; background: linear-gradient(135deg, #0b1120, #1e293b); color: white; border-radius: var(--radius); margin-bottom: 20px; }
-    .hero h1 { font-size: 2rem; margin-bottom: 10px; }
-    .hero p { color: #94a3b8; font-size: 1.1rem; }
+    .hero { 
+      text-align: center; padding: 60px 20px; 
+      background: linear-gradient(135deg, #0b1120, #1e293b); 
+      color: white; border-radius: var(--radius); margin-bottom: 30px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { font-size: 2.2rem; margin-bottom: 15px; font-weight: 700; }
+    .hero p { color: #94a3b8; font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+    .nav-action-container { margin-top: 30px; }
   </style>
 </head>
 <body>
-  <div class="app-container">
-    <div class="main-content" id="mainContent" style="margin-left: 0;"> <!-- होम पेज पर साइडबार ऑप्शनल है, यहाँ फुल व्यू रखा है -->
+  <div class="app-container" style="justify-content: center;">
+    <!-- होम पेज पर साइडबार नहीं दिखेगा, ताकि यह फुल स्क्रीन दिखे -->
+    <div class="main-content" id="mainContent" style="margin-left: 0; max-width: 1200px; width: 100%;">
 
+      <!-- हीरो सेक्शन -->
       <div class="hero">
         <h1>🎓 राजकीय उच्च माध्यमिक विद्यालय, लछड़सर</h1>
-        <p>कक्षा 12 - ऑनलाइन अध्ययन एवं परीक्षा पोर्टल</p>
-        <div style="margin-top: 20px;">
-          <a href="login.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 12px 24px;">लॉगिन करें / शुरू करें 🚀</a>
+        <p>कक्षा 12 का ऑनलाइन अध्ययन, टेस्ट और प्रैक्टिस पोर्टल। अपनी तैयारी को अगले स्तर पर ले जाएँ।</p>
+        
+        <!-- यहाँ बटन ऑटोमैटिक बदलेगा -->
+        <div class="nav-action-container" id="navActionBtn">
+          <a href="login.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 14px 30px;">लॉगिन करें / शुरू करें 🚀</a>
         </div>
       </div>
 
+      <!-- फीचर्स ग्रिड -->
       <div class="grid-2">
         <div class="card" style="text-align:center;">
-          <h3>📝 टेस्ट और प्रैक्टिस</h3>
-          <p style="color:var(--muted); margin-bottom: 15px;">विषय और अध्याय चुनकर अपनी तैयारी परखें।</p>
-          <a href="test.html" class="btn btn-outline btn-block">टेस्ट शुरू करें</a>
+          <div style="font-size: 3rem; margin-bottom: 10px;">📝</div>
+          <h3>टेस्ट और प्रैक्टिस</h3>
+          <p style="color:var(--muted); margin-bottom: 20px;">विषय और अध्याय चुनकर अपनी तैयारी परखें।</p>
+          <a href="student/test.html" class="btn btn-outline btn-block">टेस्ट शुरू करें</a>
         </div>
+        
         <div class="card" style="text-align:center;">
-          <h3>📊 मेरा डैशबोर्ड</h3>
-          <p style="color:var(--muted); margin-bottom: 15px;">अपने पिछले परिणाम और प्रगति देखें।</p>
-          <a href="dashboard.html" class="btn btn-outline btn-block">डैशबोर्ड देखें</a>
+          <div style="font-size: 3rem; margin-bottom: 10px;">📊</div>
+          <h3>मेरा डैशबोर्ड</h3>
+          <p style="color:var(--muted); margin-bottom: 20px;">अपने पिछले परिणाम और प्रगति देखें।</p>
+          <a href="student/dashboard.html" class="btn btn-outline btn-block">डैशबोर्ड देखें</a>
         </div>
+        
         <div class="card" style="text-align:center;">
-          <h3>📌 सूचना पट्ट</h3>
-          <p style="color:var(--muted); margin-bottom: 15px;">स्कूल की नई घोषणाएं और अपडेट्स।</p>
-          <a href="notices.html" class="btn btn-outline btn-block">सूचनाएं देखें</a>
+          <div style="font-size: 3rem; margin-bottom: 10px;">📌</div>
+          <h3>सूचना पट्ट</h3>
+          <p style="color:var(--muted); margin-bottom: 20px;">स्कूल की नई घोषणाएं और अपडेट्स।</p>
+          <a href="student/notices.html" class="btn btn-outline btn-block">सूचनाएं देखें</a>
         </div>
+        
         <div class="card" style="text-align:center;">
-          <h3>📢 सुझाव / रिपोर्ट</h3>
-          <p style="color:var(--muted); margin-bottom: 15px;">प्रश्न जोड़ें या एडमिन से संपर्क करें।</p>
-          <a href="report.html" class="btn btn-outline btn-block">अनुरोध भेजें</a>
+          <div style="font-size: 3rem; margin-bottom: 10px;">📢</div>
+          <h3>सुझाव / रिपोर्ट</h3>
+          <p style="color:var(--muted); margin-bottom: 20px;">प्रश्न जोड़ें या एडमिन से संपर्क करें।</p>
+          <a href="student/report.html" class="btn btn-outline btn-block">अनुरोध भेजें</a>
         </div>
       </div>
 
     </div>
   </div>
 
-  <!-- app.js को इस्तेमाल नहीं कर रहे ताकि साइडबार न आए, सीधा लिंक दे रहे हैं -->
+  <script>
+    // यह स्क्रिप्ट चेक करेगी कि यूजर लॉगिन है या नहीं
+    document.addEventListener('DOMContentLoaded', () => {
+      const role = localStorage.getItem('gsssl_role');
+      const btnContainer = document.getElementById('navActionBtn');
+      
+      if (role === 'student' || role === 'teacher' || role === 'admin') {
+        let dashUrl = 'student/dashboard.html';
+        if (role === 'admin') dashUrl = 'admin/index.html';
+        if (role === 'teacher') dashUrl = 'teacher/index.html';
+
+        btnContainer.innerHTML = `<a href="${dashUrl}" class="btn btn-primary" style="font-size: 1.1rem; padding: 14px 30px;">मेरा डैशबोर्ड 🚀</a>`;
+      }
+    });
+  </script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 // js/questions-loader.js
 
-const BANK_BASE = 'bank';
+const BANK_BASE = '../bank';
 
 /**
  * txt फ़ाइल पढ़ें और प्रश्न सूची में पार्स करें

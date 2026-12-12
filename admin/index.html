@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>एडमिन पैनल - GSSSL</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+      
+      <div class="card" style="background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; border: none;">
+        <h2>👑 मास्टर एडमिन डैशबोर्ड</h2>
+        <p style="margin-top: 10px; opacity: 0.9;">यहाँ से आप पूरे सिस्टम को कंट्रोल कर सकते हैं।</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card" style="text-align:center; border-top: 4px solid var(--accent);">
+          <h3>कुल छात्र</h3>
+          <div style="font-size:2.5rem; font-weight:800; color:var(--accent);" id="totalStudents">0</div>
+        </div>
+        <div class="card" style="text-align:center; border-top: 4px solid var(--success);">
+          <h3>कुल टेस्ट</h3>
+          <div style="font-size:2.5rem; font-weight:800; color:var(--success);" id="totalTests">0</div>
+        </div>
+        <div class="card" style="text-align:center; border-top: 4px solid var(--warn);">
+          <h3>कुल टीचर्स</h3>
+          <div style="font-size:2.5rem; font-weight:800; color:var(--warn);" id="totalTeachers">0</div>
+        </div>
+        <div class="card" style="text-align:center; border-top: 4px solid var(--danger);">
+          <h3>नए फीडबैक</h3>
+          <div style="font-size:2.5rem; font-weight:800; color:var(--danger);" id="totalFeedbacks">0</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <script src="../js/app.js"></script>
+</body>
+</html>
