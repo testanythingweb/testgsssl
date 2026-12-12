@@ -4,12 +4,11 @@ const BANK_BASE = '../bank';
 
 /**
  * txt फ़ाइल पढ़ें और प्रश्न सूची में पार्स करें
- * @param {string} subject - विषय key (physics, chemistry...)
- * @param {string} chapterId - अध्याय संख्या (1, 2...)
- * @returns {Promise<Array>} प्रश्न सूची
  */
 async function loadQuestionsFromTxt(subject, chapterId) {
-  const url = `${BANK_BASE}/${subject}/tests/chapter${chapterId}.txt`;
+  // 🔥 यहाँ हमने 'chapter' की जगह 'ch' कर दिया है ताकि ch1.txt पढ़ी जा सके
+  const url = `${BANK_BASE}/${subject}/tests/ch${chapterId}.txt`;
+  
   try {
     const res = await fetch(url);
     if (!res.ok) {
@@ -33,7 +32,7 @@ function parseQuestionText(text) {
 
   for (const block of blocks) {
     const lines = block.split('\n').map(l => l.trim()).filter(l => l.length > 0);
-    if (lines.length < 2) continue;
+    if (lines.length < 3) continue;
 
     // पहली पंक्ति से प्रकार और कठिनाई स्तर पार्स करें
     const headerMatch = lines[0].match(/\[(MCQ|FILL)\]\s*\[(EASY|MEDIUM|HARD)\]/i);
@@ -42,14 +41,16 @@ function parseQuestionText(text) {
     const type = headerMatch[1].toUpperCase() === 'MCQ' ? 'mcq' : 'fill';
     const level = headerMatch[2].toUpperCase();
 
-    // प्रश्न और उत्तर निकालें
+    let questionId = ''; 
     let questionText = '';
     const options = [];
     let answer = '';
 
     for (let i = 1; i < lines.length; i++) {
       const line = lines[i];
-      if (line.startsWith('Q:')) {
+      if (line.startsWith('ID:')) {
+        questionId = line.substring(3).trim();
+      } else if (line.startsWith('Q:')) {
         questionText = line.substring(2).trim();
       } else if (line.match(/^[A-D]\)/)) {
         options.push(line.substring(2).trim());
@@ -61,6 +62,7 @@ function parseQuestionText(text) {
     if (!questionText || !answer) continue;
 
     questions.push({
+      id: questionId || `AUTO_${subject}_${chapterId}_${Math.random()}`, 
       type,
       level,
       question: questionText,
@@ -72,7 +74,7 @@ function parseQuestionText(text) {
 }
 
 /**
- * एक से अधिक अध्यायों से प्रश्न लोड और मर्ज करें, फिर कठिनाई स्तर के अनुसार फ़िल्टर करें
+ * एक से अधिक अध्यायों से प्रश्न लोड और मर्ज करें
  */
 async function loadQuestions(subject, chapterIds, level) {
   const all = [];
@@ -80,13 +82,11 @@ async function loadQuestions(subject, chapterIds, level) {
     const qs = await loadQuestionsFromTxt(subject, cid);
     all.push(...qs);
   }
-  // कठिनाई स्तर फ़िल्टर (यदि 'ALL' है तो सभी रखें)
   if (level && level !== 'ALL') {
     return all.filter(q => q.level === level);
   }
   return all;
 }
 
-// निर्यात करें (वैश्विक रूप में उपयोग के लिए)
 window.loadQuestions = loadQuestions;
 window.loadQuestionsFromTxt = loadQuestionsFromTxt;

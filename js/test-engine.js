@@ -37,17 +37,16 @@ function renderSubjects() {
     const div = document.createElement('div');
     div.className = 'subject-card';
     
-    // अगर किसी कारण पहले से सेलेक्टेड है (वैसे यहाँ नहीं होगा, पर सेफ्टी के लिए)
     if (selectedSubject === key) div.classList.add('selected');
 
     div.innerHTML = `<h3 style="margin-bottom:5px; color:var(--accent);">${sub.hi}</h3><p style="font-size:0.9rem; color:var(--muted);">${sub.en}</p>`;
     
     div.onclick = () => {
-      // 1. सभी से 'selected' क्लास हटाएं
+      // सभी से 'selected' क्लास हटाएं
       document.querySelectorAll('.subject-card').forEach(c => c.classList.remove('selected'));
-      // 2. जिस पर क्लिक किया उसे 'selected' क्लास दें
+      // जिस पर क्लिक किया उसे 'selected' क्लास दें
       div.classList.add('selected');
-      // 3. वेरिएबल सेव करें और बटन चालू करें
+      // वेरिएबल सेव करें और बटन चालू करें
       selectedSubject = key;
       document.getElementById('btnStep1').disabled = false;
     };
@@ -94,7 +93,7 @@ function selectAllChapters(select) {
   document.querySelectorAll('.chapter-card input').forEach(cb => cb.checked = select);
 }
 
-// --- STEP 3: START EXAM ---
+// --- STEP 3: START EXAM (स्मार्ट रैंडम और रिपीट रोकने का लॉजिक) ---
 async function startExam() {
   const btn = document.querySelector('#step3 .btn-success');
   btn.innerText = "लोड हो रहा है...";
@@ -107,7 +106,7 @@ async function startExam() {
 
   examConfig = { subject: selectedSubject, chapters: selectedChapters, level, mode, timeLimit };
 
-  // प्रश्न लोड करें
+  // 1. प्रश्न लोड करें
   let qs = await window.loadQuestions(selectedSubject, selectedChapters, level);
   
   if (!qs || qs.length === 0) {
@@ -117,11 +116,43 @@ async function startExam() {
     return;
   }
 
-  qs = qs.sort(() => Math.random() - 0.5).slice(0, qCount);
-  allQuestions = qs;
+  // 2. रिपीट रोकने का लॉजिक (Local Storage से पिछले टेस्ट के ID लाएं)
+  const pastIds = JSON.parse(localStorage.getItem('gsssl_past_questions') || '[]');
+  
+  // जो प्रश्न पहले आ चुके हैं, उन्हें अलग करें
+  let newQs = qs.filter(q => !pastIds.includes(q.id));
+  let oldQs = qs.filter(q => pastIds.includes(q.id));
+
+  // 3. रैंडमाइजेशन फंक्शन (Fisher-Yates Shuffle)
+  function shuffle(array) {
+    for (let i = array.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [array[i], array[j]] = [array[j], array[i]];
+    }
+    return array;
+  }
+
+  // पहले नए प्रश्नों को शफल करें, फिर पुराने को
+  newQs = shuffle(newQs);
+  oldQs = shuffle(oldQs);
+
+  // नए और पुराने प्रश्नों को मिलाकर काउंट के हिसाब से काटें (नए प्रश्नों को प्राथमिकता)
+  let finalQs = [...newQs, ...oldQs].slice(0, qCount);
+  
+  // 4. अब इस टेस्ट के प्रश्नों के ID को localStorage में सेव करें
+  const currentIds = finalQs.map(q => q.id);
+  let updatedPastIds = [...new Set([...pastIds, ...currentIds])];
+  
+  // अगर लिस्ट बहुत बड़ी हो जाए (500 से ज्यादा), तो पुराने वाले हटा दें
+  if (updatedPastIds.length > 500) updatedPastIds = updatedPastIds.slice(-500);
+  
+  localStorage.setItem('gsssl_past_questions', JSON.stringify(updatedPastIds));
+
+  allQuestions = finalQs;
   currentQIndex = 0;
   studentAnswers = {};
   
+  // UI बदलें
   document.getElementById('setupSection').style.display = 'none';
   document.getElementById('examSection').style.display = 'block';
   document.getElementById('exSubjectName').innerText = chaptersData[selectedSubject].hi;
@@ -182,6 +213,7 @@ function renderQuestion(index) {
     html += `<input type="text" placeholder="अपना उत्तर यहाँ लिखें..." value="${val}" oninput="saveAnswer(${index}, this.value)" style="padding:15px; font-size:1.1rem;">`;
   }
 
+  // Practice Mode Logic
   if (examConfig.mode === 'PRACTICE' && studentAnswers[index] !== undefined) {
     const isCorrect = (q.type === 'mcq') ? (studentAnswers[index] === q.answer) : (studentAnswers[index].toLowerCase().trim() === q.answer.toLowerCase().trim());
     html += `<div style="margin-top:15px; padding:10px; border-radius:8px; background:${isCorrect ? '#dcfce7' : '#fee2e2'}; color:${isCorrect ? '#166534' : '#991b1b'};">
@@ -190,6 +222,7 @@ function renderQuestion(index) {
   }
 
   box.innerHTML = html;
+
   document.getElementById('prevBtn').disabled = (index === 0);
   document.getElementById('nextBtn').innerText = (index === allQuestions.length - 1) ? 'अंतिम' : 'अगला ▶';
 }
@@ -237,6 +270,7 @@ function submitExam(isAuto = false) {
     timeTaken: (examConfig.timeLimit * 60) - timeLeft, reviewData: review, mode: examConfig.mode
   };
 
+  // रिजल्ट को सेशन में सेव करें और रिजल्ट पेज पर भेजें
   sessionStorage.setItem('gsssl_current_result', JSON.stringify(finalResult));
   window.location.href = 'result.html';
 }

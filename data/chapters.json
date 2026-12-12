@@ -14,9 +14,9 @@
       { "id": 9, "hi": "किरण प्रकाशिकी एवं प्रकाशीय यंत्र", "en": "Ray Optics and Optical Instruments" },
       { "id": 10, "hi": "तरंग प्रकाशिकी", "en": "Wave Optics" },
       { "id": 11, "hi": "विकिरण तथा द्रव्य की द्वैत प्रकृति", "en": "Dual Nature of Radiation and Matter" },
-      { "id": 12, "hi": "परमाणु एवं नाभिक", "en": "Atoms and Nuclei" },
-      { "id": 13, "hi": "अर्धचालक इलेक्ट्रॉनिकी", "en": "Semiconductor Electronics" },
-      { "id": 14, "hi": "संचार व्यवस्था", "en": "Communication Systems" }
+      { "id": 12, "hi": "परमाणु", "en": "Atoms" },
+      { "id": 13, "hi": "नाभिक", "en": "Nuclei" },
+      { "id": 14, "hi": "अर्धचालक इलेक्ट्रॉनिकी", "en": "Semiconductor Electronics" }
     ]
   },
   "chemistry": {
@@ -29,7 +29,7 @@
       { "id": 4, "hi": "d एवं f ब्लॉक के तत्व", "en": "The d- and f-Block Elements" },
       { "id": 5, "hi": "उपसहसंयोजन यौगिक", "en": "Coordination Compounds" },
       { "id": 6, "hi": "हैलोऐल्केन तथा हैलोऐरीन", "en": "Haloalkanes and Haloarenes" },
-      { "id": 7, "hi": "ऐल्कोहल, फीनॉल और ईथर", "en": "Alcohols, Phenols and Ethers" },
+      { "id": 7, "hi": "ऐल्कोहॉल, फीनॉल और ईथर", "en": "Alcohols, Phenols and Ethers" },
       { "id": 8, "hi": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल", "en": "Aldehydes, Ketones and Carboxylic Acids" },
       { "id": 9, "hi": "ऐमीन", "en": "Amines" },
       { "id": 10, "hi": "जैव अणु", "en": "Biomolecules" }
@@ -58,20 +58,24 @@
     "hi": "हिन्दी",
     "en": "Hindi",
     "chapters": [
-      { "id": 1, "hi": "आत्मपरिचय / एक गीत", "en": "Atmaparichay / Ek Geet" },
+      { "id": 1, "hi": "आत्मपरिचय / दिन जल्दी-जल्दी ढलता है", "en": "Atmaparichay / Din Jaldi-Jaldi Dhalta Hai" },
       { "id": 2, "hi": "पतंग", "en": "Patang" },
-      { "id": 3, "hi": "कवितावली", "en": "Kavitavali" },
-      { "id": 4, "hi": "रुबाइयाँ / गज़लें", "en": "Rubaiyan / Ghazals" },
-      { "id": 5, "hi": "छोटा मेरा खेत", "en": "Chhota Mera Khet" },
+      { "id": 3, "hi": "कविता के बहाने / बात सीधी थी पर", "en": "Kavita Ke Bahane / Baat Seedhi Thi Par" },
+      { "id": 4, "hi": "कैमरे में बंद अपाहिज", "en": "Camera Mein Band Apahij" },
+      { "id": 5, "hi": "उषा", "en": "Usha" },
       { "id": 6, "hi": "बादल राग", "en": "Badal Raag" },
-      { "id": 7, "hi": "उषा", "en": "Usha" },
-      { "id": 8, "hi": "बात सीधी थी पर", "en": "Baat Seedhi Thi Par" },
-      { "id": 9, "hi": "कैमरे में बंद अपाहिज", "en": "Camera Mein Band Apahij" },
-      { "id": 10, "hi": "सहर्ष स्वीकारा है", "en": "Saharsh Swikara Hai" },
-      { "id": 11, "hi": "जूठन", "en": "Joothan" },
-      { "id": 12, "hi": "अतीत में दबे पाँव", "en": "Ateet Mein Dabe Paon" },
-      { "id": 13, "hi": "डायरी के पन्ने", "en": "Diary Ke Panne" },
-      { "id": 14, "hi": "सिल्वर वैडिंग", "en": "Silver Wedding" }
+      { "id": 7, "hi": "कवितावली / लक्ष्मण-मूर्च्छा और राम का विलाप", "en": "Kavitavali / Lakshman-Murchha Aur Ram Ka Vilap" },
+      { "id": 8, "hi": "रुबाइयाँ", "en": "Rubaiyan" },
+      { "id": 9, "hi": "छोटा मेरा खेत / बगुलों के पंख", "en": "Chhota Mera Khet / Bagulon Ke Pankh" },
+      { "id": 10, "hi": "भक्तिन", "en": "Bhaktin" },
+      { "id": 11, "hi": "बाज़ार दर्शन", "en": "Bazar Darshan" },
+      { "id": 12, "hi": "काले मेघा पानी दे", "en": "Kale Megha Pani De" },
+      { "id": 13, "hi": "पहलवान की ढोलक", "en": "Pahalwan Ki Dholak" },
+      { "id": 14, "hi": "शिरीष के फूल", "en": "Shirish Ke Phool" },
+      { "id": 15, "hi": "श्रम विभाजन और जाति-प्रथा / मेरी कल्पना का आदर्श समाज", "en": "Shram Vibhajan Aur Jati-Pratha" },
+      { "id": 16, "hi": "सिल्वर वैडिंग", "en": "Silver Wedding" },
+      { "id": 17, "hi": "जूझ", "en": "Joojh" },
+      { "id": 18, "hi": "अतीत में दबे पाँव", "en": "Ateet Mein Dabe Paon" }
     ]
   },
   "english": {
@@ -83,16 +87,20 @@
       { "id": 3, "hi": "Deep Water", "en": "Deep Water" },
       { "id": 4, "hi": "The Rattrap", "en": "The Rattrap" },
       { "id": 5, "hi": "Indigo", "en": "Indigo" },
-      { "id": 6, "hi": "My Mother at Sixty-six", "en": "My Mother at Sixty-six" },
-      { "id": 7, "hi": "An Elementary School Classroom", "en": "An Elementary School Classroom" },
-      { "id": 8, "hi": "Keeping Quiet", "en": "Keeping Quiet" },
-      { "id": 9, "hi": "A Thing of Beauty", "en": "A Thing of Beauty" },
-      { "id": 10, "hi": "The Third Level", "en": "The Third Level" },
-      { "id": 11, "hi": "The Tiger King", "en": "The Tiger King" },
-      { "id": 12, "hi": "Journey to the End of the Earth", "en": "Journey to the End of the Earth" },
-      { "id": 13, "hi": "The Enemy", "en": "The Enemy" },
-      { "id": 14, "hi": "On the Face of It", "en": "On the Face of It" },
-      { "id": 15, "hi": "Memories of Childhood", "en": "Memories of Childhood" }
+      { "id": 6, "hi": "Poets and Pancakes", "en": "Poets and Pancakes" },
+      { "id": 7, "hi": "The Interview", "en": "The Interview" },
+      { "id": 8, "hi": "Going Places", "en": "Going Places" },
+      { "id": 9, "hi": "My Mother at Sixty-six", "en": "My Mother at Sixty-six" },
+      { "id": 10, "hi": "Keeping Quiet", "en": "Keeping Quiet" },
+      { "id": 11, "hi": "A Thing of Beauty", "en": "A Thing of Beauty" },
+      { "id": 12, "hi": "A Roadside Stand", "en": "A Roadside Stand" },
+      { "id": 13, "hi": "Aunt Jennifer's Tigers", "en": "Aunt Jennifer's Tigers" },
+      { "id": 14, "hi": "The Third Level", "en": "The Third Level" },
+      { "id": 15, "hi": "The Tiger King", "en": "The Tiger King" },
+      { "id": 16, "hi": "Journey to the End of the Earth", "en": "Journey to the End of the Earth" },
+      { "id": 17, "hi": "The Enemy", "en": "The Enemy" },
+      { "id": 18, "hi": "On the Face of It", "en": "On the Face of It" },
+      { "id": 19, "hi": "Memories of Childhood", "en": "Memories of Childhood" }
     ]
   }
 }
