@@ -38,9 +38,8 @@ function parseQuestionText(text) {
     const options = [];
     let answer = '';
 
-    // 🔥 स्मार्ट पहचान: अगर पहली लाइन में [MCQ] या [FILL] है (जैसे फिजिक्स में)
-    const headerMatch = lines[0].match(/\[(MCQ|FILL)\]\s*\[(EASY|MEDIUM|HARD)\]/i);
-    
+    // 🔥 स्मार्ट पहचान (फिजिक्स वाले फॉर्मेट के लिए: [MCQ] [EASY])
+    const headerMatch = lines[0].match(/\[(MCQ|FILL|FILL_BLANK)\]\s*\[(EASY|MEDIUM|HARD)\]/i);
     if (headerMatch) {
       type = headerMatch[1].toUpperCase();
       level = headerMatch[2].toUpperCase();
@@ -53,11 +52,9 @@ function parseQuestionText(text) {
       if (line.startsWith('ID:')) {
         questionId = line.replace('ID:', '').trim();
       } 
-      // अगर TYPE: MCQ लिखा है (जैसे हिन्दी/केमिस्ट्री में)
+      // 🔥 बाकी 4 विषयों के फॉर्मेट के लिए (TYPE: MCQ)
       else if (line.startsWith('TYPE:')) {
-        const t = line.replace('TYPE:', '').trim().toUpperCase();
-        if(t === 'MCQ') type = 'MCQ';
-        if(t === 'FILL') type = 'FILL';
+        type = line.replace('TYPE:', '').trim().toUpperCase();
       } 
       else if (line.startsWith('DIFFICULTY:')) {
         level = line.replace('DIFFICULTY:', '').trim().toUpperCase();
@@ -65,7 +62,8 @@ function parseQuestionText(text) {
       else if (line.startsWith('Q:')) {
         questionText = line.replace('Q:', '').trim();
       } 
-      else if (line.match(/^[A-D]\)/)) {
+      // 🔥 दोनों फॉर्मेट के विकल्पों को पकड़ें (A) और A:)
+      else if (line.match(/^[A-D][:\)]/i)) {
         options.push(line.substring(2).trim());
       } 
       else if (line.startsWith('ANS:')) {
@@ -73,20 +71,23 @@ function parseQuestionText(text) {
       }
     }
 
-    // अगर टाइप या प्रश्न नहीं मिला, तो स्किप करें
     if (!questionText || !answer || !type) continue;
+
+    // FILL_BLANK को fill में बदलना
+    let finalType = 'mcq';
+    if (type.includes('FILL')) finalType = 'fill';
 
     questions.push({
       id: questionId || `${subject}_ch${chapterId}_${Math.random().toString(36).substr(2, 9)}`, 
-      type: type === 'MCQ' ? 'mcq' : 'fill',
+      type: finalType,
       level: level,
       question: questionText,
-      options: type === 'MCQ' ? options : [],
+      options: finalType === 'mcq' ? options : [],
       answer
     });
   }
   
-  console.log(`लोड किए गए प्रश्न: ${console.log(questions)}`);
+  console.log(`लोड किए गए प्रश्न: ${questions.length}`);
   return questions;
 }
 

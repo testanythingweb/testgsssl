@@ -98,7 +98,7 @@ async function startExam() {
 
   let qs = await window.loadQuestions(selectedSubject, selectedChapters, level);
   
-  // 🔥 यहाँ हमने एरर मैसेज को और साफ़ कर दिया है
+  // अगर प्रश्न नहीं मिले तो एरर मैसेज
   if (!qs || qs.length === 0) {
     alert("इन अध्यायों में कोई प्रश्न नहीं मिला!\n\nसंभावित कारण:\n1. आपकी txt फाइल का नाम गलत है (उदा: ch1.txt होना चाहिए)।\n2. txt फाइल के अंदर का फॉर्मेट गलत है।\n3. चुने गए लेवल (Level) के प्रश्न उस फाइल में नहीं हैं।");
     btn.innerText = "🚀 परीक्षा शुरू करें";
