@@ -2,11 +2,7 @@
 
 const BANK_BASE = '../bank';
 
-/**
- * txt फ़ाइल पढ़ें और प्रश्न सूची में पार्स करें
- */
 async function loadQuestionsFromTxt(subject, chapterId) {
-  // 🔥 यहाँ हमने 'chapter' की जगह 'ch' कर दिया है ताकि ch1.txt पढ़ी जा सके
   const url = `${BANK_BASE}/${subject}/tests/ch${chapterId}.txt`;
   
   try {
@@ -23,10 +19,11 @@ async function loadQuestionsFromTxt(subject, chapterId) {
   }
 }
 
-/**
- * txt सामग्री को प्रश्न ऑब्जेक्ट सूची में पार्स करें
- */
 function parseQuestionText(text) {
+  // Windows के \r\n को हटाकर सही \n करें
+  text = text.replace(/\r\n/g, '\n');
+  
+  // तीन डैश (---) के आधार पर ब्लॉक में बांटें
   const blocks = text.split('---').map(b => b.trim()).filter(b => b.length > 0);
   const questions = [];
 
@@ -34,48 +31,65 @@ function parseQuestionText(text) {
     const lines = block.split('\n').map(l => l.trim()).filter(l => l.length > 0);
     if (lines.length < 3) continue;
 
-    // पहली पंक्ति से प्रकार और कठिनाई स्तर पार्स करें
-    const headerMatch = lines[0].match(/\[(MCQ|FILL)\]\s*\[(EASY|MEDIUM|HARD)\]/i);
-    if (!headerMatch) continue;
-
-    const type = headerMatch[1].toUpperCase() === 'MCQ' ? 'mcq' : 'fill';
-    const level = headerMatch[2].toUpperCase();
-
     let questionId = ''; 
+    let type = '';
+    let level = 'EASY';
     let questionText = '';
     const options = [];
     let answer = '';
 
-    for (let i = 1; i < lines.length; i++) {
+    // 🔥 स्मार्ट पहचान: अगर पहली लाइन में [MCQ] या [FILL] है (जैसे फिजिक्स में)
+    const headerMatch = lines[0].match(/\[(MCQ|FILL)\]\s*\[(EASY|MEDIUM|HARD)\]/i);
+    
+    if (headerMatch) {
+      type = headerMatch[1].toUpperCase();
+      level = headerMatch[2].toUpperCase();
+    }
+
+    // बाकी लाइनों को पढ़ें
+    for (let i = 0; i < lines.length; i++) {
       const line = lines[i];
+      
       if (line.startsWith('ID:')) {
-        questionId = line.substring(3).trim();
-      } else if (line.startsWith('Q:')) {
-        questionText = line.substring(2).trim();
-      } else if (line.match(/^[A-D]\)/)) {
+        questionId = line.replace('ID:', '').trim();
+      } 
+      // अगर TYPE: MCQ लिखा है (जैसे हिन्दी/केमिस्ट्री में)
+      else if (line.startsWith('TYPE:')) {
+        const t = line.replace('TYPE:', '').trim().toUpperCase();
+        if(t === 'MCQ') type = 'MCQ';
+        if(t === 'FILL') type = 'FILL';
+      } 
+      else if (line.startsWith('DIFFICULTY:')) {
+        level = line.replace('DIFFICULTY:', '').trim().toUpperCase();
+      } 
+      else if (line.startsWith('Q:')) {
+        questionText = line.replace('Q:', '').trim();
+      } 
+      else if (line.match(/^[A-D]\)/)) {
         options.push(line.substring(2).trim());
-      } else if (line.startsWith('ANS:')) {
-        answer = line.substring(4).trim();
+      } 
+      else if (line.startsWith('ANS:')) {
+        answer = line.replace('ANS:', '').trim();
       }
     }
 
-    if (!questionText || !answer) continue;
+    // अगर टाइप या प्रश्न नहीं मिला, तो स्किप करें
+    if (!questionText || !answer || !type) continue;
 
     questions.push({
-      id: questionId || `AUTO_${subject}_${chapterId}_${Math.random()}`, 
-      type,
-      level,
+      id: questionId || `${subject}_ch${chapterId}_${Math.random().toString(36).substr(2, 9)}`, 
+      type: type === 'MCQ' ? 'mcq' : 'fill',
+      level: level,
       question: questionText,
-      options: type === 'mcq' ? options : [],
+      options: type === 'MCQ' ? options : [],
       answer
     });
   }
+  
+  console.log(`लोड किए गए प्रश्न: ${console.log(questions)}`);
   return questions;
 }
 
-/**
- * एक से अधिक अध्यायों से प्रश्न लोड और मर्ज करें
- */
 async function loadQuestions(subject, chapterIds, level) {
   const all = [];
   for (const cid of chapterIds) {

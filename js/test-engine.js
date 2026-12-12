@@ -98,8 +98,9 @@ async function startExam() {
 
   let qs = await window.loadQuestions(selectedSubject, selectedChapters, level);
   
+  // 🔥 यहाँ हमने एरर मैसेज को और साफ़ कर दिया है
   if (!qs || qs.length === 0) {
-    alert("इन अध्यायों में कोई प्रश्न नहीं मिला! (या txt फाइल अभी खाली है)");
+    alert("इन अध्यायों में कोई प्रश्न नहीं मिला!\n\nसंभावित कारण:\n1. आपकी txt फाइल का नाम गलत है (उदा: ch1.txt होना चाहिए)।\n2. txt फाइल के अंदर का फॉर्मेट गलत है।\n3. चुने गए लेवल (Level) के प्रश्न उस फाइल में नहीं हैं।");
     btn.innerText = "🚀 परीक्षा शुरू करें";
     btn.disabled = false;
     return;
@@ -148,15 +149,12 @@ function startTimer() {
     updateTimerDisplay();
     if (timeLeft <= 0) {
       clearInterval(timerInterval);
-      // 🔥 यहाँ भी हम कस्टम मॉडल का इस्तेमाल करेंगे
       document.getElementById('submitModal').classList.add('show');
       document.querySelector('.modal-icon').innerText = "⏰";
       document.querySelector('.modal-content h3').innerText = "समय समाप्त हो गया!";
       document.querySelector('.modal-content p').innerText = "आपकी परीक्षा स्वतः जमा की जा रही है।";
       document.querySelector('.modal-actions .btn-cancel').style.display = 'none';
       document.querySelector('.modal-actions .btn-confirm').innerText = "परिणाम देखें";
-      
-      // 3 सेकंड बाद खुद जमा कर दें (ताकि छात्र को पता चले)
       setTimeout(() => { confirmSubmit(true); }, 3000);
     }
   }, 1000);
@@ -179,12 +177,12 @@ function renderQuestion(index) {
   let html = `<div class="q-text" style="font-size:1.1rem; font-weight:600; margin-bottom:15px;">प्रश्न ${index+1}. ${q.question}</div>`;
   
   if (q.type === 'mcq') {
-    html += `<div class="options-list">`;
+    html += `<div class="options-list" style="display:flex; flex-direction:column; gap:10px;">`;
     q.options.forEach((opt, i) => {
       const letter = String.fromCharCode(65 + i);
       const isChecked = studentAnswers[index] === letter ? 'checked' : '';
       html += `
-        <label class="option-label">
+        <label class="option-label" style="display:flex; align-items:center; gap:10px; padding:12px; border:1px solid var(--border); border-radius:8px; cursor:pointer;">
           <input type="radio" name="q${index}" value="${letter}" ${isChecked} onchange="saveAnswer(${index}, '${letter}')">
           <span><strong>${letter})</strong> ${opt}</span>
         </label>
@@ -217,7 +215,7 @@ function saveAnswer(qIndex, value) {
 function prevQuestion() { renderQuestion(currentQIndex - 1); }
 function nextQuestion() { 
   if (currentQIndex < allQuestions.length - 1) renderQuestion(currentQIndex + 1);
-  else submitExam(false); // यहाँ भी सबमिट मॉडल खुलेगा
+  else submitExam(false);
 }
 
 function renderPallet() {
@@ -232,30 +230,23 @@ function renderPallet() {
   });
 }
 
-// 🔥 नया लॉजिक: ब्राउज़र का popup हटाकर कस्टम मॉडल दिखाना
 function submitExam(isAuto = false) {
   if (isAuto) {
     confirmSubmit(true);
     return;
   }
-  
-  // रीसेट मॉडल UI (अगर समय समाप्त वाले स्टेट से आ रहे हैं)
   document.querySelector('.modal-icon').innerText = "⚠️";
   document.querySelector('.modal-content h3').innerText = "क्या आप परीक्षा जमा करना चाहते हैं?";
   document.querySelector('.modal-content p').innerText = "जमा करने के बाद आप अपने उत्तर नहीं बदल पाएंगे।";
   document.querySelector('.modal-actions .btn-cancel').style.display = 'block';
   document.querySelector('.modal-actions .btn-confirm').innerText = "हाँ, जमा करें";
-  
-  // मॉडल खोलें
   document.getElementById('submitModal').classList.add('show');
 }
 
-// मॉडल बंद करने का फंक्शन
 function closeSubmitModal() {
   document.getElementById('submitModal').classList.remove('show');
 }
 
-// असली सबमिट लॉजिक
 function confirmSubmit(isAuto = false) {
   closeSubmitModal();
   clearInterval(timerInterval);
