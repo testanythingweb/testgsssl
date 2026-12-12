@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>लॉगिन - GSSSL Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .auth-container { max-width: 400px; margin: 40px auto; padding: 20px; }
+    .tabs { display: flex; margin-bottom: 20px; border-bottom: 2px solid var(--border); }
+    .tab { flex: 1; text-align: center; padding: 10px; cursor: pointer; font-weight: 600; color: var(--muted); }
+    .tab.active { color: var(--accent); border-bottom: 2px solid var(--accent); margin-bottom: -2px; }
+    .auth-form { display: none; }
+    .auth-form.active { display: block; }
+    .btn-google { background: #fff; color: #333; border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 15px;}
+    .btn-google img { width: 20px; }
+    [data-theme="dark"] .btn-google { background: var(--surface-2); color: var(--text); }
+    .divider { text-align: center; margin: 15px 0; color: var(--muted); font-size: 0.9rem; position: relative; }
+    .divider::before, .divider::after { content: ""; position: absolute; top: 50%; width: 40%; height: 1px; background: var(--border); }
+    .divider::before { left: 0; } .divider::after { right: 0; }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent" style="margin-left:0;"> <!-- Sidebar Login पर नहीं दिखेगा -->
+      
+      <div class="card auth-container" id="authBox">
+        <h2 style="text-align:center; margin-bottom:20px;">🎓 GSSSL Portal</h2>
+        
+        <div class="tabs">
+          <div class="tab active" onclick="switchTab('login')">लॉगिन करें</div>
+          <div class="tab" onclick="switchTab('register')">नया खाता</div>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form class="auth-form active" id="loginForm" onsubmit="handleEmailLogin(event)">
+          <label>ईमेल</label>
+          <input type="email" id="loginEmail" required>
+          <label>पासवर्ड</label>
+          <input type="password" id="loginPassword" required>
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top:15px;">लॉगिन</button>
+          
+          <div class="divider">या</div>
+          <button type="button" class="btn btn-google btn-block" onclick="handleGoogleLogin()">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="G"> Google से लॉगिन करें
+          </button>
+          <button type="button" class="btn btn-outline btn-block" style="margin-top:15px;" onclick="window.location.href='dashboard.html'">
+            बिना लॉगिन के आगे बढ़ें ➔
+          </button>
+        </form>
+
+        <!-- REGISTER FORM -->
+        <form class="auth-form" id="registerForm" onsubmit="handleEmailRegister(event)">
+          <label>ईमेल</label>
+          <input type="email" id="regEmail" required>
+          <label>पासवर्ड (कम से कम 6 अक्षर)</label>
+          <input type="password" id="regPassword" required minlength="6">
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top:15px;">खाता बनाएं</button>
+        </form>
+      </div>
+
+      <!-- PROFILE SETUP (अगर नाम/फोन नहीं है) -->
+      <div class="card auth-container" id="profileBox" style="display:none;">
+        <h3>अपनी जानकारी भरें</h3>
+        <p style="font-size:0.9rem; color:var(--muted); margin-bottom:15px;">यह जानकारी सिर्फ आपकी रिपोर्ट बनाने के लिए उपयोग होगी।</p>
+        <form id="profileForm" onsubmit="saveProfile(event)">
+          <label>पूरा नाम</label>
+          <input type="text" id="profName" required>
+          <label>फोन नंबर</label>
+          <input type="tel" id="profPhone" required>
+          <label>व्हाट्सएप नंबर (अगर अलग है)</label>
+          <input type="tel" id="profWhatsapp">
+          <button type="submit" class="btn btn-success btn-block" style="margin-top:15px;">सुरक्षित करें और आगे बढ़ें</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <script type="module">
+    import { auth, db, googleProvider, signInWithPopup, saveUserProfile } from './js/firebase.js';
+    import { signInWithEmailAndPassword, createUserWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+    import { doc, getDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    window.switchTab = (tab) => {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.auth-form').forEach(f => f.classList.remove('active'));
+      if(tab === 'login') {
+        document.querySelectorAll('.tab')[0].classList.add('active');
+        document.getElementById('loginForm').classList.add('active');
+      } else {
+        document.querySelectorAll('.tab')[1].classList.add('active');
+        document.getElementById('registerForm').classList.add('active');
+      }
+    };
+
+    window.handleEmailLogin = async (e) => {
+      e.preventDefault();
+      const email = document.getElementById('loginEmail').value;
+      const pass = document.getElementById('loginPassword').value;
+      try {
+        await signInWithEmailAndPassword(auth, email, pass);
+        // onAuthStateChanged इसे संभालेगा
+      } catch (err) { alert("लॉगिन विफल: " + err.message); }
+    };
+
+    window.handleEmailRegister = async (e) => {
+      e.preventDefault();
+      const email = document.getElementById('regEmail').value;
+      const pass = document.getElementById('regPassword').value;
+      try {
+        await createUserWithEmailAndPassword(auth, email, pass);
+      } catch (err) { alert("रजिस्ट्रेशन विफल: " + err.message); }
+    };
+
+    window.handleGoogleLogin = async () => {
+      try {
+        await signInWithPopup(auth, googleProvider);
+      } catch (err) { alert("Google लॉगिन विफल: " + err.message); }
+    };
+
+    window.saveProfile = async (e) => {
+      e.preventDefault();
+      const user = auth.currentUser;
+      if (!user) return;
+      const profile = {
+        name: document.getElementById('profName').value,
+        email: user.email,
+        phone: document.getElementById('profPhone').value,
+        whatsapp: document.getElementById('profWhatsapp').value || document.getElementById('profPhone').value,
+        role: 'student',
+        uid: user.uid
+      };
+      try {
+        await saveUserProfile(user.uid, profile);
+        localStorage.setItem('gsssl_student_name', profile.name);
+        localStorage.setItem('gsssl_student_roll', profile.phone);
+        window.location.href = 'dashboard.html';
+      } catch (err) { alert("प्रोफाइल सेव नहीं हो सका!"); }
+    };
+
+    // ऑथ स्टेट चेक
+    onAuthStateChanged(auth, async (user) => {
+      if (user) {
+        // चेक करें कि प्रोफाइल है या नहीं
+        const snap = await getDoc(doc(db, "users", user.uid));
+        if (snap.exists()) {
+          const data = snap.data();
+          localStorage.setItem('gsssl_student_name', data.name || '');
+          localStorage.setItem('gsssl_student_roll', data.phone || '');
+          // अगर टीचर है तो अलग पेज पर भेजें
+          if (data.role === 'teacher' || data.role === 'admin' || user.email === "physicswallahprayasjee2027@gmail.com") {
+            window.location.href = user.email === "physicswallahprayasjee2027@gmail.com" ? 'admin.html' : 'teacher.html';
+          } else {
+            window.location.href = 'dashboard.html';
+          }
+        } else {
+          // नया यूजर है, प्रोफाइल फॉर्म दिखाएं
+          document.getElementById('authBox').style.display = 'none';
+          document.getElementById('profileBox').style.display = 'block';
+          document.getElementById('profName').value = user.displayName || '';
+        }
+      }
+    });
+  </script>
+</body>
+</html>

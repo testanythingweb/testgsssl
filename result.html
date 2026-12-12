@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>परिणाम - GSSSL Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .review-card { margin-bottom: 15px; padding: 15px; border-radius: 10px; border-left: 5px solid; }
+    .review-card.correct { border-color: var(--success); background: #f0fdf4; }
+    .review-card.wrong { border-color: var(--danger); background: #fef2f2; }
+    [data-theme="dark"] .review-card.correct { background: rgba(22, 163, 74, 0.1); }
+    [data-theme="dark"] .review-card.wrong { background: rgba(220, 38, 38, 0.1); }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+      
+      <div class="card" style="text-align:center;">
+        <h2>🏆 परीक्षा परिणाम</h2>
+        <div style="font-size:3rem; font-weight:800; color:var(--accent); margin:15px 0;">
+          <span id="scoreDisplay">0</span> / <span id="totalDisplay">0</span>
+        </div>
+        <div style="font-size:1.2rem; font-weight:600;" id="percentDisplay">0%</div>
+        <p style="color:var(--muted); margin-top:10px;" id="timeDisplay">समय लगा: 0m 0s</p>
+      </div>
+
+      <div class="card">
+        <h3>📊 सारांश</h3>
+        <div class="grid-3" style="margin-top:10px;">
+          <div class="stat"><div class="num" id="correctCount">0</div><div class="lbl">सही</div></div>
+          <div class="stat"><div class="num" id="wrongCount">0</div><div class="lbl">गलत</div></div>
+          <div class="stat"><div class="num" id="unattemptedCount">0</div><div class="lbl">छोड़े गए</div></div>
+        </div>
+      </div>
+
+      <div class="card" id="syncStatusCard" style="display:none;">
+        <div id="syncStatus" class="notice"></div>
+      </div>
+
+      <div class="card">
+        <h3>📝 प्रश्न-दर-प्रश्न समीक्षा</h3>
+        <div id="reviewList"></div>
+      </div>
+
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:30px;">
+        <a href="test.html" class="btn btn-primary" style="flex:1;">🔄 दोबारा टेस्ट दें</a>
+        <a href="dashboard.html" class="btn btn-outline" style="flex:1;">🏠 डैशबोर्ड</a>
+        <button class="btn btn-success" onclick="shareResult()" style="flex:1;">📲 शेयर करें</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Firebase Modular SDK & Logic -->
+  <script src="js/app.js"></script>
+  <script type="module">
+    import { auth, db, saveExamResult } from './js/firebase.js';
+    import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const dataStr = sessionStorage.getItem('gsssl_current_result');
+      if (!dataStr) {
+        alert("कोई परिणाम नहीं मिला!");
+        window.location.href = 'test.html';
+        return;
+      }
+
+      const result = JSON.parse(dataStr);
+      
+      // UI अपडेट करें
+      document.getElementById('scoreDisplay').innerText = result.score;
+      document.getElementById('totalDisplay').innerText = result.total;
+      document.getElementById('percentDisplay').innerText = result.percent + "%";
+      document.getElementById('timeDisplay').innerText = `समय लगा: ${Math.floor(result.timeTaken/60)}m ${result.timeTaken%60}s`;
+
+      let cCount = 0, wCount = 0, uCount = 0;
+      const reviewHTML = result.reviewData.map((q, i) => {
+        if (q.userAnswer === '') uCount++;
+        else if (q.isCorrect) cCount++;
+        else wCount++;
+
+        const statusClass = q.isCorrect ? 'correct' : (q.userAnswer === '' ? '' : 'wrong');
+        const icon = q.isCorrect ? '✅' : (q.userAnswer === '' ? '⚪' : '❌');
+        
+        let answerHtml = '';
+        if (q.type === 'mcq') {
+          answerHtml = `
+            <div style="font-size:0.9rem; margin-top:5px;">
+              आपका उत्तर: <strong>${q.userAnswer || 'नहीं दिया'}</strong><br>
+              सही उत्तर: <strong style="color:var(--success);">${q.answer}</strong>
+            </div>
+          `;
+        } else {
+          answerHtml = `
+            <div style="font-size:0.9rem; margin-top:5px;">
+              आपका उत्तर: <strong>${q.userAnswer || 'नहीं दिया'}</strong><br>
+              सही उत्तर: <strong style="color:var(--success);">${q.answer}</strong>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="review-card ${statusClass}">
+            <div style="font-weight:600;">${icon} Q${i+1}. ${q.question}</div>
+            ${answerHtml}
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('correctCount').innerText = cCount;
+      document.getElementById('wrongCount').innerText = wCount;
+      document.getElementById('unattemptedCount').innerText = uCount;
+      document.getElementById('reviewList').innerHTML = reviewHTML;
+
+      // ==========================================
+      // 🔥 FIREBASE: 1 WRITE LOGIC (Only Once)
+      // ==========================================
+      onAuthStateChanged(auth, async (user) => {
+        // सेशन स्टोरेज में फ्लैग सेट करें ताकि बार-बार रीलोड पर राइट न हो
+        if (sessionStorage.getItem('gsssl_result_saved') === 'true') {
+          document.getElementById('syncStatusCard').style.display = 'block';
+          document.getElementById('syncStatus').innerHTML = `✅ परिणाम पहले ही सुरक्षित हो चुका है।`;
+          document.getElementById('syncStatus').className = 'notice ok';
+          return;
+        }
+
+        const payload = {
+          vidyalaya: "राजकीय उच्च माध्यमिक विद्यालय, लछड़सर",
+          kaksha: "कक्षा 12",
+          chhatra_naam: localStorage.getItem('gsssl_student_name') || 'अज्ञात',
+          anukramank: localStorage.getItem('gsssl_student_roll') || '',
+          varg: "12",
+          bhasha: "hi",
+          prakar_log: user ? "email_login" : "guest",
+          chhatra_email: user ? user.email : "",
+          chhatra_uid: user ? user.uid : "",
+          vishay: result.subject,
+          chayanit_adhyay: result.chapters,
+          kul_ank: result.score,
+          kul_prashn: result.total,
+          pratishat: result.percent,
+          uttar_patrak: result.reviewData,
+          mode: result.mode
+        };
+
+        try {
+          document.getElementById('syncStatusCard').style.display = 'block';
+          document.getElementById('syncStatus').innerText = "क्लाउड में सुरक्षित किया जा रहा है...";
+          document.getElementById('syncStatus').className = 'notice';
+          
+          await saveExamResult(payload);
+          
+          sessionStorage.setItem('gsssl_result_saved', 'true');
+          document.getElementById('syncStatus').innerHTML = `✅ परिणाम क्लाउड में सुरक्षित हो गया! (${user ? 'Email Login' : 'Guest'})`;
+          document.getElementById('syncStatus').className = 'notice ok';
+        } catch (err) {
+          console.error(err);
+          document.getElementById('syncStatus').innerHTML = `⚠️ इंटरनेट या डेटाबेस त्रुटि के कारण क्लाउड में सेव नहीं हो सका, लेकिन आपका परिणाम स्क्रीन पर सुरक्षित है।`;
+          document.getElementById('syncStatus').className = 'notice err';
+        }
+      });
+    });
+
+    // शेयर लॉजिक
+    window.shareResult = function() {
+      const text = `मैंने GSSSL Portal पर परीक्षा दी! देखें: https://gsssl.mywire.org`;
+      if (navigator.share) {
+        navigator.share({ title: 'GSSSL Result', text, url: window.location.origin });
+      } else {
+        window.open(`https://wa.me/?text=${encodeURIComponent(text)}`);
+      }
+    };
+  </script>
+</body>
+</html>

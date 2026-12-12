@@ -1,0 +1,88 @@
+/* ===== css/styles.css — Premium Mobile-First UI ===== */
+:root {
+  --bg: #f8fafc; --surface: #ffffff; --surface-2: #f1f5f9;
+  --text: #0f172a; --muted: #475569; --border: #e2e8f0;
+  --accent: #2563eb; --accent-hover: #1d4ed8;
+  --success: #16a34a; --danger: #dc2626; --warn: #d97706;
+  --shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  --radius: 12px;
+  --sidebar-width: 260px;
+}
+[data-theme="dark"] {
+  --bg: #090d16; --surface: #111827; --surface-2: #1f2937;
+  --text: #f8fafc; --muted: #94a3b8; --border: #374151;
+  --accent: #3b82f6; --accent-hover: #60a5fa;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Segoe UI', 'Noto Sans Devanagari', system-ui, sans-serif;
+  background: var(--bg); color: var(--text); line-height: 1.6;
+  transition: background 0.3s, color 0.3s; overflow-x: hidden;
+}
+
+/* Layout */
+.app-container { display: flex; min-height: 100vh; }
+.main-content { flex: 1; padding: 20px; margin-left: var(--sidebar-width); transition: margin 0.3s; }
+@media (max-width: 768px) {
+  .main-content { margin-left: 0; padding: 15px; padding-top: 70px; }
+}
+
+/* Sidebar */
+.sidebar {
+  width: var(--sidebar-width); background: #0b1120; color: #fff;
+  position: fixed; height: 100vh; overflow-y: auto;
+  transition: transform 0.3s; z-index: 1000;
+}
+.sidebar .brand { padding: 20px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid #1e293b; }
+.sidebar .brand h2 { font-size: 1.1rem; color: #f8fafc; }
+.sidebar nav { padding: 15px; display: flex; flex-direction: column; gap: 5px; }
+.sidebar nav a {
+  color: #cbd5e1; text-decoration: none; padding: 10px 15px;
+  border-radius: 8px; font-size: 0.95rem; display: flex; align-items: center; gap: 10px;
+}
+.sidebar nav a:hover, .sidebar nav a.active { background: #1e293b; color: #fff; }
+.mobile-topbar { display: none; }
+@media (max-width: 768px) {
+  .sidebar { transform: translateX(-100%); }
+  .sidebar.open { transform: translateX(0); }
+  .mobile-topbar {
+    display: flex; justify-content: space-between; align-items: center;
+    position: fixed; top: 0; left: 0; right: 0; height: 60px;
+    background: #0b1120; color: #fff; padding: 0 20px; z-index: 900;
+  }
+  .menu-btn { background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer; }
+}
+
+/* Common UI */
+.btn { padding: 10px 16px; border-radius: 8px; border: none; cursor: pointer; font-weight: 600; font-size: 0.95rem; transition: 0.2s; display: inline-flex; justify-content: center; align-items: center; gap: 5px;}
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-hover); }
+.btn-outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-success { background: var(--success); color: #fff; }
+.btn-block { width: 100%; }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); margin-bottom: 20px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+
+input, select { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-family: inherit; margin-top: 5px; }
+label { font-weight: 600; font-size: 0.9rem; }
+
+/* Timer Bar */
+.exam-bar {
+  position: sticky; top: 0; background: #0b1120; color: #fff;
+  padding: 12px 20px; border-radius: var(--radius);
+  display: flex; justify-content: space-between; align-items: center; z-index: 100;
+}
+.timer { font-size: 1.3rem; font-weight: 800; color: #fbbf24; letter-spacing: 1px; }
+
+/* Question Card */
+.question-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin-bottom: 15px; }
+.q-text { font-weight: 600; font-size: 1.05rem; margin-bottom: 15px; }
+.options-list { display: flex; flex-direction: column; gap: 10px; }
+.option-label { display: flex; align-items: center; gap: 10px; padding: 10px 15px; border: 1px solid var(--border); border-radius: 8px; cursor: pointer; transition: 0.2s; }
+.option-label:hover { background: var(--surface-2); }
+.option-label input[type="radio"] { width: auto; margin: 0; }

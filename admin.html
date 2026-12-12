@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>मास्टर एडमिन - GSSSL Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .table-responsive { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { padding: 10px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: var(--surface-2); }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+      
+      <div class="card">
+        <h2>👑 मास्टर एडमिन पैनल</h2>
+        <p style="color:var(--muted);">यहाँ से आप नए टीचर जोड़ सकते हैं और सभी रिपोर्ट्स देख सकते हैं।</p>
+      </div>
+
+      <!-- नया टीचर जोड़ें -->
+      <div class="card">
+        <h3>➕ नया टीचर जोड़ें</h3>
+        <div class="grid-3" style="margin-top:15px;">
+          <div>
+            <label>ईमेल</label>
+            <input type="email" id="tEmail" placeholder="teacher@example.com">
+          </div>
+          <div>
+            <label>विषय (Subject)</label>
+            <select id="tSubject">
+              <option value="physics">भौतिक विज्ञान</option>
+              <option value="chemistry">रसायन विज्ञान</option>
+              <option value="maths">गणित</option>
+              <option value="hindi">हिन्दी</option>
+              <option value="english">अंग्रेज़ी</option>
+            </select>
+          </div>
+          <div style="display:flex; align-items:flex-end;">
+            <button class="btn btn-primary btn-block" onclick="addNewTeacher()">जोड़ें</button>
+          </div>
+        </div>
+        <p style="font-size:0.8rem; color:var(--danger); margin-top:10px;">* ध्यान दें: यह ईमेल जिस भी व्यक्ति के पास होगा, वह टीचर के रूप में लॉगिन कर सकेगा (उसे पहले Firebase Auth में रजिस्टर करना होगा या आप पासवर्ड सेट कर सकते हैं)।</p>
+      </div>
+
+      <!-- सभी रिपोर्ट्स -->
+      <div class="card">
+        <h3>📊 सभी छात्रों की रिपोर्ट</h3>
+        <button class="btn btn-outline" onclick="loadAllReports()">रिपोर्ट लोड करें</button>
+        <div class="table-responsive" style="margin-top:15px;" id="reportTableContainer">
+          <p style="color:var(--muted);">लोड करने के लिए बटन दबाएं...</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script type="module">
+    import { auth, db } from './js/firebase.js';
+    import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+    import { collection, addDoc, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    // 1. सिक्योरिटी चेक (सिर्फ मास्टर एडमिन)
+    onAuthStateChanged(auth, (user) => {
+      if (!user || user.email !== "physicswallahprayasjee2027@gmail.com") {
+        alert("आप इस पेज को देखने के अधिकारी नहीं हैं!");
+        window.location.href = 'login.html';
+      }
+    });
+
+    // 2. टीचर जोड़ें (Firestore Write)
+    window.addNewTeacher = async () => {
+      const email = document.getElementById('tEmail').value;
+      const subject = document.getElementById('tSubject').value;
+      if (!email) return alert("ईमेल डालें!");
+      
+      try {
+        await addDoc(collection(db, "teachers"), {
+          email: email,
+          subject: subject,
+          role: 'teacher',
+          addedBy: 'master_admin',
+          addedAt: new Date()
+        });
+        alert("टीचर जोड़ दिया गया! अब वह अपने ईमेल से रजिस्टर करके लॉगिन कर सकता है।");
+        document.getElementById('tEmail').value = '';
+      } catch (err) { alert("त्रुटि: " + err.message); }
+    };
+
+    // 3. रिपोर्ट लोड करें (Firestore Read)
+    window.loadAllReports = async () => {
+      const container = document.getElementById('reportTableContainer');
+      container.innerHTML = '<p>लोड हो रहा है...</p>';
+      try {
+        const q = query(collection(db, "pariksha_parinam"), orderBy("jama_samay", "desc"));
+        const snap = await getDocs(q);
+        
+        if (snap.empty) {
+          container.innerHTML = '<p>कोई रिपोर्ट नहीं मिली।</p>';
+          return;
+        }
+
+        let html = `<table>
+          <tr>
+            <th>छात्र का नाम</th>
+            <th>विषय</th>
+            <th>स्कोर</th>
+            <th>प्रतिशत</th>
+            <th>तिथि</th>
+          </tr>`;
+        
+        snap.forEach(doc => {
+          const d = doc.data();
+          // तिथि फॉर्मेट करें
+          const date = d.jama_samay ? d.jama_samay.toDate().toLocaleDateString('hi-IN') : 'N/A';
+          html += `<tr>
+            <td>${d.chhatra_naam} <br><small style="color:var(--muted)">${d.chhatra_email || 'Guest'}</small></td>
+            <td>${d.vishay}</td>
+            <td>${d.kul_ank} / ${d.kul_prashn}</td>
+            <td><strong>${d.pratishat}%</strong></td>
+            <td>${date}</td>
+          </tr>`;
+        });
+        html += `</table>`;
+        container.innerHTML = html;
+      } catch (err) {
+        container.innerHTML = `<p style="color:var(--danger)">रिपोर्ट लोड करने में त्रुटि: ${err.message}</p>`;
+      }
+    };
+  </script>
+</body>
+</html>

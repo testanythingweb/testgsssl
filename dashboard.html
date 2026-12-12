@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>डैशबोर्ड - GSSSL Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- साइडबार app.js द्वारा इंजेक्ट किया गया -->
+    <div class="main-content" id="mainContent">
+      <div class="card">
+        <h2>📊 मेरा डैशबोर्ड</h2>
+        <p style="color:var(--muted);" id="welcomeMsg">नमस्ते! परीक्षा शुरू करने के लिए नीचे क्लिक करें।</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card" style="text-align:center;">
+          <div style="font-size:2.5rem;">📝</div>
+          <h3>टेस्ट शुरू करें</h3>
+          <p style="color:var(--muted);font-size:0.9rem;">विषय, अध्याय और कठिनाई स्तर चुनें</p>
+          <a href="test.html" class="btn btn-primary btn-block" style="margin-top:10px;">टेस्ट पर जाएं</a>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div style="font-size:2.5rem;">📈</div>
+          <h3>पिछला परिणाम</h3>
+          <p style="color:var(--muted);font-size:0.9rem;" id="lastResultText">अभी तक कोई परीक्षा पूरी नहीं हुई</p>
+          <a href="result.html" class="btn btn-outline btn-block" style="margin-top:10px;">परिणाम देखें</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>📢 सूचना</h3>
+        <p style="color:var(--muted);" id="noticeText">कोई नई सूचना नहीं</p>
+      </div>
+
+      <div class="card">
+        <h3>🔗 त्वरित लिंक</h3>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="bank/physics/notes/" class="btn btn-outline">📖 नोट्स</a>
+          <a href="bank/physics/pyqs/" class="btn btn-outline">📄 PYQs</a>
+          <a href="bank/physics/testpapers/" class="btn btn-outline">📋 टेस्ट पेपर</a>
+          <a href="report.html" class="btn btn-outline">✍️ फीडबैक/रिपोर्ट</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script>
+    // सरल स्थानीय परिणाम और सूचना प्रदर्शन
+    document.addEventListener('DOMContentLoaded', () => {
+      // पिछला परिणाम
+      const last = localStorage.getItem('gsssl_last_result');
+      if (last) {
+        try {
+          const r = JSON.parse(last);
+          document.getElementById('lastResultText').textContent =
+            `${r.subject} | ${r.score}/${r.total} | ${r.percent}%`;
+        } catch(e) {}
+      }
+
+      // सूचना (data/notices.json से लोड कर सकते हैं, अभी स्थानीय)
+      fetch('data/notices.json').then(res => res.json()).then(notices => {
+        if (notices && notices.length > 0) {
+          document.getElementById('noticeText').textContent = notices[0].text;
+        }
+      }).catch(() => {});
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>रिपोर्ट / सुझाव - GSSSL Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+      
+      <div class="card">
+        <h2>📢 रिपोर्ट / अनुरोध</h2>
+        <p style="color:var(--muted);">यहाँ से आप सुझाव दे सकते हैं, प्रश्न जोड़ने का अनुरोध कर सकते हैं, एडमिन एक्सेस मांग सकते हैं या नोटिस जोड़ने का अनुरोध कर सकते हैं।</p>
+      </div>
+
+      <div class="card">
+        <form id="reportForm" onsubmit="submitReport(event)">
+          <label>अनुरोध का प्रकार (Request Type)</label>
+          <select id="reqType" required>
+            <option value="Suggestion">💡 सुझाव (Suggestion)</option>
+            <option value="Add Question">📝 नया प्रश्न जोड़ें (Add Question)</option>
+            <option value="Admin Access">🔑 एडमिन एक्सेस (Admin Access)</option>
+            <option value="Notice Request">📌 नोटिस अनुरोध (Notice Request)</option>
+            <option value="Other">📦 अन्य (Other)</option>
+          </select>
+
+          <label>विषय (Subject) — अगर लागू हो</label>
+          <select id="reqSubject">
+            <option value="general">सामान्य (General)</option>
+            <option value="physics">भौतिक विज्ञान</option>
+            <option value="chemistry">रसायन विज्ञान</option>
+            <option value="maths">गणित</option>
+            <option value="hindi">हिन्दी</option>
+            <option value="english">अंग्रेज़ी</option>
+          </select>
+
+          <label>विस्तृत विवरण (Message)</label>
+          <textarea id="reqMessage" rows="5" required placeholder="अपना संदेश यहाँ विस्तार से लिखें..."></textarea>
+
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top:15px;">📤 भेजें</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script type="module">
+    import { auth, db, submitFeedback } from './js/firebase.js';
+
+    window.submitReport = async (e) => {
+      e.preventDefault();
+      const btn = e.target.querySelector('button');
+      btn.disabled = true; btn.innerText = "भेज रहे हैं...";
+
+      const payload = {
+        type: document.getElementById('reqType').value,
+        subject: document.getElementById('reqSubject').value,
+        message: document.getElementById('reqMessage').value,
+        senderName: localStorage.getItem('gsssl_student_name') || 'अज्ञात छात्र',
+        senderEmail: auth.currentUser ? auth.currentUser.email : 'Guest',
+        senderUid: auth.currentUser ? auth.currentUser.uid : 'Guest',
+        status: 'pending'
+      };
+
+      try {
+        await submitFeedback(payload); // firebase.js में फंक्शन पहले से है
+        alert("✅ आपका अनुरोध सफलतापूर्वक भेज दिया गया है! एडमिन जल्द ही इस पर कार्य करेंगे।");
+        document.getElementById('reportForm').reset();
+        btn.disabled = false; btn.innerText = "📤 भेजें";
+      } catch (err) {
+        alert("त्रुटि: " + err.message);
+        btn.disabled = false; btn.innerText = "📤 भेजें";
+      }
+    };
+  </script>
+</body>
+</html>

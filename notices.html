@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>सूचनाएं - GSSSL Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+      
+      <div class="card">
+        <h2>📌 सूचना पट्ट (Notice Board)</h2>
+        <p style="color:var(--muted);">यहाँ सभी महत्वपूर्ण सूचनाएं और अपडेट्स दिखाई देंगे।</p>
+      </div>
+
+      <div id="noticeContainer">
+        <p style="text-align:center; color:var(--muted);">सूचनाएं लोड हो रही हैं...</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      try {
+        const res = await fetch('data/notices.json');
+        const notices = await res.json();
+        const container = document.getElementById('noticeContainer');
+        
+        if (notices.length === 0) {
+          container.innerHTML = '<div class="card">कोई नई सूचना नहीं है।</div>';
+          return;
+        }
+
+        container.innerHTML = notices.map(n => `
+          <div class="card" style="border-left: 4px solid var(--accent);">
+            <div style="font-size:0.85rem; color:var(--muted); margin-bottom:8px;">📅 ${n.date}</div>
+            <div style="font-size:1.05rem; font-weight:500;">${n.text}</div>
+          </div>
+        `).join('');
+      } catch (err) {
+        document.getElementById('noticeContainer').innerHTML = `<p style="color:var(--danger)">सूचनाएं लोड करने में त्रुटि!</p>`;
+      }
+    });
+  </script>
+</body>
+</html>

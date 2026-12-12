@@ -1,0 +1,98 @@
+{
+  "physics": {
+    "hi": "भौतिक विज्ञान",
+    "en": "Physics",
+    "chapters": [
+      { "id": 1, "hi": "विद्युत आवेश तथा क्षेत्र", "en": "Electric Charges and Fields" },
+      { "id": 2, "hi": "स्थिर विद्युत विभव तथा धारिता", "en": "Electrostatic Potential and Capacitance" },
+      { "id": 3, "hi": "धारा विद्युत", "en": "Current Electricity" },
+      { "id": 4, "hi": "गतिमान आवेश तथा चुम्बकत्व", "en": "Moving Charges and Magnetism" },
+      { "id": 5, "hi": "चुम्बकत्व एवं द्रव्य", "en": "Magnetism and Matter" },
+      { "id": 6, "hi": "वैद्युतचुम्बकीय प्रेरण", "en": "Electromagnetic Induction" },
+      { "id": 7, "hi": "प्रत्यावर्ती धारा", "en": "Alternating Current" },
+      { "id": 8, "hi": "वैद्युतचुम्बकीय तरंगें", "en": "Electromagnetic Waves" },
+      { "id": 9, "hi": "किरण प्रकाशिकी एवं प्रकाशीय यंत्र", "en": "Ray Optics and Optical Instruments" },
+      { "id": 10, "hi": "तरंग प्रकाशिकी", "en": "Wave Optics" },
+      { "id": 11, "hi": "विकिरण तथा द्रव्य की द्वैत प्रकृति", "en": "Dual Nature of Radiation and Matter" },
+      { "id": 12, "hi": "परमाणु एवं नाभिक", "en": "Atoms and Nuclei" },
+      { "id": 13, "hi": "अर्धचालक इलेक्ट्रॉनिकी", "en": "Semiconductor Electronics" },
+      { "id": 14, "hi": "संचार व्यवस्था", "en": "Communication Systems" }
+    ]
+  },
+  "chemistry": {
+    "hi": "रसायन विज्ञान",
+    "en": "Chemistry",
+    "chapters": [
+      { "id": 1, "hi": "विलयन", "en": "Solutions" },
+      { "id": 2, "hi": "वैद्युतरसायन", "en": "Electrochemistry" },
+      { "id": 3, "hi": "रासायनिक बलगतिकी", "en": "Chemical Kinetics" },
+      { "id": 4, "hi": "d एवं f ब्लॉक के तत्व", "en": "The d- and f-Block Elements" },
+      { "id": 5, "hi": "उपसहसंयोजन यौगिक", "en": "Coordination Compounds" },
+      { "id": 6, "hi": "हैलोऐल्केन तथा हैलोऐरीन", "en": "Haloalkanes and Haloarenes" },
+      { "id": 7, "hi": "ऐल्कोहल, फीनॉल और ईथर", "en": "Alcohols, Phenols and Ethers" },
+      { "id": 8, "hi": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल", "en": "Aldehydes, Ketones and Carboxylic Acids" },
+      { "id": 9, "hi": "ऐमीन", "en": "Amines" },
+      { "id": 10, "hi": "जैव अणु", "en": "Biomolecules" }
+    ]
+  },
+  "maths": {
+    "hi": "गणित",
+    "en": "Mathematics",
+    "chapters": [
+      { "id": 1, "hi": "संबंध तथा फलन", "en": "Relations and Functions" },
+      { "id": 2, "hi": "प्रतिलोम त्रिकोणमितीय फलन", "en": "Inverse Trigonometric Functions" },
+      { "id": 3, "hi": "आव्यूह", "en": "Matrices" },
+      { "id": 4, "hi": "सारणिक", "en": "Determinants" },
+      { "id": 5, "hi": "सांतत्य तथा अवकलनीयता", "en": "Continuity and Differentiability" },
+      { "id": 6, "hi": "अवकलज के अनुप्रयोग", "en": "Applications of Derivatives" },
+      { "id": 7, "hi": "समाकलन", "en": "Integrals" },
+      { "id": 8, "hi": "समाकलनों के अनुप्रयोग", "en": "Applications of Integrals" },
+      { "id": 9, "hi": "अवकल समीकरण", "en": "Differential Equations" },
+      { "id": 10, "hi": "सदिश बीजगणित", "en": "Vector Algebra" },
+      { "id": 11, "hi": "त्रिविमीय ज्यामिति", "en": "Three Dimensional Geometry" },
+      { "id": 12, "hi": "रैखिक प्रोग्रामन", "en": "Linear Programming" },
+      { "id": 13, "hi": "प्रायिकता", "en": "Probability" }
+    ]
+  },
+  "hindi": {
+    "hi": "हिन्दी",
+    "en": "Hindi",
+    "chapters": [
+      { "id": 1, "hi": "आत्मपरिचय / एक गीत", "en": "Atmaparichay / Ek Geet" },
+      { "id": 2, "hi": "पतंग", "en": "Patang" },
+      { "id": 3, "hi": "कवितावली", "en": "Kavitavali" },
+      { "id": 4, "hi": "रुबाइयाँ / गज़लें", "en": "Rubaiyan / Ghazals" },
+      { "id": 5, "hi": "छोटा मेरा खेत", "en": "Chhota Mera Khet" },
+      { "id": 6, "hi": "बादल राग", "en": "Badal Raag" },
+      { "id": 7, "hi": "उषा", "en": "Usha" },
+      { "id": 8, "hi": "बात सीधी थी पर", "en": "Baat Seedhi Thi Par" },
+      { "id": 9, "hi": "कैमरे में बंद अपाहिज", "en": "Camera Mein Band Apahij" },
+      { "id": 10, "hi": "सहर्ष स्वीकारा है", "en": "Saharsh Swikara Hai" },
+      { "id": 11, "hi": "जूठन", "en": "Joothan" },
+      { "id": 12, "hi": "अतीत में दबे पाँव", "en": "Ateet Mein Dabe Paon" },
+      { "id": 13, "hi": "डायरी के पन्ने", "en": "Diary Ke Panne" },
+      { "id": 14, "hi": "सिल्वर वैडिंग", "en": "Silver Wedding" }
+    ]
+  },
+  "english": {
+    "hi": "अंग्रेज़ी",
+    "en": "English",
+    "chapters": [
+      { "id": 1, "hi": "The Last Lesson", "en": "The Last Lesson" },
+      { "id": 2, "hi": "Lost Spring", "en": "Lost Spring" },
+      { "id": 3, "hi": "Deep Water", "en": "Deep Water" },
+      { "id": 4, "hi": "The Rattrap", "en": "The Rattrap" },
+      { "id": 5, "hi": "Indigo", "en": "Indigo" },
+      { "id": 6, "hi": "My Mother at Sixty-six", "en": "My Mother at Sixty-six" },
+      { "id": 7, "hi": "An Elementary School Classroom", "en": "An Elementary School Classroom" },
+      { "id": 8, "hi": "Keeping Quiet", "en": "Keeping Quiet" },
+      { "id": 9, "hi": "A Thing of Beauty", "en": "A Thing of Beauty" },
+      { "id": 10, "hi": "The Third Level", "en": "The Third Level" },
+      { "id": 11, "hi": "The Tiger King", "en": "The Tiger King" },
+      { "id": 12, "hi": "Journey to the End of the Earth", "en": "Journey to the End of the Earth" },
+      { "id": 13, "hi": "The Enemy", "en": "The Enemy" },
+      { "id": 14, "hi": "On the Face of It", "en": "On the Face of It" },
+      { "id": 15, "hi": "Memories of Childhood", "en": "Memories of Childhood" }
+    ]
+  }
+}

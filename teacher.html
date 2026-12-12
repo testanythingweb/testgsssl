@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>टीचर डैशबोर्ड - GSSSL Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .table-responsive { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { padding: 10px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: var(--surface-2); }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+      
+      <div class="card">
+        <h2>👨‍🏫 टीचर डैशबोर्ड</h2>
+        <p style="color:var(--muted);">यहाँ आप अपने विषय की रिपोर्ट देख सकते हैं।</p>
+        <div class="notice warn" id="subjectInfo">विषय लोड हो रहा है...</div>
+      </div>
+
+      <div class="card">
+        <h3>📊 मेरे विषय की रिपोर्ट</h3>
+        <button class="btn btn-primary" onclick="loadMyReports()">रिपोर्ट लोड करें</button>
+        <div class="table-responsive" style="margin-top:15px;" id="reportTableContainer">
+          <p style="color:var(--muted);">लोड करने के लिए बटन दबाएं...</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script type="module">
+    import { auth, db } from './js/firebase.js';
+    import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+    import { collection, getDocs, query, where, orderBy } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    let mySubject = null;
+
+    // 1. टीचर का सब्जेक्ट पहचानें
+    onAuthStateChanged(auth, async (user) => {
+      if (!user) { window.location.href = 'login.html'; return; }
+      
+      // Admin है तो admin पैनल भेजें
+      if (user.email === "physicswallahprayasjee2027@gmail.com") {
+        window.location.href = 'admin.html'; return;
+      }
+
+      // 'teachers' कलेक्शन से ईमेल मैच करें
+      try {
+        const q = query(collection(db, "teachers"), where("email", "==", user.email));
+        const snap = await getDocs(q);
+        if (!snap.empty) {
+          const doc = snap.docs[0].data();
+          mySubject = doc.subject;
+          const subNames = { physics: 'भौतिक विज्ञान', chemistry: 'रसायन विज्ञान', maths: 'गणित', hindi: 'हिन्दी', english: 'अंग्रेज़ी' };
+          document.getElementById('subjectInfo').innerHTML = `आपका विषय: <strong>${subNames[mySubject]}</strong>`;
+          document.getElementById('subjectInfo').className = 'notice ok';
+        } else {
+          document.getElementById('subjectInfo').innerHTML = `⚠️ आपको अभी तक एडमिन द्वारा टीचर के रूप में नहीं जोड़ा गया है।`;
+          document.getElementById('subjectInfo').className = 'notice err';
+        }
+      } catch (err) { console.error(err); }
+    });
+
+    // 2. रिपोर्ट लोड करें
+    window.loadMyReports = async () => {
+      if (!mySubject) return alert("आपका विषय सेट नहीं है!");
+      const container = document.getElementById('reportTableContainer');
+      container.innerHTML = '<p>लोड हो रहा है...</p>';
+      
+      try {
+        // सिर्फ अपने विषय की रिपोर्ट लाएं
+        const q = query(
+          collection(db, "pariksha_parinam"), 
+          where("vishay", "==", {physics:'भौतिक विज्ञान', chemistry:'रसायन विज्ञान', maths:'गणित', hindi:'हिन्दी', english:'अंग्रेज़ी'}[mySubject]),
+          orderBy("jama_samay", "desc")
+        );
+        const snap = await getDocs(q);
+        
+        if (snap.empty) { container.innerHTML = '<p>कोई रिपोर्ट नहीं मिली।</p>'; return; }
+
+        let html = `<table>
+          <tr>
+            <th>छात्र</th>
+            <th>स्कोर</th>
+            <th>प्रतिशत</th>
+            <th>तिथि</th>
+          </tr>`;
+        snap.forEach(doc => {
+          const d = doc.data();
+          const date = d.jama_samay ? d.jama_samay.toDate().toLocaleDateString('hi-IN') : 'N/A';
+          html += `<tr>
+            <td>${d.chhatra_naam}</td>
+            <td>${d.kul_ank} / ${d.kul_prashn}</td>
+            <td><strong>${d.pratishat}%</strong></td>
+            <td>${date}</td>
+          </tr>`;
+        });
+        html += `</table>`;
+        container.innerHTML = html;
+      } catch (err) {
+        container.innerHTML = `<p style="color:var(--danger)">त्रुटि: ${err.message}</p>`;
+      }
+    };
+  </script>
+</body>
+</html>
