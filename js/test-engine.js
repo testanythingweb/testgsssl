@@ -42,11 +42,8 @@ function renderSubjects() {
     div.innerHTML = `<h3 style="margin-bottom:5px; color:var(--accent);">${sub.hi}</h3><p style="font-size:0.9rem; color:var(--muted);">${sub.en}</p>`;
     
     div.onclick = () => {
-      // सभी से 'selected' क्लास हटाएं
       document.querySelectorAll('.subject-card').forEach(c => c.classList.remove('selected'));
-      // जिस पर क्लिक किया उसे 'selected' क्लास दें
       div.classList.add('selected');
-      // वेरिएबल सेव करें और बटन चालू करें
       selectedSubject = key;
       document.getElementById('btnStep1').disabled = false;
     };
@@ -93,8 +90,15 @@ function selectAllChapters(select) {
   document.querySelectorAll('.chapter-card input').forEach(cb => cb.checked = select);
 }
 
-// --- STEP 3: START EXAM (स्मार्ट रैंडम और रिपीट रोकने का लॉजिक) ---
+// --- STEP 3: START EXAM ---
 async function startExam() {
+  // 🔥 1. प्रोफाइल चेक (नया जोड़ा गया है)
+  if (localStorage.getItem('gsssl_profile_complete') !== 'true') {
+    alert("कृपया परीक्षा शुरू करने से पहले अपनी प्रोफाइल (नाम और फोन नंबर) पूरी करें!");
+    window.location.href = 'profile.html';
+    return;
+  }
+
   const btn = document.querySelector('#step3 .btn-success');
   btn.innerText = "लोड हो रहा है...";
   btn.disabled = true;
@@ -106,7 +110,7 @@ async function startExam() {
 
   examConfig = { subject: selectedSubject, chapters: selectedChapters, level, mode, timeLimit };
 
-  // 1. प्रश्न लोड करें
+  // 2. प्रश्न लोड करें
   let qs = await window.loadQuestions(selectedSubject, selectedChapters, level);
   
   if (!qs || qs.length === 0) {
@@ -116,14 +120,13 @@ async function startExam() {
     return;
   }
 
-  // 2. रिपीट रोकने का लॉजिक (Local Storage से पिछले टेस्ट के ID लाएं)
+  // 3. रिपीट रोकने का लॉजिक (Local Storage से पिछले टेस्ट के ID लाएं)
   const pastIds = JSON.parse(localStorage.getItem('gsssl_past_questions') || '[]');
   
-  // जो प्रश्न पहले आ चुके हैं, उन्हें अलग करें
   let newQs = qs.filter(q => !pastIds.includes(q.id));
   let oldQs = qs.filter(q => pastIds.includes(q.id));
 
-  // 3. रैंडमाइजेशन फंक्शन (Fisher-Yates Shuffle)
+  // 4. रैंडमाइजेशन फंक्शन (Fisher-Yates Shuffle)
   function shuffle(array) {
     for (let i = array.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -132,20 +135,17 @@ async function startExam() {
     return array;
   }
 
-  // पहले नए प्रश्नों को शफल करें, फिर पुराने को
   newQs = shuffle(newQs);
   oldQs = shuffle(oldQs);
 
   // नए और पुराने प्रश्नों को मिलाकर काउंट के हिसाब से काटें (नए प्रश्नों को प्राथमिकता)
   let finalQs = [...newQs, ...oldQs].slice(0, qCount);
   
-  // 4. अब इस टेस्ट के प्रश्नों के ID को localStorage में सेव करें
+  // 5. इस टेस्ट के प्रश्नों के ID को localStorage में सेव करें
   const currentIds = finalQs.map(q => q.id);
   let updatedPastIds = [...new Set([...pastIds, ...currentIds])];
   
-  // अगर लिस्ट बहुत बड़ी हो जाए (500 से ज्यादा), तो पुराने वाले हटा दें
   if (updatedPastIds.length > 500) updatedPastIds = updatedPastIds.slice(-500);
-  
   localStorage.setItem('gsssl_past_questions', JSON.stringify(updatedPastIds));
 
   allQuestions = finalQs;
@@ -196,12 +196,12 @@ function renderQuestion(index) {
   let html = `<div class="q-text">Q${index+1}. ${q.question}</div>`;
   
   if (q.type === 'mcq') {
-    html += `<div class="options-list">`;
+    html += `<div class="options-list" style="display:flex; flex-direction:column; gap:10px;">`;
     q.options.forEach((opt, i) => {
       const letter = String.fromCharCode(65 + i);
       const isChecked = studentAnswers[index] === letter ? 'checked' : '';
       html += `
-        <label class="option-label">
+        <label class="option-label" style="display:flex; align-items:center; gap:10px; padding:12px; border:1px solid var(--border); border-radius:8px; cursor:pointer;">
           <input type="radio" name="q${index}" value="${letter}" ${isChecked} onchange="saveAnswer(${index}, '${letter}')">
           <span><strong>${letter})</strong> ${opt}</span>
         </label>
@@ -210,13 +210,13 @@ function renderQuestion(index) {
     html += `</div>`;
   } else {
     const val = studentAnswers[index] || '';
-    html += `<input type="text" placeholder="अपना उत्तर यहाँ लिखें..." value="${val}" oninput="saveAnswer(${index}, this.value)" style="padding:15px; font-size:1.1rem;">`;
+    html += `<input type="text" placeholder="अपना उत्तर यहाँ लिखें..." value="${val}" oninput="saveAnswer(${index}, this.value)" style="padding:15px; font-size:1.1rem; width:100%; border:1px solid var(--border); border-radius:8px;">`;
   }
 
   // Practice Mode Logic
   if (examConfig.mode === 'PRACTICE' && studentAnswers[index] !== undefined) {
     const isCorrect = (q.type === 'mcq') ? (studentAnswers[index] === q.answer) : (studentAnswers[index].toLowerCase().trim() === q.answer.toLowerCase().trim());
-    html += `<div style="margin-top:15px; padding:10px; border-radius:8px; background:${isCorrect ? '#dcfce7' : '#fee2e2'}; color:${isCorrect ? '#166534' : '#991b1b'};">
+    html += `<div style="margin-top:15px; padding:10px; border-radius:8px; background:${isCorrect ? '#dcfce7' : '#fee2e2'}; color:${isCorrect ? '#166534' : '#991b1b'}; font-weight:600;">
       <strong>${isCorrect ? '✅ सही उत्तर!' : '❌ गलत उत्तर।'}</strong> सही उत्तर है: ${q.answer}
     </div>`;
   }

@@ -6,45 +6,63 @@
   <title>परिणाम - GSSSL Portal</title>
   <link rel="stylesheet" href="../css/styles.css">
   <style>
-    .review-card { margin-bottom: 15px; padding: 15px; border-radius: 10px; border-left: 5px solid; }
-    .review-card.correct { border-color: var(--success); background: #f0fdf4; }
-    .review-card.wrong { border-color: var(--danger); background: #fef2f2; }
-    [data-theme="dark"] .review-card.correct { background: rgba(22, 163, 74, 0.1); }
-    [data-theme="dark"] .review-card.wrong { background: rgba(220, 38, 38, 0.1); }
+    .review-card { 
+      margin-bottom: 15px; padding: 20px; border-radius: var(--radius); 
+      border-left: 6px solid; background: var(--surface); box-shadow: var(--shadow);
+    }
+    .review-card.correct { border-color: var(--success); }
+    .review-card.wrong { border-color: var(--danger); }
+    .review-card.unattempted { border-color: var(--warn); }
+    
+    .answer-box {
+      margin-top: 15px; padding: 15px; border-radius: 10px;
+      background: var(--surface-2); font-size: 0.95rem;
+    }
   </style>
 </head>
 <body>
   <div class="app-container">
     <div class="main-content" id="mainContent">
       
-      <div class="card" style="text-align:center;">
+      <!-- स्कोर कार्ड -->
+      <div class="card" style="text-align:center; background: linear-gradient(135deg, #0ea5e9, #2563eb); color: white; border: none;">
         <h2>🏆 परीक्षा परिणाम</h2>
-        <div style="font-size:3rem; font-weight:800; color:var(--accent); margin:15px 0;">
-          <span id="scoreDisplay">0</span> / <span id="totalDisplay">0</span>
+        <div style="font-size:4rem; font-weight:800; margin:15px 0; text-shadow: 0 4px 10px rgba(0,0,0,0.2);">
+          <span id="scoreDisplay">0</span> <span style="font-size:2rem; opacity:0.7;">/</span> <span id="totalDisplay">0</span>
         </div>
-        <div style="font-size:1.2rem; font-weight:600;" id="percentDisplay">0%</div>
-        <p style="color:var(--muted); margin-top:10px;" id="timeDisplay">समय लगा: 0m 0s</p>
+        <div style="font-size:1.5rem; font-weight:600; background: rgba(255,255,255,0.2); display:inline-block; padding: 5px 20px; border-radius: 20px;">
+          <span id="percentDisplay">0%</span>
+        </div>
+        <p style="margin-top:15px; opacity: 0.9;" id="timeDisplay">समय लगा: 0m 0s</p>
       </div>
 
-      <div class="card">
-        <h3>📊 सारांश</h3>
-        <div class="grid-3" style="margin-top:10px;">
-          <div class="stat"><div class="num" id="correctCount">0</div><div class="lbl">सही</div></div>
-          <div class="stat"><div class="num" id="wrongCount">0</div><div class="lbl">गलत</div></div>
-          <div class="stat"><div class="num" id="unattemptedCount">0</div><div class="lbl">छोड़े गए</div></div>
+      <!-- सारांश (Stats) -->
+      <div class="grid-3">
+        <div class="card" style="text-align:center; border-bottom: 4px solid var(--success);">
+          <div class="num" id="correctCount" style="font-size:2.5rem; font-weight:800; color:var(--success);">0</div>
+          <div class="lbl" style="color:var(--muted);">सही उत्तर</div>
+        </div>
+        <div class="card" style="text-align:center; border-bottom: 4px solid var(--danger);">
+          <div class="num" id="wrongCount" style="font-size:2.5rem; font-weight:800; color:var(--danger);">0</div>
+          <div class="lbl" style="color:var(--muted);">गलत उत्तर</div>
+        </div>
+        <div class="card" style="text-align:center; border-bottom: 4px solid var(--warn);">
+          <div class="num" id="unattemptedCount" style="font-size:2.5rem; font-weight:800; color:var(--warn);">0</div>
+          <div class="lbl" style="color:var(--muted);">छोड़े गए</div>
         </div>
       </div>
 
+      <!-- फायरबेस सिंक स्टेटस -->
       <div class="card" id="syncStatusCard" style="display:none;">
         <div id="syncStatus" class="notice"></div>
       </div>
 
-      <div class="card">
-        <h3>📝 प्रश्न-दर-प्रश्न समीक्षा</h3>
-        <div id="reviewList"></div>
-      </div>
+      <!-- प्रश्न समीक्षा -->
+      <h3 style="margin: 20px 0 15px 5px;">📝 प्रश्न-दर-प्रश्न समीक्षा</h3>
+      <div id="reviewList"></div>
 
-      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:30px;">
+      <!-- एक्शन बटन -->
+      <div style="display:flex; gap:15px; flex-wrap:wrap; margin-bottom:30px; margin-top: 20px;">
         <a href="test.html" class="btn btn-primary" style="flex:1;">🔄 दोबारा टेस्ट दें</a>
         <a href="dashboard.html" class="btn btn-outline" style="flex:1;">🏠 डैशबोर्ड</a>
         <button class="btn btn-success" onclick="shareResult()" style="flex:1;">📲 शेयर करें</button>
@@ -53,8 +71,7 @@
     </div>
   </div>
 
-  <!-- Firebase Modular SDK & Logic -->
-  <script src="js/app.js"></script>
+  <script src="../js/app.js"></script>
   <script type="module">
     import { auth, db, saveExamResult } from '../js/firebase.js';
     import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
@@ -73,7 +90,10 @@
       document.getElementById('scoreDisplay').innerText = result.score;
       document.getElementById('totalDisplay').innerText = result.total;
       document.getElementById('percentDisplay').innerText = result.percent + "%";
-      document.getElementById('timeDisplay').innerText = `समय लगा: ${Math.floor(result.timeTaken/60)}m ${result.timeTaken%60}s`;
+      
+      const mins = Math.floor(result.timeTaken / 60);
+      const secs = result.timeTaken % 60;
+      document.getElementById('timeDisplay').innerText = `समय लगा: ${mins}m ${secs}s`;
 
       let cCount = 0, wCount = 0, uCount = 0;
       const reviewHTML = result.reviewData.map((q, i) => {
@@ -81,29 +101,30 @@
         else if (q.isCorrect) cCount++;
         else wCount++;
 
-        const statusClass = q.isCorrect ? 'correct' : (q.userAnswer === '' ? '' : 'wrong');
-        const icon = q.isCorrect ? '✅' : (q.userAnswer === '' ? '⚪' : '❌');
+        let statusClass = q.isCorrect ? 'correct' : (q.userAnswer === '' ? 'unattempted' : 'wrong');
+        let icon = q.isCorrect ? '✅' : (q.userAnswer === '' ? '⚪' : '❌');
         
+        // सही उत्तर दिखाने का तरीका
         let answerHtml = '';
         if (q.type === 'mcq') {
           answerHtml = `
-            <div style="font-size:0.9rem; margin-top:5px;">
-              आपका उत्तर: <strong>${q.userAnswer || 'नहीं दिया'}</strong><br>
-              सही उत्तर: <strong style="color:var(--success);">${q.answer}</strong>
+            <div class="answer-box">
+              <div style="margin-bottom:8px;">आपका उत्तर: <strong>${q.userAnswer || 'नहीं दिया'}</strong></div>
+              <div>सही उत्तर: <strong style="color:var(--success); font-size:1.1rem;">${q.answer}</strong></div>
             </div>
           `;
         } else {
           answerHtml = `
-            <div style="font-size:0.9rem; margin-top:5px;">
-              आपका उत्तर: <strong>${q.userAnswer || 'नहीं दिया'}</strong><br>
-              सही उत्तर: <strong style="color:var(--success);">${q.answer}</strong>
+            <div class="answer-box">
+              <div style="margin-bottom:8px;">आपका उत्तर: <strong>${q.userAnswer || 'नहीं दिया'}</strong></div>
+              <div>सही उत्तर: <strong style="color:var(--success); font-size:1.1rem;">${q.answer}</strong></div>
             </div>
           `;
         }
 
         return `
           <div class="review-card ${statusClass}">
-            <div style="font-weight:600;">${icon} Q${i+1}. ${q.question}</div>
+            <div style="font-weight:600; font-size:1.05rem; line-height:1.5;">${icon} प्रश्न ${i+1}: ${q.question}</div>
             ${answerHtml}
           </div>
         `;
@@ -115,10 +136,9 @@
       document.getElementById('reviewList').innerHTML = reviewHTML;
 
       // ==========================================
-      // 🔥 FIREBASE: 1 WRITE LOGIC (Only Once)
+      // 🔥 FIREBASE: 1 WRITE LOGIC
       // ==========================================
       onAuthStateChanged(auth, async (user) => {
-        // सेशन स्टोरेज में फ्लैग सेट करें ताकि बार-बार रीलोड पर राइट न हो
         if (sessionStorage.getItem('gsssl_result_saved') === 'true') {
           document.getElementById('syncStatusCard').style.display = 'block';
           document.getElementById('syncStatus').innerHTML = `✅ परिणाम पहले ही सुरक्षित हो चुका है।`;
@@ -157,13 +177,12 @@
           document.getElementById('syncStatus').className = 'notice ok';
         } catch (err) {
           console.error(err);
-          document.getElementById('syncStatus').innerHTML = `⚠️ इंटरनेट या डेटाबेस त्रुटि के कारण क्लाउड में सेव नहीं हो सका, लेकिन आपका परिणाम स्क्रीन पर सुरक्षित है।`;
+          document.getElementById('syncStatus').innerHTML = `⚠️ इंटरनेट त्रुटि के कारण क्लाउड में सेव नहीं हो सका, लेकिन आपका परिणाम सुरक्षित है।`;
           document.getElementById('syncStatus').className = 'notice err';
         }
       });
     });
 
-    // शेयर लॉजिक
     window.shareResult = function() {
       const text = `मैंने GSSSL Portal पर परीक्षा दी! देखें: https://gsssl.mywire.org`;
       if (navigator.share) {

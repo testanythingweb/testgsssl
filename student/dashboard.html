@@ -10,13 +10,23 @@
   <div class="app-container">
     <div class="main-content" id="mainContent">
       
-      <!-- वेलकम बैनर -->
+      <!-- 🔥 नया अलर्ट: प्रोफाइल पूरी करने के लिए -->
+      <div id="profileAlert" class="card" style="display:none; background: #fef3c7; border-left: 5px solid #f59e0b; color: #92400e; padding: 15px 20px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div>
+            <strong>⚠️ आपकी प्रोफाइल अधूरी है!</strong><br>
+            <span style="font-size:0.9rem;">कृपया अपना नाम, फोन और व्हाट्सएप नंबर जोड़ें ताकि आपका रिजल्ट सही से सेव हो सके।</span>
+          </div>
+          <a href="profile.html" class="btn" style="background: #f59e0b; color: white; padding: 8px 15px;">प्रोफाइल पूरी करें</a>
+        </div>
+      </div>
+
       <div class="card" style="background: linear-gradient(135deg, #0ea5e9, #2563eb); color: white; border: none;">
         <h2>📊 मेरा डैशबोर्ड</h2>
         <p style="margin-top: 10px; opacity: 0.9;">नमस्ते, <strong id="studentName">छात्र</strong>! अपनी तैयारी जारी रखें।</p>
       </div>
 
-      <!-- मुख्य फीचर्स -->
+      <!-- ... बाकी डैशबोर्ड का कोड (टेस्ट, रिजल्ट, नोट्स वगैरह) ... -->
       <div class="grid-2">
         <div class="card" style="text-align:center;">
           <div style="font-size:2.5rem; margin-bottom:10px;">📝</div>
@@ -33,17 +43,14 @@
         </div>
       </div>
 
-      <!-- सूचना पट्ट -->
       <div class="card">
         <h3>📢 सूचना</h3>
         <p style="color:var(--muted);" id="noticeText">लोड हो रहा है...</p>
       </div>
 
-      <!-- नोट्स और PYQs (त्वरित लिंक) -->
       <div class="card">
         <h3>🔗 नोट्स और PYQs (त्वरित लिंक)</h3>
         <div class="grid-3" style="margin-top: 15px;">
-          
           <!-- भौतिक विज्ञान -->
           <div class="card" style="text-align:center; background: var(--surface-2); padding: 15px;">
             <h4 style="margin-bottom: 10px; color: var(--accent);">भौतिक विज्ञान</h4>
@@ -52,7 +59,6 @@
               <a href="../bank/physics/pyqs/pyqs.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📄 PYQs</a>
             </div>
           </div>
-
           <!-- रसायन विज्ञान -->
           <div class="card" style="text-align:center; background: var(--surface-2); padding: 15px;">
             <h4 style="margin-bottom: 10px; color: var(--accent);">रसायन विज्ञान</h4>
@@ -61,7 +67,6 @@
               <a href="../bank/chemistry/pyqs/pyqs.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📄 PYQs</a>
             </div>
           </div>
-
           <!-- गणित -->
           <div class="card" style="text-align:center; background: var(--surface-2); padding: 15px;">
             <h4 style="margin-bottom: 10px; color: var(--accent);">गणित</h4>
@@ -70,7 +75,6 @@
               <a href="../bank/maths/pyqs/pyqs.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📄 PYQs</a>
             </div>
           </div>
-
           <!-- हिन्दी -->
           <div class="card" style="text-align:center; background: var(--surface-2); padding: 15px;">
             <h4 style="margin-bottom: 10px; color: var(--accent);">हिन्दी</h4>
@@ -79,7 +83,6 @@
               <a href="../bank/hindi/pyqs/pyqs.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📄 PYQs</a>
             </div>
           </div>
-
           <!-- अंग्रेज़ी -->
           <div class="card" style="text-align:center; background: var(--surface-2); padding: 15px;">
             <h4 style="margin-bottom: 10px; color: var(--accent);">अंग्रेज़ी</h4>
@@ -88,7 +91,6 @@
               <a href="../bank/english/pyqs/pyqs.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📄 PYQs</a>
             </div>
           </div>
-
         </div>
       </div>
 
@@ -98,11 +100,17 @@
   <script src="../js/app.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', async () => {
-      // छात्र का नाम लोड करें
+      // 1. प्रोफाइल चेक करें
+      const isComplete = localStorage.getItem('gsssl_profile_complete');
+      if (isComplete !== 'true') {
+        document.getElementById('profileAlert').style.display = 'block';
+      }
+
+      // 2. नाम लोड करें
       const name = localStorage.getItem('gsssl_student_name') || 'छात्र';
       document.getElementById('studentName').innerText = name;
 
-      // पिछला रिजल्ट लोड करें
+      // 3. पिछला रिजल्ट
       const last = localStorage.getItem('gsssl_last_result');
       if (last) {
         try {
@@ -111,7 +119,7 @@
         } catch(e) {}
       }
 
-      // सूचना (notices.json) लोड करें
+      // 4. नोटिस
       try {
         const res = await fetch('../data/notices.json');
         const notices = await res.json();

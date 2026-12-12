@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>प्रोफाइल सेटअप - GSSSL</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+      
+      <div class="card" style="max-width: 500px; margin: 40px auto;">
+        <h2 style="text-align:center; margin-bottom: 10px;">👤 अपनी प्रोफाइल पूरी करें</h2>
+        <p style="text-align:center; color:var(--muted); margin-bottom: 25px; font-size:0.9rem;">
+          यह जानकारी आपके रिजल्ट और सर्टिफिकेट के लिए ज़रूरी है। यह सिर्फ एक बार भरनी है।
+        </p>
+
+        <form id="profileForm" onsubmit="saveProfile(event)">
+          <label>पूरा नाम (Full Name) *</label>
+          <input type="text" id="profName" required placeholder="अपना पूरा नाम लिखें">
+          
+          <label style="margin-top:15px;">अनुक्रमांक / फोन नंबर (Roll No / Phone) *</label>
+          <input type="tel" id="profPhone" required placeholder="जैसे: 9876543210">
+          
+          <label style="margin-top:15px;">व्हाट्सएप नंबर (WhatsApp - अगर अलग है)</label>
+          <input type="tel" id="profWhatsapp" placeholder="व्हाट्सएप नंबर (ऑप्शनल)">
+          
+          <label style="margin-top:15px;">कक्षा (Class)</label>
+          <input type="text" id="profClass" value="कक्षा 12" readonly style="background: var(--surface-2); color: var(--muted);">
+
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top:25px;" id="saveBtn">सुरक्षित करें और डैशबोर्ड पर जाएँ</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="../js/app.js"></script>
+  <script type="module">
+    import { auth, db, saveUserProfile } from '../js/firebase.js';
+    import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+    import { doc, getDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    let currentUser = null;
+
+    // जब पेज खुले, तो चेक करें कि यूजर लॉगिन है या नहीं
+    onAuthStateChanged(auth, async (user) => {
+      if (!user) {
+        // अगर बिना लॉगिन वाला स्टूडेंट है (गेस्ट), तो लोकल स्टोरेज से भरें
+        const localName = localStorage.getItem('gsssl_student_name');
+        const localPhone = localStorage.getItem('gsssl_student_roll');
+        if (localName) document.getElementById('profName').value = localName;
+        if (localPhone) document.getElementById('profPhone').value = localPhone;
+        return;
+      }
+      
+      currentUser = user;
+      // फायरबेस से पुरानी प्रोफाइल लोड करें (अगर है तो)
+      const snap = await getDoc(doc(db, "users", user.uid));
+      if (snap.exists()) {
+        const d = snap.data();
+        document.getElementById('profName').value = d.name || user.displayName || '';
+        document.getElementById('profPhone').value = d.phone || '';
+        document.getElementById('profWhatsapp').value = d.whatsapp || '';
+      } else {
+        document.getElementById('profName').value = user.displayName || '';
+      }
+    });
+
+    // फॉर्म सबमिट करने पर
+    window.saveProfile = async (e) => {
+      e.preventDefault();
+      const btn = document.getElementById('saveBtn');
+      btn.innerText = "सुरक्षित हो रहा है...";
+      btn.disabled = true;
+
+      const name = document.getElementById('profName').value;
+      const phone = document.getElementById('profPhone').value;
+      const whatsapp = document.getElementById('profWhatsapp').value || phone;
+
+      // 1. लोकल स्टोरेज में सेव करें (ताकि टेस्ट के समय काम आए)
+      localStorage.setItem('gsssl_student_name', name);
+      localStorage.setItem('gsssl_student_roll', phone);
+      localStorage.setItem('gsssl_student_whatsapp', whatsapp);
+      localStorage.setItem('gsssl_profile_complete', 'true'); // 🔥 फ्लैग सेट करें कि प्रोफाइल पूरी है
+
+      // 2. अगर यूजर लॉगिन है, तो फायरबेस में भी सेव करें (1 Write)
+      if (currentUser) {
+        try {
+          const profileData = {
+            name: name,
+            email: currentUser.email,
+            phone: phone,
+            whatsapp: whatsapp,
+            role: 'student',
+            uid: currentUser.uid
+          };
+          await saveUserProfile(currentUser.uid, profileData);
+        } catch (err) {
+          console.error("Firebase save error:", err);
+          alert("क्लाउड में सेव नहीं हो सका, लेकिन आपकी जानकारी इस डिवाइस पर सुरक्षित है।");
+        }
+      }
+
+      // डैशबोर्ड पर वापस भेजें
+      window.location.href = 'dashboard.html';
+    };
+  </script>
+</body>
+</html>
