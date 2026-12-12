@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>प्रश्न बैंक - टीचर</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+      <h2 style="margin-bottom:20px;">📚 मेरे विषय का प्रश्न बैंक</h2>
+      
+      <div class="card">
+        <label>अध्याय चुनें:</label>
+        <select id="chapterSelect" style="max-width:400px; margin-bottom:15px;">
+          <!-- JS से भरेगा -->
+        </select>
+        <button class="btn btn-primary" onclick="loadQuestions()">प्रश्न देखें</button>
+      </div>
+
+      <div class="card" id="questionContainer">
+        <p style="color:var(--muted);">अध्याय चुनकर 'प्रश्न देखें' पर क्लिक करें।</p>
+      </div>
+    </div>
+  </div>
+  <script src="../js/app.js"></script>
+  <script src="../js/questions-loader.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      const mySub = localStorage.getItem('gsssl_teacher_subject');
+      if (!mySub) return alert("आपका विषय सेट नहीं है!");
+
+      try {
+        const res = await fetch('../data/chapters.json');
+        const data = await res.json();
+        const chapters = data[mySub].chapters;
+        
+        const select = document.getElementById('chapterSelect');
+        chapters.forEach(ch => {
+          select.innerHTML += `<option value="${ch.id}">${ch.hi}</option>`;
+        });
+      } catch (e) { console.error(e); }
+    });
+
+    window.loadQuestions = async () => {
+      const mySub = localStorage.getItem('gsssl_teacher_subject');
+      const chId = document.getElementById('chapterSelect').value;
+      const container = document.getElementById('questionContainer');
+      
+      container.innerHTML = '<p>लोड हो रहा है...</p>';
+      
+      // questions-loader.js का इस्तेमाल करके प्रश्न लोड करें
+      const qs = await window.loadQuestionsFromTxt(mySub, chId);
+      
+      if (!qs || qs.length === 0) {
+        container.innerHTML = '<p style="color:var(--danger);">इस अध्याय में अभी कोई प्रश्न नहीं जोड़ा गया है।</p>';
+        return;
+      }
+
+      let html = `<h3>कुल प्रश्न: ${qs.length}</h3>`;
+      qs.forEach((q, i) => {
+        html += `
+          <div style="border-bottom: 1px solid var(--border); padding: 15px 0;">
+            <div style="font-weight:600; margin-bottom:8px;">Q${i+1}. ${q.question} <span class="badge" style="background:var(--accent); color:#fff;">${q.level}</span></div>
+            ${q.type === 'mcq' ? `<div style="font-size:0.9rem; color:var(--muted);">विकल्प: ${q.options.join(', ')}</div>` : ''}
+            <div style="color:var(--success); font-size:0.9rem; font-weight:600; margin-top:5px;">सही उत्तर: ${q.answer}</div>
+          </div>
+        `;
+      });
+      container.innerHTML = html;
+    };
+  </script>
+</body>
+</html>

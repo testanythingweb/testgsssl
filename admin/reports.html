@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>सभी रिपोर्ट्स - एडमिन</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+      <h2 style="margin-bottom:20px;">📊 सभी छात्रों की रिपोर्ट</h2>
+      
+      <div class="card">
+        <div class="table-responsive" id="reportTable">
+          <p style="padding:20px; color:var(--muted);">डेटा लोड हो रहा है...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../js/app.js"></script>
+  <script type="module">
+    import { db } from '../js/firebase.js';
+    import { collection, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      try {
+        const snap = await getDocs(query(collection(db, "pariksha_parinam"), orderBy("jama_samay", "desc")));
+        const container = document.getElementById('reportTable');
+        
+        if (snap.empty) { container.innerHTML = '<p style="padding:20px;">कोई रिपोर्ट नहीं मिली।</p>'; return; }
+
+        let html = `<table><thead><tr><th>छात्र</th><th>विषय</th><th>स्कोर</th><th>प्रतिशत</th><th>तिथि</th></tr></thead><tbody>`;
+        snap.forEach(doc => {
+          const d = doc.data();
+          const date = d.jama_samay ? d.jama_samay.toDate().toLocaleDateString('hi-IN') : 'N/A';
+          html += `<tr>
+            <td><strong>${d.chhatra_naam}</strong><br><small style="color:var(--muted)">${d.chhatra_email || 'Guest'}</small></td>
+            <td>${d.vishay}</td>
+            <td>${d.kul_ank} / ${d.kul_prashn}</td>
+            <td><span style="color:${d.pratishat >= 40 ? 'var(--success)' : 'var(--danger)'}; font-weight:bold;">${d.pratishat}%</span></td>
+            <td>${date}</td>
+          </tr>`;
+        });
+        html += `</tbody></table>`;
+        container.innerHTML = html;
+      } catch (err) {
+        document.getElementById('reportTable').innerHTML = `<p style="color:var(--danger); padding:20px;">त्रुटि: ${err.message}</p>`;
+      }
+    });
+  </script>
+</body>
+</html>

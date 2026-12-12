@@ -3,35 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>एडमिन पैनल - GSSSL</title>
+  <title>मास्टर एडमिन पैनल - GSSSL</title>
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
   <div class="app-container">
     <div class="main-content" id="mainContent">
       
-      <div class="card" style="background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; border: none;">
-        <h2>👑 मास्टर एडमिन डैशबोर्ड</h2>
-        <p style="margin-top: 10px; opacity: 0.9;">यहाँ से आप पूरे सिस्टम को कंट्रोल कर सकते हैं।</p>
+      <!-- एडमिन वेलकम बैनर -->
+      <div class="card" style="background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; border: none; box-shadow: 0 10px 25px rgba(79, 70, 229, 0.4);">
+        <h2 style="font-size: 1.8rem; margin-bottom: 10px;">👑 मास्टर एडमिन डैशबोर्ड</h2>
+        <p style="opacity: 0.9; font-size: 1.1rem;">स्वागत है! यहाँ से आप पूरे सिस्टम (टीचर्स और रिपोर्ट्स) को मैनेज कर सकते हैं।</p>
       </div>
 
-      <div class="grid-4">
-        <div class="card" style="text-align:center; border-top: 4px solid var(--accent);">
-          <h3>कुल छात्र</h3>
-          <div style="font-size:2.5rem; font-weight:800; color:var(--accent);" id="totalStudents">0</div>
+      <!-- मुख्य एडमिन फीचर्स -->
+      <div class="grid-3" style="margin-top: 20px;">
+        
+        <!-- टीचर मैनेज -->
+        <div class="card" style="text-align:center; border-top: 5px solid var(--accent); transition: 0.3s;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+          <div style="font-size:3rem; margin-bottom:10px;">👨‍🏫</div>
+          <h3>टीचर मैनेजमेंट</h3>
+          <p style="color:var(--muted); font-size:0.9rem; margin-bottom:20px;">नए टीचर्स जोड़ें और उन्हें उनके विषय आवंटित करें।</p>
+          <a href="teachers.html" class="btn btn-primary btn-block">टीचर्स देखें / जोड़ें</a>
         </div>
-        <div class="card" style="text-align:center; border-top: 4px solid var(--success);">
-          <h3>कुल टेस्ट</h3>
-          <div style="font-size:2.5rem; font-weight:800; color:var(--success);" id="totalTests">0</div>
+
+        <!-- सभी रिपोर्ट्स -->
+        <div class="card" style="text-align:center; border-top: 5px solid var(--success); transition: 0.3s;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+          <div style="font-size:3rem; margin-bottom:10px;">📊</div>
+          <h3>छात्रों की रिपोर्ट्स</h3>
+          <p style="color:var(--muted); font-size:0.9rem; margin-bottom:20px;">सभी छात्रों के टेस्ट के रिजल्ट और स्कोर देखें।</p>
+          <a href="reports.html" class="btn btn-outline btn-block">सभी रिपोर्ट देखें</a>
         </div>
-        <div class="card" style="text-align:center; border-top: 4px solid var(--warn);">
-          <h3>कुल टीचर्स</h3>
-          <div style="font-size:2.5rem; font-weight:800; color:var(--warn);" id="totalTeachers">0</div>
+
+        <!-- फीडबैक -->
+        <div class="card" style="text-align:center; border-top: 5px solid var(--danger); transition: 0.3s;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+          <div style="font-size:3rem; margin-bottom:10px;">📢</div>
+          <h3>छात्रों के अनुरोध</h3>
+          <p style="color:var(--muted); font-size:0.9rem; margin-bottom:20px;">छात्रों के सुझाव, सवाल और एडमिन रिक्वेस्ट देखें।</p>
+          <a href="feedback.html" class="btn btn-outline btn-block">फीडबैक देखें</a>
         </div>
-        <div class="card" style="text-align:center; border-top: 4px solid var(--danger);">
-          <h3>नए फीडबैक</h3>
-          <div style="font-size:2.5rem; font-weight:800; color:var(--danger);" id="totalFeedbacks">0</div>
-        </div>
+
       </div>
 
     </div>

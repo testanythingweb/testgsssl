@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PYQs - गणित</title>
+  <link rel="stylesheet" href="../../../../css/styles.css">
+</head>
+<body>
+  <div class="app-container"><div class="main-content" style="margin-left: 0; max-width: 800px; margin: 20px auto;">
+      <a href="../../../../student/dashboard.html" class="btn btn-outline" style="margin-bottom: 20px;">⬅️ डैशबोर्ड</a>
+      <div class="card"><h2>📄 गणित - PYQs (पिछले वर्षों के प्रश्न)</h2><div id="fileList" style="margin-top: 20px;"><p>लोड हो रहा है...</p></div></div>
+  </div></div>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      try {
+        const res = await fetch('list.json'); const files = await res.json();
+        const container = document.getElementById('fileList');
+        if (!files.length) { container.innerHTML = '<p>कोई PYQ उपलब्ध नहीं हैं।</p>'; return; }
+        container.innerHTML = files.map((f, i) => `<div style="display:flex; justify-content:space-between; align-items:center; padding: 15px; border-bottom: 1px solid var(--border); flex-wrap: wrap; gap: 10px;"><span><strong>${i+1}.</strong> ${f.title}</span><a href="${f.file}" target="_blank" class="btn btn-primary" style="padding: 8px 15px; font-size: 0.9rem;">देखें / डाउनलोड</a></div>`).join('');
+      } catch (e) { document.getElementById('fileList').innerHTML = '<p style="color:var(--danger)">फाइलें लोड नहीं हो सकीं।</p>'; }
+    });
+  </script>
+</body>
+</html>

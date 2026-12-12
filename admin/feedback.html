@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>फीडबैक/रिक्वेस्ट - एडमिन</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+      <h2 style="margin-bottom:20px;">📢 छात्रों के फीडबैक और अनुरोध</h2>
+      
+      <div class="card" id="feedbackContainer">
+        <p style="padding:20px; color:var(--muted);">डेटा लोड हो रहा है...</p>
+      </div>
+    </div>
+  </div>
+  <script src="../js/app.js"></script>
+  <script type="module">
+    import { db } from '../js/firebase.js';
+    import { collection, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      try {
+        const snap = await getDocs(query(collection(db, "feedback"), orderBy("timestamp", "desc")));
+        const container = document.getElementById('feedbackContainer');
+        
+        if (snap.empty) { container.innerHTML = '<p style="padding:20px;">कोई नया फीडबैक नहीं है।</p>'; return; }
+
+        let html = '';
+        snap.forEach(doc => {
+          const d = doc.data();
+          const date = d.timestamp ? d.timestamp.toDate().toLocaleString('hi-IN') : 'N/A';
+          html += `
+            <div style="border-left: 4px solid var(--accent); padding: 15px; margin-bottom: 15px; background: var(--surface-2); border-radius: 10px;">
+              <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+                <strong style="color:var(--accent);">${d.type}</strong>
+                <small style="color:var(--muted);">${date}</small>
+              </div>
+              <p style="margin-bottom: 10px;">${d.message}</p>
+              <div style="font-size:0.85rem; color:var(--muted);">
+                भेजने वाला: <strong>${d.senderName}</strong> (${d.senderEmail})
+              </div>
+            </div>
+          `;
+        });
+        container.innerHTML = html;
+      } catch (err) {
+        document.getElementById('feedbackContainer').innerHTML = `<p style="color:var(--danger); padding:20px;">त्रुटि: ${err.message}</p>`;
+      }
+    });
+  </script>
+</body>
+</html>

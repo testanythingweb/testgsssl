@@ -3,70 +3,126 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>डैशबोर्ड - GSSSL Portal</title>
+  <title>छात्र डैशबोर्ड - GSSSL</title>
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
   <div class="app-container">
-    <!-- साइडबार app.js द्वारा इंजेक्ट किया गया -->
     <div class="main-content" id="mainContent">
-      <div class="card">
+      
+      <!-- वेलकम बैनर -->
+      <div class="card" style="background: linear-gradient(135deg, #0ea5e9, #2563eb); color: white; border: none;">
         <h2>📊 मेरा डैशबोर्ड</h2>
-        <p style="color:var(--muted);" id="welcomeMsg">नमस्ते! परीक्षा शुरू करने के लिए नीचे क्लिक करें।</p>
+        <p style="margin-top: 10px; opacity: 0.9;">नमस्ते, <strong id="studentName">छात्र</strong>! अपनी तैयारी जारी रखें।</p>
       </div>
 
+      <!-- मुख्य फीचर्स -->
       <div class="grid-2">
         <div class="card" style="text-align:center;">
-          <div style="font-size:2.5rem;">📝</div>
-          <h3>टेस्ट शुरू करें</h3>
-          <p style="color:var(--muted);font-size:0.9rem;">विषय, अध्याय और कठिनाई स्तर चुनें</p>
-          <a href="test.html" class="btn btn-primary btn-block" style="margin-top:10px;">टेस्ट पर जाएं</a>
+          <div style="font-size:2.5rem; margin-bottom:10px;">📝</div>
+          <h3>नया टेस्ट दें</h3>
+          <p style="color:var(--muted); margin-bottom:15px; font-size:0.9rem;">विषय और अध्याय चुनकर अपनी तैयारी परखें।</p>
+          <a href="test.html" class="btn btn-primary btn-block">टेस्ट शुरू करें</a>
         </div>
+        
         <div class="card" style="text-align:center;">
-          <div style="font-size:2.5rem;">📈</div>
+          <div style="font-size:2.5rem; margin-bottom:10px;">📈</div>
           <h3>पिछला परिणाम</h3>
-          <p style="color:var(--muted);font-size:0.9rem;" id="lastResultText">अभी तक कोई परीक्षा पूरी नहीं हुई</p>
-          <a href="result.html" class="btn btn-outline btn-block" style="margin-top:10px;">परिणाम देखें</a>
+          <p style="color:var(--muted); margin-bottom:15px; font-size:0.9rem;" id="lastResultText">अभी तक कोई परीक्षा नहीं दी गई।</p>
+          <a href="result.html" class="btn btn-outline btn-block">परिणाम देखें</a>
         </div>
       </div>
 
+      <!-- सूचना पट्ट -->
       <div class="card">
         <h3>📢 सूचना</h3>
-        <p style="color:var(--muted);" id="noticeText">कोई नई सूचना नहीं</p>
+        <p style="color:var(--muted);" id="noticeText">लोड हो रहा है...</p>
       </div>
 
+      <!-- नोट्स और PYQs (त्वरित लिंक) -->
       <div class="card">
-        <h3>🔗 त्वरित लिंक</h3>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;">
-          <a href="bank/physics/notes/" class="btn btn-outline">📖 नोट्स</a>
-          <a href="bank/physics/pyqs/" class="btn btn-outline">📄 PYQs</a>
-          <a href="bank/physics/testpapers/" class="btn btn-outline">📋 टेस्ट पेपर</a>
-          <a href="report.html" class="btn btn-outline">✍️ फीडबैक/रिपोर्ट</a>
+        <h3>🔗 नोट्स और PYQs (त्वरित लिंक)</h3>
+        <div class="grid-3" style="margin-top: 15px;">
+          
+          <!-- भौतिक विज्ञान -->
+          <div class="card" style="text-align:center; background: var(--surface-2); padding: 15px;">
+            <h4 style="margin-bottom: 10px; color: var(--accent);">भौतिक विज्ञान</h4>
+            <div style="display:flex; gap:5px; flex-wrap:wrap; justify-content:center;">
+              <a href="../bank/physics/notes/notes.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📖 नोट्स</a>
+              <a href="../bank/physics/pyqs/pyqs.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📄 PYQs</a>
+            </div>
+          </div>
+
+          <!-- रसायन विज्ञान -->
+          <div class="card" style="text-align:center; background: var(--surface-2); padding: 15px;">
+            <h4 style="margin-bottom: 10px; color: var(--accent);">रसायन विज्ञान</h4>
+            <div style="display:flex; gap:5px; flex-wrap:wrap; justify-content:center;">
+              <a href="../bank/chemistry/notes/notes.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📖 नोट्स</a>
+              <a href="../bank/chemistry/pyqs/pyqs.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📄 PYQs</a>
+            </div>
+          </div>
+
+          <!-- गणित -->
+          <div class="card" style="text-align:center; background: var(--surface-2); padding: 15px;">
+            <h4 style="margin-bottom: 10px; color: var(--accent);">गणित</h4>
+            <div style="display:flex; gap:5px; flex-wrap:wrap; justify-content:center;">
+              <a href="../bank/maths/notes/notes.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📖 नोट्स</a>
+              <a href="../bank/maths/pyqs/pyqs.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📄 PYQs</a>
+            </div>
+          </div>
+
+          <!-- हिन्दी -->
+          <div class="card" style="text-align:center; background: var(--surface-2); padding: 15px;">
+            <h4 style="margin-bottom: 10px; color: var(--accent);">हिन्दी</h4>
+            <div style="display:flex; gap:5px; flex-wrap:wrap; justify-content:center;">
+              <a href="../bank/hindi/notes/notes.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📖 नोट्स</a>
+              <a href="../bank/hindi/pyqs/pyqs.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📄 PYQs</a>
+            </div>
+          </div>
+
+          <!-- अंग्रेज़ी -->
+          <div class="card" style="text-align:center; background: var(--surface-2); padding: 15px;">
+            <h4 style="margin-bottom: 10px; color: var(--accent);">अंग्रेज़ी</h4>
+            <div style="display:flex; gap:5px; flex-wrap:wrap; justify-content:center;">
+              <a href="../bank/english/notes/notes.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📖 नोट्स</a>
+              <a href="../bank/english/pyqs/pyqs.html" class="btn btn-outline" style="font-size: 0.8rem; padding: 6px 10px;">📄 PYQs</a>
+            </div>
+          </div>
+
         </div>
       </div>
+
     </div>
   </div>
-
-  <script src="js/app.js"></script>
+  
+  <script src="../js/app.js"></script>
   <script>
-    // सरल स्थानीय परिणाम और सूचना प्रदर्शन
-    document.addEventListener('DOMContentLoaded', () => {
-      // पिछला परिणाम
+    document.addEventListener('DOMContentLoaded', async () => {
+      // छात्र का नाम लोड करें
+      const name = localStorage.getItem('gsssl_student_name') || 'छात्र';
+      document.getElementById('studentName').innerText = name;
+
+      // पिछला रिजल्ट लोड करें
       const last = localStorage.getItem('gsssl_last_result');
       if (last) {
         try {
           const r = JSON.parse(last);
-          document.getElementById('lastResultText').textContent =
-            `${r.subject} | ${r.score}/${r.total} | ${r.percent}%`;
+          document.getElementById('lastResultText').innerHTML = `<strong>${r.subject}</strong> में ${r.score}/${r.total} (${r.percent}%)`;
         } catch(e) {}
       }
 
-      // सूचना (data/notices.json से लोड कर सकते हैं, अभी स्थानीय)
-      fetch('data/notices.json').then(res => res.json()).then(notices => {
+      // सूचना (notices.json) लोड करें
+      try {
+        const res = await fetch('../data/notices.json');
+        const notices = await res.json();
         if (notices && notices.length > 0) {
-          document.getElementById('noticeText').textContent = notices[0].text;
+          document.getElementById('noticeText').innerHTML = `<strong>${notices[0].date}:</strong> ${notices[0].text}`;
+        } else {
+          document.getElementById('noticeText').innerText = 'कोई नई सूचना नहीं';
         }
-      }).catch(() => {});
+      } catch(e) {
+        document.getElementById('noticeText').innerText = 'सूचना लोड नहीं हो सकी';
+      }
     });
   </script>
 </body>

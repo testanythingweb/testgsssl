@@ -4,12 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>रिपोर्ट / सुझाव - GSSSL Portal</title>
+  <!-- यहाँ ../ लगाना ज़रूरी है -->
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 <body>
   <div class="app-container">
     <div class="main-content" id="mainContent">
       
+      <!-- यह बैक बटन जोड़ा गया है -->
+      <div style="margin-bottom: 15px;">
+        <a href="dashboard.html" class="btn btn-outline" style="display:inline-flex; padding: 8px 16px; font-size:0.9rem;">
+          ⬅️ डैशबोर्ड पर वापस जाएँ
+        </a>
+      </div>
+
       <div class="card">
         <h2>📢 रिपोर्ट / अनुरोध</h2>
         <p style="color:var(--muted);">यहाँ से आप सुझाव दे सकते हैं, प्रश्न जोड़ने का अनुरोध कर सकते हैं, एडमिन एक्सेस मांग सकते हैं या नोटिस जोड़ने का अनुरोध कर सकते हैं।</p>
@@ -39,20 +47,23 @@
           <label>विस्तृत विवरण (Message)</label>
           <textarea id="reqMessage" rows="5" required placeholder="अपना संदेश यहाँ विस्तार से लिखें..."></textarea>
 
-          <button type="submit" class="btn btn-primary btn-block" style="margin-top:15px;">📤 भेजें</button>
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top:15px;" id="submitBtn">📤 भेजें</button>
         </form>
       </div>
 
     </div>
   </div>
 
-  <script src="js/app.js"></script>
+  <!-- यहाँ भी ../ लगाना ज़रूरी है -->
+  <script src="../js/app.js"></script>
+  
   <script type="module">
-    import { auth, db, submitFeedback } from './js/firebase.js';
+    // यहाँ भी ../ लगाना ज़रूरी है
+    import { auth, db, submitFeedback } from '../js/firebase.js';
 
     window.submitReport = async (e) => {
       e.preventDefault();
-      const btn = e.target.querySelector('button');
+      const btn = document.getElementById('submitBtn');
       btn.disabled = true; btn.innerText = "भेज रहे हैं...";
 
       const payload = {
@@ -66,7 +77,7 @@
       };
 
       try {
-        await submitFeedback(payload); // firebase.js में फंक्शन पहले से है
+        await submitFeedback(payload);
         alert("✅ आपका अनुरोध सफलतापूर्वक भेज दिया गया है! एडमिन जल्द ही इस पर कार्य करेंगे।");
         document.getElementById('reportForm').reset();
         btn.disabled = false; btn.innerText = "📤 भेजें";
