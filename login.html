@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>लॉगिन - GSSSL Portal</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
   <link rel="stylesheet" href="css/styles.css">
   <style>
     .auth-box { max-width: 420px; margin: 50px auto; padding: 30px; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border); }
@@ -12,14 +13,24 @@
     .tab.active { color: var(--accent); border-bottom: 3px solid var(--accent); margin-bottom: -2px; }
     .auth-form { display: none; }
     .auth-form.active { display: block; }
-    .btn-google { background: #fff; color: #333; border: 1px solid var(--border); display: flex; justify-content: center; gap: 10px; margin-top: 15px; font-weight:600;}
-    [data-theme="dark"] .btn-google { background: var(--surface-2); color: var(--text); }
+    .btn-google { 
+      background: #fff; color: #3c4043; border: 1px solid #dadce0; 
+      display: flex; justify-content: center; align-items:center; gap: 10px; 
+      margin-top: 15px; font-weight: 600; padding: 12px; border-radius: 8px;
+      cursor: pointer; transition: 0.2s; width: 100%; font-size: 1rem;
+    }
+    .btn-google:hover { background: #f8f9fa; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    [data-theme="dark"] .btn-google { background: #1f2937; color: #f8fafc; border-color: #374151; }
+    [data-theme="dark"] .btn-google:hover { background: #374151; }
   </style>
 </head>
 <body>
   <div class="app-container" style="justify-content:center;">
     <div class="auth-box">
-      <h2 style="text-align:center; margin-bottom:25px;">🎓 GSSSL Portal</h2>
+      <div style="text-align:center; margin-bottom: 20px;">
+        <img src="logo.jpg" alt="School Logo" style="height: 70px; width: 70px; border-radius: 15px; object-fit: cover; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+        <h2 style="margin-top: 10px;">GSSSL Portal</h2>
+      </div>
       
       <div class="tabs">
         <div class="tab active" onclick="switchTab('login')">लॉगिन</div>
@@ -36,9 +47,17 @@
         
         <div style="text-align:center; margin:15px 0; color:var(--muted);">या</div>
         
-        <button type="button" class="btn btn-google btn-block" onclick="handleGoogleLogin()">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" width="20"> Google से लॉगिन
+        <button type="button" class="btn-google" onclick="handleGoogleLogin()">
+          <!-- Google का असली SVG लोगो -->
+          <svg width="20" height="20" viewBox="0 0 48 48">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+          </svg>
+          Google से लॉगिन
         </button>
+        
         <button type="button" class="btn btn-outline btn-block" style="margin-top:15px; border:none;" onclick="window.location.href='student/dashboard.html'">
           बिना लॉगिन के आगे बढ़ें ➔
         </button>
@@ -86,17 +105,13 @@
       catch (err) { alert("Google लॉगिन विफल: " + err.message); }
     };
 
-    // 🔥 स्मार्ट रोल-बेस्ड रीडायरेक्ट
     onAuthStateChanged(auth, async (user) => {
       if (user) {
-        // 1. क्या एडमिन है?
         if (user.email === MASTER_ADMIN_EMAIL) {
           localStorage.setItem('gsssl_role', 'admin');
           window.location.href = 'admin/index.html';
           return;
         }
-
-        // 2. क्या टीचर है? (डेटाबेस से चेक)
         const tQuery = query(collection(db, "teachers"), where("email", "==", user.email));
         const tSnap = await getDocs(tQuery);
         if (!tSnap.empty) {
@@ -105,8 +120,6 @@
           window.location.href = 'teacher/index.html';
           return;
         }
-
-        // 3. बाकी सब स्टूडेंट हैं
         const uSnap = await getDoc(doc(db, "users", user.uid));
         if (uSnap.exists()) {
           localStorage.setItem('gsssl_student_name', uSnap.data().name || 'Student');

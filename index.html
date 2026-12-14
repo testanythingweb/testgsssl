@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>रा.उ.मा.वि. लछड़सर - होम</title>
+  <!-- 🔥 फेविकॉन (Tab में लोगो) -->
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
   <link rel="stylesheet" href="css/styles.css">
   <style>
     /* हीरो सेक्शन (मुख्य बैनर) */
@@ -24,8 +26,9 @@
     @keyframes rotate { 100% { transform: rotate(360deg); } }
 
     .hero-content { position: relative; z-index: 1; }
-    .hero h1 { font-size: 2.5rem; margin-bottom: 15px; font-weight: 800; letter-spacing: -0.5px; }
-    .hero p { color: #cbd5e1; font-size: 1.15rem; max-width: 600px; margin: 0 auto 30px auto; line-height: 1.6; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 10px; font-weight: 800; letter-spacing: -0.5px; }
+    .hero h2 { font-size: 1.5rem; color: #818cf8; margin-bottom: 15px; font-weight: 500; }
+    .hero p { color: #cbd5e1; font-size: 1.1rem; max-width: 620px; margin: 0 auto 30px auto; line-height: 1.6; }
     
     /* फीचर कार्ड्स */
     .feature-card {
@@ -33,11 +36,12 @@
       border-radius: var(--radius); padding: 30px 20px; text-align: center;
       transition: all 0.3s ease; position: relative; overflow: hidden;
       box-shadow: var(--shadow); display: flex; flex-direction: column; justify-content: space-between;
+      height: 100%;
     }
     .feature-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); border-color: var(--accent); }
     .feature-icon { font-size: 3rem; margin-bottom: 15px; }
     .feature-card h3 { font-size: 1.3rem; margin-bottom: 10px; color: var(--text); }
-    .feature-card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; line-height: 1.5; }
+    .feature-card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; line-height: 1.5; flex-grow: 1; }
   </style>
 </head>
 <body>
@@ -47,8 +51,11 @@
       <!-- हीरो सेक्शन -->
       <div class="hero">
         <div class="hero-content">
-          <h1>🎓 राजकीय उच्च माध्यमिक विद्यालय</h1>
-          <h2 style="font-size: 1.5rem; font-weight: 500; color: #818cf8; margin-bottom: 15px;">लछड़सर (कक्षा 12)</h2>
+          <!-- 🔥 स्कूल का लोगो -->
+          <img src="logo.jpg" alt="School Logo" style="height: 100px; width: 100px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.4); border: 3px solid #fff;">
+          
+          <h1>राजकीय उच्च माध्यमिक विद्यालय</h1>
+          <h2>लछड़सर (कक्षा 12)</h2>
           <p>आपका डिजिटल लर्निंग प्लेटफॉर्म। यहाँ से आप अपने कोर्स के नोट्स, पिछले वर्षों के पेपर और ऑनलाइन टेस्ट का अभ्यास कर सकते हैं।</p>
           
           <!-- यहाँ रोल के हिसाब से बटन बदलेगा -->
@@ -154,6 +161,14 @@
               <p>स्कूल की नई घोषणाएं, टेस्ट शेड्यूल और अपडेट्स।</p>
             </div>
             <a href="student/notices.html" class="btn btn-outline btn-block">सूचनाएं देखें</a>
+          </div>
+          <div class="feature-card">
+            <div>
+              <div class="feature-icon">📢</div>
+              <h3>सुझाव / रिपोर्ट</h3>
+              <p>कोई सवाल है या कुछ जोड़ना चाहते हैं? हमें बताएं।</p>
+            </div>
+            <a href="student/report.html" class="btn btn-outline btn-block">अनुरोध भेजें</a>
           </div>
         `;
       }
