@@ -196,21 +196,14 @@ function renderQuestion(index) {
   // 🔥 प्रैक्टिस मोड में सही/गलत दिखाने का लॉजिक
   if (examConfig.mode === 'PRACTICE' && studentAnswers[index] !== undefined) {
     let isCorrect = false;
-    const uAns = studentAnswers[index];
-    const cAns = q.answer;
+    const uAns = studentAnswers[index]; // यह 'A', 'B', 'C' या 'D' है
+    const cAns = q.answer; // यह सही उत्तर का टेक्स्ट है (जैसे 'हरिवंशराय बच्चन')
     
     if (q.type === 'mcq') {
-      // MCQ के लिए: चुना गया विकल्प (A, B, C, D) सही उत्तर से मिलाना
-      // लेकिन फाइल में उत्तर कभी 'A' होता है, तो कभी पूरा विकल्प (जैसे 'हरिवंशराय बच्चन')
-      // इसलिए हम चेक करेंगे कि सही उत्तर 'A' है या पूरा टेक्स्ट
-      if (cAns.length === 1 && cAns >= 'A' && cAns <= 'D') {
-        isCorrect = (uAns === cAns);
-      } else {
-        const selectedOptionText = q.options[letterToIndex(uAns)];
-        isCorrect = (selectedOptionText === cAns);
-      }
+      // चुने गए विकल्प का टेक्स्ट निकालें और सही उत्तर से मिलाएं
+      const selectedOptionText = q.options[uAns.charCodeAt(0) - 65];
+      isCorrect = (selectedOptionText === cAns);
     } else {
-      // Fill in the blanks के लिए
       isCorrect = (uAns.toLowerCase().trim() === cAns.toLowerCase().trim());
     }
 
@@ -225,15 +218,9 @@ function renderQuestion(index) {
   document.getElementById('nextBtn').innerText = (index === allQuestions.length - 1) ? 'अंतिम' : 'अगला ▶';
 }
 
-// Helper: A को 0, B को 1 बनाने के लिए
-function letterToIndex(letter) {
-  return letter.charCodeAt(0) - 65;
-}
-
 function saveAnswer(qIndex, value) {
   studentAnswers[qIndex] = value;
   renderPallet(); 
-  // 🔥 प्रैक्टिस मोड में उत्तर देते ही तुरंत रिजल्ट दिखाएं
   if (examConfig.mode === 'PRACTICE') renderQuestion(qIndex); 
 }
 
@@ -282,13 +269,8 @@ function confirmSubmit(isAuto = false) {
     let isCorrect = false;
     
     if (q.type === 'mcq') {
-      const cAns = q.answer;
-      if (cAns.length === 1 && cAns >= 'A' && cAns <= 'D') {
-        isCorrect = (uAns === cAns);
-      } else {
-        const selectedOptionText = q.options[letterToIndex(uAns)];
-        isCorrect = (selectedOptionText === cAns);
-      }
+      const selectedOptionText = q.options[uAns.charCodeAt(0) - 65];
+      isCorrect = (selectedOptionText === q.answer);
     } else {
       isCorrect = (uAns.trim().toLowerCase() === q.answer.trim().toLowerCase());
     }

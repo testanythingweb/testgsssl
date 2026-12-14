@@ -7,10 +7,7 @@ async function loadQuestionsFromTxt(subject, chapterId) {
   
   try {
     const res = await fetch(url);
-    if (!res.ok) {
-      console.warn(`प्रश्न फ़ाइल मौजूद नहीं है: ${url}`);
-      return [];
-    }
+    if (!res.ok) return [];
     const text = await res.text();
     return parseQuestionText(text);
   } catch (err) {
@@ -20,10 +17,7 @@ async function loadQuestionsFromTxt(subject, chapterId) {
 }
 
 function parseQuestionText(text) {
-  // Windows के \r\n को हटाकर सही \n करें
   text = text.replace(/\r\n/g, '\n');
-  
-  // तीन डैश (---) के आधार पर ब्लॉक में बांटें
   const blocks = text.split('---').map(b => b.trim()).filter(b => b.length > 0);
   const questions = [];
 
@@ -36,23 +30,21 @@ function parseQuestionText(text) {
     let level = 'EASY';
     let questionText = '';
     const options = [];
-    let answer = '';
+    let rawAnswer = '';
 
-    // 🔥 स्मार्ट पहचान (फिजिक्स वाले फॉर्मेट के लिए: [MCQ] [EASY])
+    // स्मार्ट पहचान (फिजिक्स वाले फॉर्मेट के लिए)
     const headerMatch = lines[0].match(/\[(MCQ|FILL|FILL_BLANK)\]\s*\[(EASY|MEDIUM|HARD)\]/i);
     if (headerMatch) {
       type = headerMatch[1].toUpperCase();
       level = headerMatch[2].toUpperCase();
     }
 
-    // बाकी लाइनों को पढ़ें
     for (let i = 0; i < lines.length; i++) {
       const line = lines[i];
       
       if (line.startsWith('ID:')) {
         questionId = line.replace('ID:', '').trim();
       } 
-      // 🔥 बाकी 4 विषयों के फॉर्मेट के लिए (TYPE: MCQ)
       else if (line.startsWith('TYPE:')) {
         type = line.replace('TYPE:', '').trim().toUpperCase();
       } 
@@ -62,32 +54,50 @@ function parseQuestionText(text) {
       else if (line.startsWith('Q:')) {
         questionText = line.replace('Q:', '').trim();
       } 
-      // 🔥 दोनों फॉर्मेट के विकल्पों को पकड़ें (A) और A:)
       else if (line.match(/^[A-D][:\)]/i)) {
         options.push(line.substring(2).trim());
       } 
       else if (line.startsWith('ANS:')) {
-        answer = line.replace('ANS:', '').trim();
+        rawAnswer = line.replace('ANS:', '').trim();
       }
     }
 
-    if (!questionText || !answer || !type) continue;
+    if (!questionText || !rawAnswer || !type) continue;
 
-    // FILL_BLANK को fill में बदलना
     let finalType = 'mcq';
     if (type.includes('FILL')) finalType = 'fill';
+
+    // सही उत्तर का टेक्स्ट निकालें (अगर ANS: A है, तो A वाले विकल्प का टेक्स्ट उठाएं)
+    let correctOptionText = rawAnswer;
+    if (finalType === 'mcq' && rawAnswer.length === 1) {
+      const index = rawAnswer.toUpperCase().charCodeAt(0) - 65; 
+      if (options[index]) {
+        correctOptionText = options[index]; 
+      }
+    }
+
+    // 🔥 स्मार्ट शफलिंग (विकल्पों को रैंडम करें)
+    let finalOptions = [...options];
+    let finalAnswer = correctOptionText;
+
+    if (finalType === 'mcq' && finalOptions.length > 1) {
+      for (let i = finalOptions.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [finalOptions[i], finalOptions[j]] = [finalOptions[j], finalOptions[i]];
+      }
+      // सही उत्तर (टेक्स्ट) वही रहेगा, इसलिए हमें चिंता नहीं करनी
+    }
 
     questions.push({
       id: questionId || `${subject}_ch${chapterId}_${Math.random().toString(36).substr(2, 9)}`, 
       type: finalType,
       level: level,
       question: questionText,
-      options: finalType === 'mcq' ? options : [],
-      answer
+      options: finalType === 'mcq' ? finalOptions : [], // शफल किए गए विकल्प
+      answer: finalAnswer // सही उत्तर (टेक्स्ट में)
     });
   }
   
-  console.log(`लोड किए गए प्रश्न: ${questions.length}`);
   return questions;
 }
 
