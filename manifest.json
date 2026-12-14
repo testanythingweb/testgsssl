@@ -1,0 +1,45 @@
+{
+  "name": "GSSSL Portal - रा.उ.मा.वि. लछड़सर",
+  "short_name": "GSSSL",
+  "description": "कक्षा 12 का ऑनलाइन अध्ययन, टेस्ट और प्रैक्टिस पोर्टल",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "background_color": "#0b1120",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "lang": "hi",
+  "dir": "ltr",
+  "categories": ["education", "books", "productivity"],
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "टेस्ट शुरू करें",
+      "short_name": "टेस्ट",
+      "description": "नया टेस्ट शुरू करें",
+      "url": "/student/test.html",
+      "icons": [{ "src": "logo.jpg", "sizes": "192x192" }]
+    },
+    {
+      "name": "डैशबोर्ड",
+      "short_name": "डैशबोर्ड",
+      "description": "मेरा डैशबोर्ड देखें",
+      "url": "/student/dashboard.html",
+      "icons": [{ "src": "logo.jpg", "sizes": "192x192" }]
+    }
+  ]
+}

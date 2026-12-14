@@ -1,6 +1,6 @@
-// js/app.js (पूरी फाइल)
+// js/app.js (पूरी फाइल - PWA के साथ)
 
-// 1. थीम सेटिंग (Dark/Light)
+// 1. थीम सेटिंग
 const currentTheme = localStorage.getItem("theme") || "light";
 document.documentElement.setAttribute("data-theme", currentTheme);
 
@@ -10,24 +10,20 @@ function toggleTheme() {
   localStorage.setItem("theme", theme);
 }
 
-// 2. स्मार्ट बेस पाथ (ताकि पता चले कि हम किस फोल्डर में हैं)
+// 2. स्मार्ट बेस पाथ
 function getBasePath() {
   const path = window.location.pathname;
-  if (path.includes('/admin/') || path.includes('/teacher/') || path.includes('/student/') || path.includes('/bank/')) {
-    return '../../'; // bank जैसे गहरे फोल्डर के लिए (अगर ज़रूरत हो तो समायोजित करें)
-  }
   if (path.includes('/admin/') || path.includes('/teacher/') || path.includes('/student/')) {
     return '../';
   }
   return './';
 }
 
-// 3. साइडबार बनाना (सभी रोल्स के लिए सही लिंक्स के साथ)
+// 3. साइडबार
 function renderSidebar(role, activePage) {
   const base = getBasePath();
   let navLinks = '';
   
-  // 🔥 छात्र या गेस्ट के लिए
   if (role === 'student' || role === 'guest' || !role) {
     navLinks = `
       <a href="${base}index.html" class="${activePage==='index'?'active':''}">🏠 होम</a>
@@ -37,17 +33,13 @@ function renderSidebar(role, activePage) {
       <a href="${base}student/report.html" class="${activePage==='report'?'active':''}">📢 रिपोर्ट/सुझाव</a>
       <a href="${base}student/share.html" class="${activePage==='share'?'active':''}">🔗 शेयर करें</a>
     `;
-  } 
-  // 🔥 टीचर के लिए
-  else if (role === 'teacher') {
+  } else if (role === 'teacher') {
     navLinks = `
       <a href="${base}teacher/index.html" class="${activePage==='index'?'active':''}">👨‍🏫 टीचर होम</a>
       <a href="${base}teacher/reports.html" class="${activePage==='reports'?'active':''}">📈 छात्रों की रिपोर्ट</a>
       <a href="${base}teacher/questions.html" class="${activePage==='questions'?'active':''}">📚 प्रश्न बैंक</a>
     `;
-  } 
-  // 🔥 एडमिन के लिए
-  else if (role === 'admin') {
+  } else if (role === 'admin') {
     navLinks = `
       <a href="${base}admin/index.html" class="${activePage==='index'?'active':''}">👑 एडमिन होम</a>
       <a href="${base}admin/teachers.html" class="${activePage==='teachers'?'active':''}">👨‍🏫 टीचर मैनेज</a>
@@ -56,7 +48,6 @@ function renderSidebar(role, activePage) {
     `;
   }
 
-  // साइडबार का HTML (logo.jpg के साथ)
   const sidebarHTML = `
     <div class="sidebar" id="sidebar">
       <div class="brand" style="display:flex; align-items:center; gap:10px; padding: 20px; border-bottom: 1px solid #1e293b;">
@@ -66,6 +57,14 @@ function renderSidebar(role, activePage) {
           <div style="font-size:0.7rem; color:#94a3b8;">लछड़सर</div>
         </div>
       </div>
+
+      <!-- 🔥 Download App बटन -->
+      <div style="padding: 15px 15px 0 15px;">
+        <button onclick="downloadApp()" style="width:100%; background: linear-gradient(135deg, #10b981, #059669); color:white; border:none; padding:12px; border-radius:10px; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px; box-shadow: 0 4px 12px rgba(16,185,129,0.3);">
+          📲 ऐप इंस्टॉल करें
+        </button>
+      </div>
+
       <nav>
         ${navLinks}
         <div style="flex:1"></div>
@@ -77,7 +76,6 @@ function renderSidebar(role, activePage) {
   `;
   document.body.insertAdjacentHTML("afterbegin", sidebarHTML);
 
-  // मोबाइल टॉपबार
   const topbarHTML = `
     <div class="mobile-topbar">
       <div class="brand" style="display:flex; align-items:center; gap:8px;">
@@ -90,7 +88,7 @@ function renderSidebar(role, activePage) {
   document.body.insertAdjacentHTML("afterbegin", topbarHTML);
 }
 
-// 4. लॉगआउट लॉजिक
+// 4. लॉगआउट
 window.handleLogout = async function() {
   try {
     const { auth } = await import('./firebase.js');
@@ -100,24 +98,59 @@ window.handleLogout = async function() {
   
   localStorage.clear();
   sessionStorage.clear();
-  
   const base = getBasePath();
   window.location.href = base + 'login.html';
 }
 
-// 5. पेज लोड होने पर सब इनिशियलाइज करें
+// 5. PWA Install Prompt Handler
+let deferredPrompt;
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+  // बटन को दिखाएँ (अगर छुपा हो)
+  const installBtns = document.querySelectorAll('.install-app-btn');
+  installBtns.forEach(btn => btn.style.display = 'flex');
+});
+
+window.downloadApp = async function() {
+  if (deferredPrompt) {
+    deferredPrompt.prompt();
+    const { outcome } = await deferredPrompt.userChoice;
+    if (outcome === 'accepted') {
+      console.log('User accepted the install prompt');
+    }
+    deferredPrompt = null;
+  } else {
+    // अगर प्रॉम्प्ट उपलब्ध नहीं है
+    if (window.matchMedia('(display-mode: standalone)').matches) {
+      alert("✅ ऐप पहले से इंस्टॉल है और फुल-स्क्रीन मोड में चल रहा है!");
+    } else {
+      alert("📲 ऐप इंस्टॉल करने के लिए:\n\n• Android Chrome: मेनू (⋮) → 'Install App' या 'Add to Home screen'\n• iPhone Safari: Share (⬆️) → 'Add to Home Screen'\n\nइंस्टॉल के बाद यह बिल्कुल नेटिव ऐप की तरह फुल स्क्रीन में खुलेगा!");
+    }
+  }
+};
+
+// 6. Service Worker रजिस्ट्रेशन
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js').then((registration) => {
+      console.log('✅ Service Worker registered:', registration.scope);
+    }).catch((err) => {
+      console.log('❌ Service Worker registration failed:', err);
+    });
+  });
+}
+
+// 7. पेज लोड होने पर
 document.addEventListener("DOMContentLoaded", () => {
   const role = localStorage.getItem('gsssl_role') || 'guest';
-  
-  // फाइल का नाम निकालें (जैसे index.html -> index)
   const filename = window.location.pathname.split("/").pop().replace(".html", "") || "index";
   
-  // अगर हम होम पेज (index.html) या लॉगिन पेज पर हैं, तो साइडबार नहीं दिखाना है
+  // होम और लॉगिन पर साइडबार न दिखे
   if (filename === 'index' || filename === 'login') return;
-
-  // बैंक फोल्डर के अंदर वाले पेजों पर साइडबार न दिखे (वैकल्पिक, अगर चाहें तो हटा सकते हैं)
+  
+  // बैंक फोल्डर के अंदर साइडबार न दिखे
   if (window.location.pathname.includes('/bank/')) return;
 
-  // पेज को एक्टिवेट करें
   renderSidebar(role, filename);
 });
