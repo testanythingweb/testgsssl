@@ -6,11 +6,15 @@
   <title>परिणाम - GSSSL Portal</title>
   <link rel="icon" href="../logo.jpg" type="image/jpeg">
   <link rel="stylesheet" href="../css/styles.css">
+  <!-- 🔥 HTML2PDF लाइब्रेरी (PDF बनाने के लिए) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
   <style>
     .review-card { 
       margin-bottom: 15px; padding: 20px; border-radius: var(--radius); 
       border-left: 6px solid; background: var(--surface); box-shadow: var(--shadow);
+      transition: 0.2s;
     }
+    .review-card:hover { transform: translateX(4px); }
     .review-card.correct { border-color: var(--success); }
     .review-card.wrong { border-color: var(--danger); }
     .review-card.unattempted { border-color: var(--warn); }
@@ -19,54 +23,66 @@
       margin-top: 15px; padding: 15px; border-radius: 10px;
       background: var(--surface-2); font-size: 0.95rem;
     }
+    .action-btn-group {
+      display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 30px; margin-top: 20px;
+    }
+    .action-btn-group > * { flex: 1; min-width: 160px; }
   </style>
 </head>
 <body>
   <div class="app-container">
     <div class="main-content" id="mainContent">
       
-      <!-- स्कोर कार्ड -->
-      <div class="card" style="text-align:center; background: linear-gradient(135deg, #0ea5e9, #2563eb); color: white; border: none;">
-        <h2>🏆 परीक्षा परिणाम</h2>
-        <div style="font-size:4rem; font-weight:800; margin:15px 0; text-shadow: 0 4px 10px rgba(0,0,0,0.2);">
-          <span id="scoreDisplay">0</span> <span style="font-size:2rem; opacity:0.7;">/</span> <span id="totalDisplay">0</span>
+      <div id="resultToPrint"> <!-- PDF में यही हिस्सा जाएगा -->
+        
+        <!-- स्कोर कार्ड -->
+        <div class="card" style="text-align:center; background: linear-gradient(135deg, #0ea5e9, #2563eb); color: white; border: none; position:relative; overflow:hidden;">
+          <div style="position:relative; z-index:1;">
+            <h2>🏆 परीक्षा परिणाम</h2>
+            <div style="font-size:4rem; font-weight:800; margin:15px 0; text-shadow: 0 4px 10px rgba(0,0,0,0.2);">
+              <span id="scoreDisplay">0</span> <span style="font-size:2rem; opacity:0.7;">/</span> <span id="totalDisplay">0</span>
+            </div>
+            <div style="font-size:1.5rem; font-weight:600; background: rgba(255,255,255,0.2); display:inline-block; padding: 5px 20px; border-radius: 20px;">
+              <span id="percentDisplay">0%</span>
+            </div>
+            <p style="margin-top:15px; opacity: 0.9;" id="timeDisplay">समय लगा: 0m 0s</p>
+            <p style="margin-top:5px; opacity: 0.85; font-size:0.95rem;" id="studentHeaderName">छात्र: -</p>
+          </div>
         </div>
-        <div style="font-size:1.5rem; font-weight:600; background: rgba(255,255,255,0.2); display:inline-block; padding: 5px 20px; border-radius: 20px;">
-          <span id="percentDisplay">0%</span>
-        </div>
-        <p style="margin-top:15px; opacity: 0.9;" id="timeDisplay">समय लगा: 0m 0s</p>
-      </div>
 
-      <!-- सारांश (Stats) -->
-      <div class="grid-3">
-        <div class="card" style="text-align:center; border-bottom: 4px solid var(--success);">
-          <div class="num" id="correctCount" style="font-size:2.5rem; font-weight:800; color:var(--success);">0</div>
-          <div class="lbl" style="color:var(--muted);">सही उत्तर</div>
+        <!-- सारांश -->
+        <div class="grid-3">
+          <div class="card" style="text-align:center; border-bottom: 4px solid var(--success);">
+            <div class="num" id="correctCount" style="font-size:2.5rem; font-weight:800; color:var(--success);">0</div>
+            <div class="lbl" style="color:var(--muted);">सही उत्तर</div>
+          </div>
+          <div class="card" style="text-align:center; border-bottom: 4px solid var(--danger);">
+            <div class="num" id="wrongCount" style="font-size:2.5rem; font-weight:800; color:var(--danger);">0</div>
+            <div class="lbl" style="color:var(--muted);">गलत उत्तर</div>
+          </div>
+          <div class="card" style="text-align:center; border-bottom: 4px solid var(--warn);">
+            <div class="num" id="unattemptedCount" style="font-size:2.5rem; font-weight:800; color:var(--warn);">0</div>
+            <div class="lbl" style="color:var(--muted);">छोड़े गए</div>
+          </div>
         </div>
-        <div class="card" style="text-align:center; border-bottom: 4px solid var(--danger);">
-          <div class="num" id="wrongCount" style="font-size:2.5rem; font-weight:800; color:var(--danger);">0</div>
-          <div class="lbl" style="color:var(--muted);">गलत उत्तर</div>
-        </div>
-        <div class="card" style="text-align:center; border-bottom: 4px solid var(--warn);">
-          <div class="num" id="unattemptedCount" style="font-size:2.5rem; font-weight:800; color:var(--warn);">0</div>
-          <div class="lbl" style="color:var(--muted);">छोड़े गए</div>
-        </div>
-      </div>
 
-      <!-- फायरबेस सिंक स्टेटस -->
+        <!-- प्रश्न समीक्षा -->
+        <h3 style="margin: 20px 0 15px 5px;">📝 प्रश्न-दर-प्रश्न समीक्षा</h3>
+        <div id="reviewList"></div>
+
+      </div><!-- End #resultToPrint -->
+
+      <!-- फायरबेस सिंक स्टेटस (PDF में नहीं जाएगा) -->
       <div class="card" id="syncStatusCard" style="display:none;">
         <div id="syncStatus" class="notice"></div>
       </div>
 
-      <!-- प्रश्न समीक्षा -->
-      <h3 style="margin: 20px 0 15px 5px;">📝 प्रश्न-दर-प्रश्न समीक्षा</h3>
-      <div id="reviewList"></div>
-
       <!-- एक्शन बटन -->
-      <div style="display:flex; gap:15px; flex-wrap:wrap; margin-bottom:30px; margin-top: 20px;">
-        <a href="test.html" class="btn btn-primary" style="flex:1;">🔄 दोबारा टेस्ट दें</a>
-        <a href="dashboard.html" class="btn btn-outline" style="flex:1;">🏠 डैशबोर्ड</a>
-        <button class="btn btn-success" onclick="shareResult()" style="flex:1;">📲 शेयर करें</button>
+      <div class="action-btn-group">
+        <button class="btn btn-primary" onclick="downloadPDF()" id="pdfBtn">📥 PDF डाउनलोड करें</button>
+        <button class="btn btn-success" onclick="shareResult()">📲 रिजल्ट शेयर करें</button>
+        <a href="test.html" class="btn btn-outline">🔄 दोबारा टेस्ट</a>
+        <a href="dashboard.html" class="btn btn-outline">🏠 डैशबोर्ड</a>
       </div>
 
     </div>
@@ -86,11 +102,14 @@
       }
 
       const result = JSON.parse(dataStr);
+      const studentName = localStorage.getItem('gsssl_student_name') || 'छात्र';
+      const studentRoll = localStorage.getItem('gsssl_student_roll') || '';
       
       // UI अपडेट करें
       document.getElementById('scoreDisplay').innerText = result.score;
       document.getElementById('totalDisplay').innerText = result.total;
       document.getElementById('percentDisplay').innerText = result.percent + "%";
+      document.getElementById('studentHeaderName').innerText = `छात्र: ${studentName} ${studentRoll ? '| अनुक्रमांक: ' + studentRoll : ''}`;
       
       const mins = Math.floor(result.timeTaken / 60);
       const secs = result.timeTaken % 60;
@@ -105,23 +124,22 @@
         let statusClass = q.isCorrect ? 'correct' : (q.userAnswer === '' ? 'unattempted' : 'wrong');
         let icon = q.isCorrect ? '✅' : (q.userAnswer === '' ? '⚪' : '❌');
         
-        // सही उत्तर दिखाने का तरीका
-        let answerHtml = '';
-        if (q.type === 'mcq') {
-          answerHtml = `
-            <div class="answer-box">
-              <div style="margin-bottom:8px;">आपका उत्तर: <strong>${q.userAnswer || 'नहीं दिया'}</strong></div>
-              <div>सही उत्तर: <strong style="color:var(--success); font-size:1.1rem;">${q.answer}</strong></div>
-            </div>
-          `;
-        } else {
-          answerHtml = `
-            <div class="answer-box">
-              <div style="margin-bottom:8px;">आपका उत्तर: <strong>${q.userAnswer || 'नहीं दिया'}</strong></div>
-              <div>सही उत्तर: <strong style="color:var(--success); font-size:1.1rem;">${q.answer}</strong></div>
-            </div>
-          `;
+        // 🔥 सही उत्तर और आपका उत्तर साफ़ दिखाने का लॉजिक
+        let userAnswerText = 'नहीं दिया';
+        if (q.type === 'mcq' && q.userAnswer) {
+          // userAnswer 'A'/'B' है, तो विकल्प का टेक्स्ट निकालें
+          const idx = q.userAnswer.charCodeAt(0) - 65;
+          userAnswerText = q.options && q.options[idx] ? `${q.userAnswer}) ${q.options[idx]}` : q.userAnswer;
+        } else if (q.userAnswer) {
+          userAnswerText = q.userAnswer;
         }
+
+        const answerHtml = `
+          <div class="answer-box">
+            <div style="margin-bottom:8px;">आपका उत्तर: <strong style="color:${q.isCorrect ? 'var(--success)' : 'var(--danger)'};">${userAnswerText}</strong></div>
+            <div>सही उत्तर: <strong style="color:var(--success); font-size:1.05rem;">${q.answer}</strong></div>
+          </div>
+        `;
 
         return `
           <div class="review-card ${statusClass}">
@@ -150,8 +168,8 @@
         const payload = {
           vidyalaya: "राजकीय उच्च माध्यमिक विद्यालय, लछड़सर",
           kaksha: "कक्षा 12",
-          chhatra_naam: localStorage.getItem('gsssl_student_name') || 'अज्ञात',
-          anukramank: localStorage.getItem('gsssl_student_roll') || '',
+          chhatra_naam: studentName,
+          anukramank: studentRoll,
           varg: "12",
           bhasha: "hi",
           prakar_log: user ? "email_login" : "guest",
@@ -184,12 +202,55 @@
       });
     });
 
+    // ==========================================
+    // 📥 PDF डाउनलोड लॉजिक (html2pdf)
+    // ==========================================
+    window.downloadPDF = function() {
+      const btn = document.getElementById('pdfBtn');
+      const originalText = btn.innerText;
+      btn.innerText = "⏳ PDF बन रही है...";
+      btn.disabled = true;
+
+      const element = document.getElementById('resultToPrint');
+      
+      // PDF के लिए थोड़ी स्टाइलिंग ओवरराइड (ताकि प्रिंट में साफ़ दिखे)
+      const opt = {
+        margin:       10,
+        filename:     `GSSSL_Pariksha_Parinam_${new Date().toLocaleDateString('hi-IN')}.pdf`,
+        image:        { type: 'jpeg', quality: 0.98 },
+        html2canvas:  { scale: 2, useCORS: true },
+        jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+      };
+
+      html2pdf().set(opt).from(element).save().then(() => {
+        btn.innerText = originalText;
+        btn.disabled = false;
+      }).catch(err => {
+        alert("PDF बनाने में त्रुटि: " + err.message);
+        btn.innerText = originalText;
+        btn.disabled = false;
+      });
+    };
+
+    // ==========================================
+    // 📲 रिजल्ट शेयर लॉजिक
+    // ==========================================
     window.shareResult = function() {
-      const text = `मैंने GSSSL Portal पर परीक्षा दी! देखें: https://gsssl.mywire.org`;
+      const dataStr = sessionStorage.getItem('gsssl_current_result');
+      if (!dataStr) return;
+      const result = JSON.parse(dataStr);
+      const studentName = localStorage.getItem('gsssl_student_name') || 'छात्र';
+      
+      const shareText = `🎓 *GSSSL Portal परीक्षा परिणाम*\n👤 छात्र: ${studentName}\n📚 विषय: ${result.subject}\n🏆 स्कोर: ${result.score}/${result.total} (${result.percent}%)\n⏱️ समय: ${Math.floor(result.timeTaken/60)}m ${result.timeTaken%60}s\n\n🌐 वेबसाइट: https://gsssl.mywire.org`;
+      
       if (navigator.share) {
-        navigator.share({ title: 'GSSSL Result', text, url: window.location.origin });
+        navigator.share({
+          title: 'GSSSL Exam Result',
+          text: shareText,
+          url: 'https://gsssl.mywire.org'
+        }).catch(console.error);
       } else {
-        window.open(`https://wa.me/?text=${encodeURIComponent(text)}`);
+        window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, '_blank');
       }
     };
   </script>

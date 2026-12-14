@@ -43,17 +43,31 @@ function renderSubjects() {
   }
 }
 
+function updateProgressBar(step) {
+  document.querySelectorAll('.step-item').forEach((el, i) => {
+    el.classList.remove('active', 'done');
+    if (i + 1 === step) el.classList.add('active');
+    else if (i + 1 < step) el.classList.add('done');
+  });
+}
+
 function nextStep(step) {
   document.querySelectorAll('.setup-step').forEach(el => el.classList.remove('active'));
   document.getElementById(`step${step}`).classList.add('active');
+  updateProgressBar(step);
+  
   if (step === 2) {
     renderChapters();
+    // चैप्टर सर्च बॉक्स रीसेट करें
+    const searchInput = document.getElementById('chapterSearch');
+    if(searchInput) searchInput.value = '';
   } else if (step === 3) {
     const checked = document.querySelectorAll('.chapter-card input:checked');
     if (checked.length === 0) {
       alert("कृपया कम से कम एक अध्याय चुनें!");
       document.getElementById('step3').classList.remove('active');
       document.getElementById('step2').classList.add('active');
+      updateProgressBar(2);
       return;
     }
     selectedChapters = Array.from(checked).map(cb => parseInt(cb.value));
@@ -74,8 +88,21 @@ function renderChapters() {
   });
 }
 
+function filterChapters() {
+  const query = document.getElementById('chapterSearch').value.toLowerCase();
+  document.querySelectorAll('.chapter-card').forEach(card => {
+    const text = card.innerText.toLowerCase();
+    card.style.display = text.includes(query) ? 'flex' : 'none';
+  });
+}
+
 function selectAllChapters(select) {
-  document.querySelectorAll('.chapter-card input').forEach(cb => cb.checked = select);
+  document.querySelectorAll('.chapter-card input').forEach(cb => {
+    // केवल दिख रहे (search filtered) चैप्टर्स को ही सेलेक्ट करें
+    if(cb.parentElement.style.display !== 'none') {
+      cb.checked = select;
+    }
+  });
 }
 
 async function startExam() {
@@ -193,14 +220,12 @@ function renderQuestion(index) {
     html += `<input type="text" placeholder="अपना उत्तर यहाँ लिखें..." value="${val}" oninput="saveAnswer(${index}, this.value)" style="padding:15px; font-size:1.1rem; width:100%; border:1px solid var(--border); border-radius:8px;">`;
   }
 
-  // 🔥 प्रैक्टिस मोड में सही/गलत दिखाने का लॉजिक
   if (examConfig.mode === 'PRACTICE' && studentAnswers[index] !== undefined) {
     let isCorrect = false;
-    const uAns = studentAnswers[index]; // यह 'A', 'B', 'C' या 'D' है
-    const cAns = q.answer; // यह सही उत्तर का टेक्स्ट है (जैसे 'हरिवंशराय बच्चन')
+    const uAns = studentAnswers[index]; 
+    const cAns = q.answer; 
     
     if (q.type === 'mcq') {
-      // चुने गए विकल्प का टेक्स्ट निकालें और सही उत्तर से मिलाएं
       const selectedOptionText = q.options[uAns.charCodeAt(0) - 65];
       isCorrect = (selectedOptionText === cAns);
     } else {
