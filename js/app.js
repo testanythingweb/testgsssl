@@ -19,7 +19,7 @@ function getBasePath() {
   return './';
 }
 
-// 3. साइडबार
+// 3. साइडबार बनाना
 function renderSidebar(role, activePage) {
   const base = getBasePath();
   let navLinks = '';
@@ -58,7 +58,6 @@ function renderSidebar(role, activePage) {
         </div>
       </div>
 
-      <!-- 🔥 Download App बटन -->
       <div style="padding: 15px 15px 0 15px;">
         <button onclick="downloadApp()" style="width:100%; background: linear-gradient(135deg, #10b981, #059669); color:white; border:none; padding:12px; border-radius:10px; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px; box-shadow: 0 4px 12px rgba(16,185,129,0.3);">
           📲 ऐप इंस्टॉल करें
@@ -107,9 +106,6 @@ let deferredPrompt;
 window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
   deferredPrompt = e;
-  // बटन को दिखाएँ (अगर छुपा हो)
-  const installBtns = document.querySelectorAll('.install-app-btn');
-  installBtns.forEach(btn => btn.style.display = 'flex');
 });
 
 window.downloadApp = async function() {
@@ -121,11 +117,16 @@ window.downloadApp = async function() {
     }
     deferredPrompt = null;
   } else {
-    // अगर प्रॉम्प्ट उपलब्ध नहीं है
     if (window.matchMedia('(display-mode: standalone)').matches) {
       alert("✅ ऐप पहले से इंस्टॉल है और फुल-स्क्रीन मोड में चल रहा है!");
     } else {
-      alert("📲 ऐप इंस्टॉल करने के लिए:\n\n• Android Chrome: मेनू (⋮) → 'Install App' या 'Add to Home screen'\n• iPhone Safari: Share (⬆️) → 'Add to Home Screen'\n\nइंस्टॉल के बाद यह बिल्कुल नेटिव ऐप की तरह फुल स्क्रीन में खुलेगा!");
+      // फोन पर मैन्युअल निर्देश
+      if (/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+        alert("📲 ऐप इंस्टॉल करने के लिए:\n\n• Android Chrome: मेनू (⋮) → 'Install App' या 'Add to Home screen'\n• iPhone Safari: Share (⬆️) → 'Add to Home Screen'\n\nइंस्टॉल के बाद यह बिल्कुल नेटिव ऐप की तरह फुल स्क्रीन में खुलेगा!");
+      } else {
+        // लैपटॉप/डेस्कटॉप पर
+        alert("💻 डेस्कटॉप पर इंस्टॉल करने के लिए ब्राउज़र के URL बार में दाईं तरफ 'Install' (⊕) आइकन पर क्लिक करें।");
+      }
     }
   }
 };
@@ -146,10 +147,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const role = localStorage.getItem('gsssl_role') || 'guest';
   const filename = window.location.pathname.split("/").pop().replace(".html", "") || "index";
   
-  // होम और लॉगिन पर साइडबार न दिखे
   if (filename === 'index' || filename === 'login') return;
-  
-  // बैंक फोल्डर के अंदर साइडबार न दिखे
   if (window.location.pathname.includes('/bank/')) return;
 
   renderSidebar(role, filename);
