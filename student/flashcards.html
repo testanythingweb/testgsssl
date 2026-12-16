@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>फ्लैशकार्ड्स - GSSSL</title>
+  <link rel="icon" href="../logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="manifest" href="/manifest.json">
+  <style>
+    .flashcard {
+      background: var(--surface); border: 2px solid var(--border);
+      border-radius: var(--radius); padding: 40px 25px; text-align: center;
+      min-height: 220px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      cursor: pointer; transition: 0.3s; box-shadow: var(--shadow);
+      position: relative;
+    }
+    .flashcard:hover { border-color: var(--accent); transform: translateY(-3px); }
+    .flashcard .front, .flashcard .back { font-size: 1.3rem; font-weight: 600; }
+    .flashcard .back { color: var(--accent); }
+    .flashcard-hint { font-size: 0.8rem; color: var(--muted); margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+
+      <div class="card" style="background: linear-gradient(135deg, #f59e0b, #d97706); color:white; border:none;">
+        <h2>🎲 फ्लैशकार्ड्स (त्वरित रिवीजन)</h2>
+        <p style="margin-top:8px; opacity:0.9;">कार्ड पर क्लिक करें, उत्तर देखें और अपनी याददाश्त मज़बूत करें।</p>
+      </div>
+
+      <div class="card">
+        <div class="grid-2" style="margin-bottom:15px;">
+          <div>
+            <label>प्रश्न (Front)</label>
+            <input type="text" id="cardFront" placeholder="जैसे: कूलॉम का नियम?">
+          </div>
+          <div>
+            <label>उत्तर (Back)</label>
+            <input type="text" id="cardBack" placeholder="जैसे: F = kq₁q₂/r²">
+          </div>
+        </div>
+        <button class="btn btn-primary btn-block" onclick="addCard()">➕ नया कार्ड जोड़ें</button>
+      </div>
+
+      <div id="flashcardContainer" class="grid-2"></div>
+
+    </div>
+  </div>
+
+  <script src="../js/app.js"></script>
+  <script>
+    let cards = JSON.parse(localStorage.getItem('gsssl_flashcards') || '[]');
+    let flipped = {};
+
+    function renderCards() {
+      const container = document.getElementById('flashcardContainer');
+      if (cards.length === 0) {
+        container.innerHTML = '<div class="card" style="text-align:center; padding:30px; color:var(--muted);">कोई फ्लैशकार्ड नहीं है। ऊपर से जोड़ें!</div>';
+        return;
+      }
+      container.innerHTML = cards.map((c, i) => `
+        <div class="flashcard" onclick="flipCard(${i})">
+          <div class="${flipped[i] ? 'back' : 'front'}">${flipped[i] ? c.back : c.front}</div>
+          <div class="flashcard-hint">${flipped[i] ? 'उत्तर (क्लिक करके पलटें)' : 'प्रश्न (क्लिक करके उत्तर देखें)'}</div>
+          <button onclick="event.stopPropagation(); deleteCard(${i})" style="position:absolute; top:10px; right:10px; background:none; border:none; color:var(--danger); cursor:pointer; font-size:1.2rem;">🗑️</button>
+        </div>
+      `).join('');
+    }
+
+    window.addCard = function() {
+      const front = document.getElementById('cardFront').value.trim();
+      const back = document.getElementById('cardBack').value.trim();
+      if (!front || !back) return alert("दोनों फ़ील्ड भरें!");
+      cards.push({ front, back, id: Date.now() });
+      localStorage.setItem('gsssl_flashcards', JSON.stringify(cards));
+      document.getElementById('cardFront').value = '';
+      document.getElementById('cardBack').value = '';
+      renderCards();
+    };
+
+    window.flipCard = function(i) {
+      flipped[i] = !flipped[i];
+      renderCards();
+    };
+
+    window.deleteCard = function(i) {
+      cards.splice(i, 1);
+      localStorage.setItem('gsssl_flashcards', JSON.stringify(cards));
+      renderCards();
+    };
+
+    renderCards();
+  </script>
+</body>
+</html>

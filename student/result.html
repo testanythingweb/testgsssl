@@ -6,34 +6,19 @@
   <title>परिणाम - GSSSL Portal</title>
   <link rel="icon" href="../logo.jpg" type="image/jpeg">
   <link rel="stylesheet" href="../css/styles.css">
-    <!-- App & PWA Settings -->
-    <link rel="manifest" href="/manifest.json">
-    <meta name="theme-color" content="#4f46e5">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="GSSSL">
-    <link rel="apple-touch-icon" href="/logo.jpg">
-  <!-- 🔥 HTML2PDF लाइब्रेरी (PDF बनाने के लिए) -->
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
   <style>
-    .review-card { 
-      margin-bottom: 15px; padding: 20px; border-radius: var(--radius); 
-      border-left: 6px solid; background: var(--surface); box-shadow: var(--shadow);
-      transition: 0.2s;
-    }
+    .review-card { margin-bottom: 15px; padding: 20px; border-radius: var(--radius); border-left: 6px solid; background: var(--surface); box-shadow: var(--shadow); transition: 0.2s; }
     .review-card:hover { transform: translateX(4px); }
     .review-card.correct { border-color: var(--success); }
     .review-card.wrong { border-color: var(--danger); }
     .review-card.unattempted { border-color: var(--warn); }
-    
-    .answer-box {
-      margin-top: 15px; padding: 15px; border-radius: 10px;
-      background: var(--surface-2); font-size: 0.95rem;
-    }
-    .action-btn-group {
-      display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 30px; margin-top: 20px;
-    }
+    .answer-box { margin-top: 15px; padding: 15px; border-radius: 10px; background: var(--surface-2); font-size: 0.95rem; }
+    .action-btn-group { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 30px; margin-top: 20px; }
     .action-btn-group > * { flex: 1; min-width: 160px; }
   </style>
 </head>
@@ -41,9 +26,7 @@
   <div class="app-container">
     <div class="main-content" id="mainContent">
       
-      <div id="resultToPrint"> <!-- PDF में यही हिस्सा जाएगा -->
-        
-        <!-- स्कोर कार्ड -->
+      <div id="resultToPrint">
         <div class="card" style="text-align:center; background: linear-gradient(135deg, #0ea5e9, #2563eb); color: white; border: none; position:relative; overflow:hidden;">
           <div style="position:relative; z-index:1;">
             <h2>🏆 परीक्षा परिणाम</h2>
@@ -58,7 +41,6 @@
           </div>
         </div>
 
-        <!-- सारांश -->
         <div class="grid-3">
           <div class="card" style="text-align:center; border-bottom: 4px solid var(--success);">
             <div class="num" id="correctCount" style="font-size:2.5rem; font-weight:800; color:var(--success);">0</div>
@@ -74,18 +56,34 @@
           </div>
         </div>
 
-        <!-- प्रश्न समीक्षा -->
+        <!-- 🔥 स्पीड एनालिसिस -->
+        <div class="grid-2">
+          <div class="card" style="text-align:center;">
+            <h4>⏱️ औसत समय</h4>
+            <div style="font-size:2rem; font-weight:800; color:var(--accent);" id="avgTimeDisplay">-</div>
+            <div style="color:var(--muted); font-size:0.85rem;">प्रति प्रश्न</div>
+          </div>
+          <div class="card" style="text-align:center;">
+            <h4>⚡ सबसे तेज़ उत्तर</h4>
+            <div style="font-size:2rem; font-weight:800; color:var(--success);" id="fastestTimeDisplay">-</div>
+            <div style="color:var(--muted); font-size:0.85rem;">सेकंड</div>
+          </div>
+        </div>
+
+        <!-- 🔥 तुलना कार्ड -->
+        <div class="card" id="compareCard" style="display:none; text-align:center; background: linear-gradient(135deg, #10b981, #059669); color:white;">
+          <h3 id="compareTitle">📈 पिछले प्रयास से तुलना</h3>
+          <p id="compareText" style="font-size:1.1rem; margin-top:10px;"></p>
+        </div>
+
         <h3 style="margin: 20px 0 15px 5px;">📝 प्रश्न-दर-प्रश्न समीक्षा</h3>
         <div id="reviewList"></div>
+      </div>
 
-      </div><!-- End #resultToPrint -->
-
-      <!-- फायरबेस सिंक स्टेटस (PDF में नहीं जाएगा) -->
       <div class="card" id="syncStatusCard" style="display:none;">
         <div id="syncStatus" class="notice"></div>
       </div>
 
-      <!-- एक्शन बटन -->
       <div class="action-btn-group">
         <button class="btn btn-primary" onclick="downloadPDF()" id="pdfBtn">📥 PDF डाउनलोड करें</button>
         <button class="btn btn-success" onclick="shareResult()">📲 रिजल्ट शेयर करें</button>
@@ -97,6 +95,7 @@
   </div>
 
   <script src="../js/app.js"></script>
+  <script src="../js/features.js"></script>
   <script type="module">
     import { auth, db, saveExamResult } from '../js/firebase.js';
     import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
@@ -113,7 +112,6 @@
       const studentName = localStorage.getItem('gsssl_student_name') || 'छात्र';
       const studentRoll = localStorage.getItem('gsssl_student_roll') || '';
       
-      // UI अपडेट करें
       document.getElementById('scoreDisplay').innerText = result.score;
       document.getElementById('totalDisplay').innerText = result.total;
       document.getElementById('percentDisplay').innerText = result.percent + "%";
@@ -122,6 +120,27 @@
       const mins = Math.floor(result.timeTaken / 60);
       const secs = result.timeTaken % 60;
       document.getElementById('timeDisplay').innerText = `समय लगा: ${mins}m ${secs}s`;
+
+      // 🔥 स्पीड एनालिसिस
+      document.getElementById('avgTimeDisplay').innerText = (result.avgTime || 0) + 's';
+      document.getElementById('fastestTimeDisplay').innerText = (result.fastestTime || 0) + 's';
+
+      // 🔥 तुलना
+      if (typeof compareWithLast === 'function') {
+        const cmp = compareWithLast(result.percent);
+        if (cmp) {
+          const card = document.getElementById('compareCard');
+          card.style.display = 'block';
+          const diff = cmp.diff;
+          if (diff > 0) {
+            document.getElementById('compareText').innerHTML = `पिछली बार: ${cmp.last}% → अब: ${cmp.current}% <br><strong>🎉 +${diff}% सुधार!</strong>`;
+          } else if (diff < 0) {
+            document.getElementById('compareText').innerHTML = `पिछली बार: ${cmp.last}% → अब: ${cmp.current}% <br><strong>📉 ${Math.abs(diff)}% गिरावट। और मेहनत करें!</strong>`;
+          } else {
+            document.getElementById('compareText').innerHTML = `पिछली बार जितना ही (${cmp.current}%)। अगली बार और बढ़ाएँ!`;
+          }
+        }
+      }
 
       let cCount = 0, wCount = 0, uCount = 0;
       const reviewHTML = result.reviewData.map((q, i) => {
@@ -132,10 +151,8 @@
         let statusClass = q.isCorrect ? 'correct' : (q.userAnswer === '' ? 'unattempted' : 'wrong');
         let icon = q.isCorrect ? '✅' : (q.userAnswer === '' ? '⚪' : '❌');
         
-        // 🔥 सही उत्तर और आपका उत्तर साफ़ दिखाने का लॉजिक
         let userAnswerText = 'नहीं दिया';
         if (q.type === 'mcq' && q.userAnswer) {
-          // userAnswer 'A'/'B' है, तो विकल्प का टेक्स्ट निकालें
           const idx = q.userAnswer.charCodeAt(0) - 65;
           userAnswerText = q.options && q.options[idx] ? `${q.userAnswer}) ${q.options[idx]}` : q.userAnswer;
         } else if (q.userAnswer) {
@@ -146,6 +163,7 @@
           <div class="answer-box">
             <div style="margin-bottom:8px;">आपका उत्तर: <strong style="color:${q.isCorrect ? 'var(--success)' : 'var(--danger)'};">${userAnswerText}</strong></div>
             <div>सही उत्तर: <strong style="color:var(--success); font-size:1.05rem;">${q.answer}</strong></div>
+            ${q.timeSpent ? `<div style="margin-top:6px; font-size:0.8rem; color:var(--muted);">⏱️ समय: ${q.timeSpent}s</div>` : ''}
           </div>
         `;
 
@@ -162,9 +180,6 @@
       document.getElementById('unattemptedCount').innerText = uCount;
       document.getElementById('reviewList').innerHTML = reviewHTML;
 
-      // ==========================================
-      // 🔥 FIREBASE: 1 WRITE LOGIC
-      // ==========================================
       onAuthStateChanged(auth, async (user) => {
         if (sessionStorage.getItem('gsssl_result_saved') === 'true') {
           document.getElementById('syncStatusCard').style.display = 'block';
@@ -210,9 +225,6 @@
       });
     });
 
-    // ==========================================
-    // 📥 PDF डाउनलोड लॉजिक (html2pdf)
-    // ==========================================
     window.downloadPDF = function() {
       const btn = document.getElementById('pdfBtn');
       const originalText = btn.innerText;
@@ -220,14 +232,12 @@
       btn.disabled = true;
 
       const element = document.getElementById('resultToPrint');
-      
-      // PDF के लिए थोड़ी स्टाइलिंग ओवरराइड (ताकि प्रिंट में साफ़ दिखे)
       const opt = {
-        margin:       10,
-        filename:     `GSSSL_Pariksha_Parinam_${new Date().toLocaleDateString('hi-IN')}.pdf`,
-        image:        { type: 'jpeg', quality: 0.98 },
-        html2canvas:  { scale: 2, useCORS: true },
-        jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+        margin: 10,
+        filename: `GSSSL_Pariksha_Parinam_${new Date().toLocaleDateString('hi-IN')}.pdf`,
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2, useCORS: true },
+        jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
       };
 
       html2pdf().set(opt).from(element).save().then(() => {
@@ -240,9 +250,6 @@
       });
     };
 
-    // ==========================================
-    // 📲 रिजल्ट शेयर लॉजिक
-    // ==========================================
     window.shareResult = function() {
       const dataStr = sessionStorage.getItem('gsssl_current_result');
       if (!dataStr) return;

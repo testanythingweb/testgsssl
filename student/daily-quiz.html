@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>डेली क्विज़ - GSSSL</title>
+  <link rel="icon" href="../logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+  <div class="app-container">
+    <div class="main-content" id="mainContent">
+
+      <div class="card" style="background: linear-gradient(135deg, #10b981, #059669); color: white; border: none;">
+        <h2>🎯 आज की क्विज़</h2>
+        <p style="margin-top:8px; opacity:0.9;">रोज़ 5 नए प्रश्न हल करें और अपनी स्ट्रीक बनाएँ!</p>
+      </div>
+
+      <div id="quizContainer"></div>
+
+    </div>
+  </div>
+
+  <script src="../js/app.js"></script>
+  <script>
+    // आज की तारीख के हिसाब से एक सेट चुनें
+    const today = new Date().getDate();
+    const setIndex = today % 3; // 3 सेट्स बनाएंगे
+
+    // प्रश्न बैंक (फिलहाल ऑफलाइन उदाहरण, चाहें तो bank से लोड करें)
+    const quizSets = [
+      [
+        { q: "कूलॉम के नियम का सूत्र क्या है?", options: ["F = kq₁q₂/r²", "F = kq₁q₂/r", "F = q₁q₂", "F = k"], ans: 0 },
+        { q: "आवेश का SI मात्रक क्या है?", options: ["कूलॉम", "वोल्ट", "ओम", "फैराड"], ans: 0 },
+        { q: "धारा का मात्रक क्या है?", options: ["एम्पियर", "वोल्ट", "ओम", "वाट"], ans: 0 },
+        { q: "प्रतिरोध का मात्रक क्या है?", options: ["ओम", "एम्पियर", "वोल्ट", "फैराड"], ans: 0 },
+        { q: "लेंस की क्षमता का मात्रक?", options: ["डायोप्टर", "मीटर", "कूलॉम", "न्यूटन"], ans: 0 }
+      ],
+      [
+        { q: "H₂SO₄ का अणुभार?", options: ["98 g/mol", "80 g/mol", "64 g/mol", "100 g/mol"], ans: 0 },
+        { q: "मोलरता का मात्रक?", options: ["mol/L", "mol/kg", "g/L", "mol"], ans: 0 },
+        { q: "ग्लूकोज का सूत्र?", options: ["C₆H₁₂O₆", "C₆H₆O₆", "C₁₂H₂₂O₁₁", "C₆H₁₂O"], ans: 0 },
+        { q: "ऐसीटिक अम्ल का सूत्र?", options: ["CH₃COOH", "CH₃OH", "C₂H₆", "C₆H₆"], ans: 0 },
+        { q: "फिनॉल का सूत्र?", options: ["C₆H₅OH", "C₆H₅CH₃", "C₆H₁₂", "C₂H₅OH"], ans: 0 }
+      ],
+      [
+        { q: "∫x² dx = ?", options: ["x³/3 + C", "x²/2 + C", "2x + C", "3x² + C"], ans: 0 },
+        { q: "d/dx (sin x) = ?", options: ["cos x", "-cos x", "-sin x", "tan x"], ans: 0 },
+        { q: "d/dx (eˣ) = ?", options: ["eˣ", "xeˣ", "e⁻ˣ", "1"], ans: 0 },
+        { q: "इकाई सदिश का परिमाण?", options: ["1", "0", "∞", "π"], ans: 0 },
+        { q: "sin⁻¹(1) = ?", options: ["π/2", "π", "0", "π/4"], ans: 0 }
+      ]
+    ];
+
+    const todaySet = quizSets[setIndex];
+    let answers = {};
+    const container = document.getElementById('quizContainer');
+
+    // पहले से दिया गया है या नहीं
+    const lastQuizDate = localStorage.getItem('gsssl_last_quiz_date');
+    const todayStr = new Date().toDateString();
+
+    if (lastQuizDate === todayStr) {
+      container.innerHTML = `<div class="card" style="text-align:center; padding:30px;">
+        <div style="font-size:3rem;">✅</div>
+        <h3>आपने आज की क्विज़ पूरी कर ली है!</h3>
+        <p style="color:var(--muted); margin-top:10px;">कल फिर आएँ नई क्विज़ के लिए।</p>
+        <a href="dashboard.html" class="btn btn-primary" style="margin-top:20px;">🏠 डैशबोर्ड पर जाएँ</a>
+      </div>`;
+    } else {
+      container.innerHTML = todaySet.map((q, i) => `
+        <div class="card">
+          <div style="font-weight:600; margin-bottom:10px;">प्रश्न ${i+1}. ${q.q}</div>
+          ${q.options.map((opt, j) => `
+            <label style="display:flex; align-items:center; gap:10px; padding:12px; border:2px solid var(--border); border-radius:8px; margin-bottom:8px; cursor:pointer;" 
+                   onmouseover="this.style.borderColor='var(--accent)'" 
+                   onmouseout="this.style.borderColor = answers[${i}] === ${j} ? 'var(--accent)' : 'var(--border)'">
+              <input type="radio" name="dq${i}" value="${j}" onchange="setAnswer(${i}, ${j})" style="width:18px;height:18px;">
+              <span>${String.fromCharCode(65+j)}) ${opt}</span>
+            </label>
+          `).join('')}
+        </div>
+      `).join('') + `
+        <button class="btn btn-success btn-block" style="font-size:1.1rem; padding:15px;" onclick="submitDailyQuiz()">✅ क्विज़ जमा करें</button>
+      `;
+    }
+
+    window.setAnswer = function(qIdx, optIdx) {
+      answers[qIdx] = optIdx;
+    };
+
+    window.submitDailyQuiz = function() {
+      let score = 0;
+      todaySet.forEach((q, i) => {
+        if (answers[i] === q.ans) score++;
+      });
+      const percent = Math.round((score / todaySet.length) * 100);
+      
+      // स्ट्रीक अपडेट
+      if (typeof updateStreak === 'function') updateStreak();
+      localStorage.setItem('gsssl_last_quiz_date', todayStr);
+
+      container.innerHTML = `
+        <div class="card" style="text-align:center; padding:30px;">
+          <div style="font-size:3rem;">${score >= 4 ? '🎉' : score >= 3 ? '👍' : '📚'}</div>
+          <h2>आपका स्कोर: ${score} / ${todaySet.length} (${percent}%)</h2>
+          <p style="color:var(--muted); margin-top:10px;">${score === 5 ? 'बहुत बढ़िया! आपने सभी सही किए!' : 'बढ़िया प्रयास! कल और बेहतर करें।'}</p>
+          <div style="display:flex; gap:10px; justify-content:center; margin-top:20px; flex-wrap:wrap;">
+            <a href="dashboard.html" class="btn btn-primary">🏠 डैशबोर्ड</a>
+            <a href="test.html" class="btn btn-outline">📝 पूरा टेस्ट दें</a>
+          </div>
+        </div>
+      `;
+    };
+  </script>
+</body>
+</html>

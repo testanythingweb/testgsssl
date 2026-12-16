@@ -10,6 +10,8 @@ let timerInterval = null;
 let timeLeft = 0;
 let examConfig = {};
 let chaptersData = {};
+let questionStartTime = Date.now();
+let questionTimes = {};
 
 document.addEventListener("DOMContentLoaded", async () => {
   document.querySelector('.sidebar nav a[href*="test.html"]')?.classList.add('active');
@@ -58,7 +60,6 @@ function nextStep(step) {
   
   if (step === 2) {
     renderChapters();
-    // चैप्टर सर्च बॉक्स रीसेट करें
     const searchInput = document.getElementById('chapterSearch');
     if(searchInput) searchInput.value = '';
   } else if (step === 3) {
@@ -98,7 +99,6 @@ function filterChapters() {
 
 function selectAllChapters(select) {
   document.querySelectorAll('.chapter-card input').forEach(cb => {
-    // केवल दिख रहे (search filtered) चैप्टर्स को ही सेलेक्ट करें
     if(cb.parentElement.style.display !== 'none') {
       cb.checked = select;
     }
@@ -156,6 +156,7 @@ async function startExam() {
   allQuestions = finalQs;
   currentQIndex = 0;
   studentAnswers = {};
+  questionTimes = {};
   
   document.getElementById('setupSection').style.display = 'none';
   document.getElementById('examSection').style.display = 'block';
@@ -197,6 +198,7 @@ function updateTimerDisplay() {
 function renderQuestion(index) {
   if (index < 0 || index >= allQuestions.length) return;
   currentQIndex = index;
+  questionStartTime = Date.now();
   const q = allQuestions[index];
   const box = document.getElementById('questionBox');
   
@@ -219,6 +221,13 @@ function renderQuestion(index) {
     const val = studentAnswers[index] || '';
     html += `<input type="text" placeholder="अपना उत्तर यहाँ लिखें..." value="${val}" oninput="saveAnswer(${index}, this.value)" style="padding:15px; font-size:1.1rem; width:100%; border:1px solid var(--border); border-radius:8px;">`;
   }
+
+  // 🔥 रिपोर्ट बटन
+  html += `<div style="margin-top:12px; text-align:right;">
+    <button onclick="reportQuestion('${q.id}')" style="background:none; border:none; color:var(--muted); font-size:0.8rem; cursor:pointer;">
+      🚩 इस प्रश्न में गलती है?
+    </button>
+  </div>`;
 
   if (examConfig.mode === 'PRACTICE' && studentAnswers[index] !== undefined) {
     let isCorrect = false;
@@ -244,6 +253,8 @@ function renderQuestion(index) {
 }
 
 function saveAnswer(qIndex, value) {
+  const timeSpent = Math.round((Date.now() - questionStartTime) / 1000);
+  questionTimes[qIndex] = timeSpent;
   studentAnswers[qIndex] = value;
   renderPallet(); 
   if (examConfig.mode === 'PRACTICE') renderQuestion(qIndex); 
@@ -301,16 +312,48 @@ function confirmSubmit(isAuto = false) {
     }
 
     if (isCorrect) score++;
-    return { ...q, userAnswer: uAns, isCorrect };
+    return { ...q, userAnswer: uAns, isCorrect, timeSpent: questionTimes[i] || 0 };
   });
+
+  // 🔥 स्पीड एनालिसिस
+  const times = Object.values(questionTimes);
+  const avgTime = times.length ? Math.round(times.reduce((a,b) => a+b, 0) / times.length) : 0;
+  const fastestTime = times.length ? Math.min(...times) : 0;
+
+  const percent = Math.round((score / allQuestions.length) * 100);
+
+  // 🔥 नए फीचर्स के स्टैट्स अपडेट करें
+  if (typeof updateTestStats === 'function') updateTestStats(percent, selectedSubject);
+  if (typeof saveSpeedData === 'function') saveSpeedData(avgTime, fastestTime);
 
   const finalResult = {
     subject: chaptersData[selectedSubject].hi, subjectKey: selectedSubject,
     chapters: selectedChapters, score: score, total: allQuestions.length,
-    percent: Math.round((score / allQuestions.length) * 100),
-    timeTaken: (examConfig.timeLimit * 60) - timeLeft, reviewData: review, mode: examConfig.mode
+    percent: percent,
+    timeTaken: (examConfig.timeLimit * 60) - timeLeft,
+    avgTime, fastestTime,
+    reviewData: review, mode: examConfig.mode
   };
 
   sessionStorage.setItem('gsssl_current_result', JSON.stringify(finalResult));
   window.location.href = 'result.html';
 }
+
+// 🔥 प्रश्न रिपोर्ट करने का फंक्शन
+window.reportQuestion = async function(qId) {
+  if (!confirm("क्या आप इस प्रश्न को गलत बताना चाहते हैं?")) return;
+  try {
+    const { db, submitFeedback } = await import('./firebase.js');
+    await submitFeedback({
+      type: 'Question Report',
+      subject: selectedSubject,
+      message: `प्रश्न ID: ${qId} में गलती की रिपोर्ट`,
+      senderName: localStorage.getItem('gsssl_student_name') || 'छात्र',
+      senderEmail: 'guest',
+      status: 'pending'
+    });
+    alert("✅ रिपोर्ट भेज दी गई। धन्यवाद!");
+  } catch(e) {
+    alert("रिपोर्ट भेजने में त्रुटि।");
+  }
+};

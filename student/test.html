@@ -6,16 +6,11 @@
   <title>परीक्षा - GSSSL Portal</title>
   <link rel="icon" href="../logo.jpg" type="image/jpeg">
   <link rel="stylesheet" href="../css/styles.css">
-      <!-- App & PWA Settings -->
-    <link rel="manifest" href="/manifest.json">
-    <meta name="theme-color" content="#4f46e5">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="GSSSL">
-    <link rel="apple-touch-icon" href="/logo.jpg">
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <style>
-    /* 🔥 प्रीमियम सेटअप स्टाइल */
     .setup-step { display: none; margin-bottom: 20px; animation: fadeIn 0.3s ease; }
     .setup-step.active { display: block; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
@@ -23,105 +18,46 @@
     .step-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; border-bottom: 2px solid var(--border); padding-bottom: 12px; }
     .step-header h3 { font-size: 1.3rem; color: var(--accent); }
 
-    /* प्रोग्रेस बार */
-    .step-progress {
-      display: flex; justify-content: space-between; margin-bottom: 30px;
-      position: relative; max-width: 500px; margin-left: auto; margin-right: auto;
-    }
-    .step-progress::before {
-      content: ''; position: absolute; top: 18px; left: 30px; right: 30px; height: 4px;
-      background: var(--border); z-index: 0; border-radius: 2px;
-    }
+    .step-progress { display: flex; justify-content: space-between; margin-bottom: 30px; position: relative; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .step-progress::before { content: ''; position: absolute; top: 18px; left: 30px; right: 30px; height: 4px; background: var(--border); z-index: 0; border-radius: 2px; }
     .step-item { display: flex; flex-direction: column; align-items: center; gap: 8px; position: relative; z-index: 1; flex: 1; }
-    .step-circle {
-      width: 38px; height: 38px; border-radius: 50%; background: var(--surface-2);
-      color: var(--muted); border: 2px solid var(--border);
-      display: flex; align-items: center; justify-content: center;
-      font-weight: 800; font-size: 1rem; transition: all 0.3s ease;
-    }
-    .step-item.active .step-circle {
-      background: var(--accent); color: white; border-color: var(--accent);
-      box-shadow: 0 0 0 5px rgba(79, 70, 229, 0.2); transform: scale(1.1);
-    }
+    .step-circle { width: 38px; height: 38px; border-radius: 50%; background: var(--surface-2); color: var(--muted); border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1rem; transition: all 0.3s ease; }
+    .step-item.active .step-circle { background: var(--accent); color: white; border-color: var(--accent); box-shadow: 0 0 0 5px rgba(79, 70, 229, 0.2); transform: scale(1.1); }
     .step-item.done .step-circle { background: var(--success); color: white; border-color: var(--success); }
     .step-label { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
     .step-item.active .step-label { color: var(--accent); }
 
-    /* सब्जेक्ट कार्ड */
-    .subject-card {
-      background: var(--surface); border: 2px solid var(--border);
-      border-radius: var(--radius); padding: 20px; cursor: pointer;
-      text-align: left; transition: all 0.2s ease; position: relative;
-    }
+    .subject-card { background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); padding: 20px; cursor: pointer; text-align: left; transition: all 0.2s ease; position: relative; }
     .subject-card:hover { border-color: var(--accent); transform: translateY(-3px); box-shadow: var(--shadow); }
-    .subject-card.selected {
-      border-color: var(--accent); background: rgba(79, 70, 229, 0.08);
-      box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.15);
-    }
-    .subject-card.selected::after {
-      content: '✔'; position: absolute; top: 15px; right: 15px;
-      background: var(--accent); color: #fff; width: 26px; height: 26px;
-      border-radius: 50%; display: flex; align-items: center; justify-content: center;
-      font-size: 14px; font-weight: bold;
-    }
+    .subject-card.selected { border-color: var(--accent); background: rgba(79, 70, 229, 0.08); box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.15); }
+    .subject-card.selected::after { content: '✔'; position: absolute; top: 15px; right: 15px; background: var(--accent); color: #fff; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: bold; }
     .subject-card h3 { font-size: 1.2rem; margin-bottom: 5px; }
     .subject-card p { font-size: 0.85rem; color: var(--muted); }
 
-    /* चैप्टर ग्रिड */
     .chapter-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
-    .chapter-card {
-      background: var(--surface); padding: 14px 16px; border-radius: 10px;
-      border: 2px solid var(--border); cursor: pointer; display: flex; gap: 12px; align-items: center;
-      transition: all 0.2s ease;
-    }
+    .chapter-card { background: var(--surface); padding: 14px 16px; border-radius: 10px; border: 2px solid var(--border); cursor: pointer; display: flex; gap: 12px; align-items: center; transition: all 0.2s ease; }
     .chapter-card:hover { border-color: var(--accent); }
     .chapter-card:has(input:checked) { border-color: var(--accent); background: rgba(79, 70, 229, 0.08); }
     .chapter-card input { width: 18px; height: 18px; margin: 0; accent-color: var(--accent); cursor: pointer; }
 
-    .chapter-search {
-      width: 100%; padding: 12px 18px; border-radius: 50px; border: 2px solid var(--border);
-      background: var(--surface); color: var(--text); font-size: 0.95rem; margin-bottom: 15px;
-      outline: none; transition: 0.2s;
-    }
+    .chapter-search { width: 100%; padding: 12px 18px; border-radius: 50px; border: 2px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.95rem; margin-bottom: 15px; outline: none; transition: 0.2s; }
     .chapter-search:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15); }
 
-    /* ऑप्शन हाइलाइट */
-    .option-label {
-      display: flex; align-items: flex-start; gap: 12px;
-      padding: 15px; border: 2px solid var(--border); border-radius: 10px;
-      cursor: pointer; transition: 0.2s; background: var(--surface);
-    }
+    .option-label { display: flex; align-items: flex-start; gap: 12px; padding: 15px; border: 2px solid var(--border); border-radius: 10px; cursor: pointer; transition: 0.2s; background: var(--surface); }
     .option-label:hover { border-color: var(--accent); }
-    .option-label:has(input[type="radio"]:checked) {
-      border-color: var(--accent); background: rgba(79, 70, 229, 0.08);
-      box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
-    }
+    .option-label:has(input[type="radio"]:checked) { border-color: var(--accent); background: rgba(79, 70, 229, 0.08); box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2); }
     .option-label input[type="radio"] { width: 20px; height: 20px; accent-color: var(--accent); margin-top: 2px; cursor: pointer; }
 
-    /* परीक्षा */
     #examSection { display: none; }
     .q-status-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
-    .q-btn {
-      width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--border);
-      background: var(--surface-2); cursor: pointer; font-weight: bold; transition: 0.2s;
-      display: flex; align-items: center; justify-content: center;
-    }
+    .q-btn { width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); cursor: pointer; font-weight: bold; transition: 0.2s; display: flex; align-items: center; justify-content: center; }
     .q-btn.answered { background: var(--success); color: white; border-color: var(--success); }
     .q-btn:hover { transform: scale(1.08); }
-
     .sticky-pallet { position: sticky; top: 80px; }
 
-    /* मॉडल */
-    .custom-modal {
-      position: fixed; inset: 0; background: rgba(0,0,0,0.6); backdrop-filter: blur(4px);
-      display: none; align-items: center; justify-content: center; z-index: 9999;
-    }
+    .custom-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.6); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; z-index: 9999; }
     .custom-modal.show { display: flex; }
-    .modal-content {
-      background: var(--surface); border-radius: var(--radius); padding: 25px;
-      max-width: 400px; width: 90%; text-align: center; box-shadow: var(--shadow);
-      animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    }
+    .modal-content { background: var(--surface); border-radius: var(--radius); padding: 25px; max-width: 400px; width: 90%; text-align: center; box-shadow: var(--shadow); animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
     @keyframes popIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
     .modal-icon { font-size: 3rem; margin-bottom: 10px; }
     .modal-actions { display: flex; gap: 10px; margin-top: 20px; }
@@ -139,56 +75,38 @@
   <div class="app-container">
     <div class="main-content" id="mainContent">
       
-      <!-- सेटअप सेक्शन -->
       <div id="setupSection">
-        
         <h2 style="margin-bottom: 25px; display: flex; align-items: center; gap: 12px;">
           <a href="dashboard.html" class="btn btn-outline" style="padding: 8px 15px; font-size: 0.9rem;">⬅️ वापस</a>
           📝 नई परीक्षा सेट करें
         </h2>
 
-        <!-- प्रोग्रेस बार -->
         <div class="step-progress">
-          <div class="step-item active" id="prog1">
-            <div class="step-circle">1</div>
-            <div class="step-label">विषय चुनें</div>
-          </div>
-          <div class="step-item" id="prog2">
-            <div class="step-circle">2</div>
-            <div class="step-label">अध्याय चुनें</div>
-          </div>
-          <div class="step-item" id="prog3">
-            <div class="step-circle">3</div>
-            <div class="step-label">सेटिंग्स</div>
-          </div>
+          <div class="step-item active" id="prog1"><div class="step-circle">1</div><div class="step-label">विषय चुनें</div></div>
+          <div class="step-item" id="prog2"><div class="step-circle">2</div><div class="step-label">अध्याय चुनें</div></div>
+          <div class="step-item" id="prog3"><div class="step-circle">3</div><div class="step-label">सेटिंग्स</div></div>
         </div>
 
-        <!-- STEP 1: SUBJECT -->
         <div class="card setup-step active" id="step1">
           <div class="step-header"><h3>1. विषय चुनें</h3></div>
           <div class="grid-2" id="subjectList"></div>
           <button class="btn btn-primary" style="margin-top: 25px; padding: 12px 25px;" onclick="nextStep(2)" disabled id="btnStep1">आगे बढ़ें ▶</button>
         </div>
 
-        <!-- STEP 2: CHAPTERS -->
         <div class="card setup-step" id="step2">
           <div class="step-header">
             <h3>2. अध्याय चुनें</h3>
             <button class="btn btn-outline" style="padding: 6px 14px; font-size: 0.85rem;" onclick="nextStep(1)">विषय बदलें</button>
           </div>
-          
           <div style="display: flex; gap: 10px; margin-bottom: 15px; flex-wrap: wrap;">
             <button class="btn btn-outline" style="padding: 6px 14px; font-size: 0.85rem;" onclick="selectAllChapters(true)">सभी चुनें</button>
             <button class="btn btn-outline" style="padding: 6px 14px; font-size: 0.85rem;" onclick="selectAllChapters(false)">सभी हटाएं</button>
           </div>
-
           <input type="text" id="chapterSearch" class="chapter-search" placeholder="🔍 अध्याय खोजें..." oninput="filterChapters()">
-
           <div class="chapter-grid" id="chapterList"></div>
           <button class="btn btn-primary" style="margin-top: 25px; padding: 12px 25px;" onclick="nextStep(3)">आगे बढ़ें ▶</button>
         </div>
 
-        <!-- STEP 3: SETTINGS -->
         <div class="card setup-step" id="step3">
           <div class="step-header">
             <h3>3. परीक्षा सेटिंग्स</h3>
@@ -224,7 +142,6 @@
         </div>
       </div>
 
-      <!-- परीक्षा सेक्शन -->
       <div id="examSection">
         <div class="exam-bar">
           <div>
@@ -263,7 +180,6 @@
     </div>
   </div>
 
-  <!-- स्मार्ट मॉडल -->
   <div class="custom-modal" id="submitModal">
     <div class="modal-content">
       <div class="modal-icon">⚠️</div>
